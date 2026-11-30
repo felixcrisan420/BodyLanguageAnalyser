@@ -1,0 +1,36 @@
+# Python environments, caches and packaging
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+
+# Native builds
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local recordings, generated analyses and model checkpoints
+/recordings/
+/outputs/
+/checkpoints/
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

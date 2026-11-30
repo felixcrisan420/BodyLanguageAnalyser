@@ -1,0 +1,3 @@
+This repository contains the technical work for the Body Language Analyser. 
+It has 4 branches, one for each chapter of the paper covering ARBEE, OpenFace 2.0, Mix-StAGE, and voice analysis with openSMILE and eGeMAPS. 
+The branches cover body movement, facial behaviour, co-speech gestures, and vocal features, respectively.

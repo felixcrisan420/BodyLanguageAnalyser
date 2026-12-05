@@ -1,0 +1,7 @@
+persona,name,feature,usual,valid_windows,video,fps,model
+F01,Felix01,left_wrist_speed,0.5108,101,normal.mp4,27.9,full
+F01,Felix01,right_wrist_speed,0.5578,100,normal.mp4,27.9,full
+F01,Felix01,left_wrist_accel,6.751,100,normal.mp4,27.9,full
+F01,Felix01,right_wrist_accel,6.9564,100,normal.mp4,27.9,full
+F01,Felix01,torso_lean_deg,-0.6504,101,normal.mp4,27.9,full
+F01,Felix01,torso_pitch_deg,3.5337,101,normal.mp4,27.9,full

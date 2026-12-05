@@ -1,0 +1,41 @@
+personas:
+  F01:
+    name: Felix01
+    first_name: Felix
+    created: '2026-12-04'
+    videos:
+      normal:
+        file: data/personas/F01/normal.mp4
+        recorded: 2026-12-05 15:53
+        size: 2560x1440
+        fps: 27.9
+        seconds: 100.0
+        shoulders: 1.0
+        wrists: 1.0
+        hips: 1.0
+        warnings: []
+      scripted:
+        file: data/personas/F01/scripted.mp4
+        recorded: 2026-12-05 15:57
+        size: 2560x1440
+        fps: 27.6
+        seconds: 213.0
+        shoulders: 1.0
+        wrists: 1.0
+        hips: 1.0
+        warnings: []
+      talk2:
+        file: data/personas/F01/talks/talk2.mp4
+        recorded: 2026-12-05 16:03
+        size: 2560x1440
+        fps: 28.1
+        seconds: 289.6
+        shoulders: 1.0
+        wrists: 0.99
+        hips: 1.0
+        warnings: []
+limits:
+  STILL: 0.3
+  STILL_MS: 3000
+  LEAN_DEG: 10
+  PITCH_DEG: 20

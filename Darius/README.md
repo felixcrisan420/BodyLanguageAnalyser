@@ -1,42 +1,30 @@
 # Face tracking for public speaking
 
-This component runs OpenFace on a local recording of one speaker. It exports facial landmarks, head pose, gaze estimates, and Facial Action Units with timestamps so the team can align them with body and audio measurements later. Use footage with one prominent face in view for the best tracking.
+The face component runs OpenFace 2.2.0 on a recording of one speaker. It follows the body component's workflow: build a normal profile for a speaker, review a scripted recording, and analyse individual talks. Pose, gaze and Action Unit measurements describe observable behaviour. See [the workflow](workflow.md) for recording and analysis steps.
 
-## Setup
+## Windows quick start
 
-- Python 3.10 or later. The wrapper uses the standard library.
-- OpenFace 2.2.0, a release of the OpenFace 2.x toolkit covered in the literature review. On Windows, extract the [x64 release archive](https://github.com/TadasBaltrusaitis/OpenFace/releases/download/OpenFace_2.2.0/OpenFace_2.2.0_win_x64.zip), install the Visual C++ runtime if needed, and follow the model download instructions in the OpenFace install directory. On Linux or macOS, follow the upstream build instructions. [Windows setup](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Windows-Installation) · [OpenFace installation and documentation](https://github.com/TadasBaltrusaitis/OpenFace/wiki)
-
-## Run
-
-From the repository root in PowerShell, point the script at the installed executable and your recording.
+From the repository root, use Python 3.12 or later for the desktop workflow:
 
 ```powershell
-python Darius/face_tracking.py --video "speaker.mp4" --openface "C:/OpenFace/FeatureExtraction.exe" --output Darius/outputs/demo --tracked-video
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r Darius/requirements.txt
+.\.venv\Scripts\python.exe Darius/app.py
 ```
 
-Omit `--tracked-video` to skip the overlay. Set `OPENFACE_BIN` or add `FeatureExtraction` to PATH to omit `--openface`. Use a new output directory for each run.
-
-To export an existing OpenFace CSV without the executable, generate the CSV with OpenFace's `-2Dfp -pose -gaze -aus` flags and run the following command. [OpenFace CLI reference](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Command-line-arguments)
-
-```powershell
-python Darius/face_tracking.py --csv "speaker.csv" --output Darius/outputs/imported
-```
+Install the OpenFace 2.2.0 x64 release and landmark models, then select `FeatureExtraction.exe` in the app. You can also set `OPENFACE_BIN`. On Darius's workstation the app detects the installation under `D:\Work\Development\Tools\OpenFace\2.2.0`. [Windows setup](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Windows-Installation) · [OpenFace 2.2.0 x64 release](https://github.com/TadasBaltrusaitis/OpenFace/releases/download/OpenFace_2.2.0/OpenFace_2.2.0_win_x64.zip) · [Landmark models](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Model-download)
 
 ## Outputs
 
 | File | Contents |
 | --- | --- |
-| `openface.csv` | Original OpenFace measurements for inspection. |
-| `face_frames.jsonl` | One JSON record per frame. Use `timestamp_s` to align with other streams from the same recording. |
-| `summary.json` | Schema version, source filename, frame counts, usable coverage, and confidence threshold. |
-| `openface.avi` | Optional overlay for visually checking the tracking. |
+| `face_frames.csv` | `recording_id`, video `timestamp_ms`, frame number, tracking quality, head rotation, gaze angles and Action Units. |
+| `face_windows.csv` | One-second windows with `recording_id,start_ms,end_ms`, tracking coverage, and each feature's mean, maximum and valid fraction. |
+| `face_events.csv` | Intervals with low tracking coverage or sustained deviations from the speaker's normal head pose or gaze. |
+| `face_frames.jsonl` | Full output per OpenFace frame, including landmarks, head translation and individual eye direction vectors. |
+| `openface.csv`, `summary.json` | Original OpenFace measurements and run metadata. |
+| `openface.avi` | Optional overlay for checking tracking. The app produces it automatically. |
 
-Each record has `frame`, `timestamp_s`, `tracking_success`, `tracking_confidence`, and `features`. When tracking fails or confidence falls below the `--min-confidence` setting (default 0.8), the record keeps its timestamp and sets `features` to `null`. Valid records contain:
+Join face and body windows on `recording_id,start_ms,end_ms`. Use the same input file and ID for both components. The team CSV path reads PyAV presentation timestamps, the same clock used by Felix's body runner. A missing measurement is blank in CSV and null in JSONL. The JSONL retains OpenFace's original timestamps. See [OpenFace's output format](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Output-Format) for coordinate and Action Unit conventions.
 
-- `head_pose` with XYZ translation in millimetres and XYZ rotation in degrees, corresponding to pitch, yaw, and roll.
-- `gaze` with the image-left and image-right eye direction vectors and the combined gaze angles in radians.
-- `landmarks_xy_px` with 68 indexed facial landmarks in pixel coordinates.
-- `action_unit_intensity` and `action_unit_presence` keyed by Action Unit ID. Presence values are 0 or 1.
-
-Non-finite measurements become JSON `null`. Coordinate conventions follow OpenFace. The outputs describe visible behaviour. Interpreting eye contact, emotion, or speaking quality would require additional evidence and validation. Keep recordings and derived facial data out of Git. [OpenFace output format](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Output-Format)
+Speaker inputs and generated facial measurements are stored locally under `Darius/data/` or `Darius/outputs/`. Both directories are ignored by Git.

@@ -11,6 +11,8 @@ import shutil
 import subprocess
 import tempfile
 
+from team_outputs import write_team_tables
+
 
 POSE_TRANSLATION = ("pose_Tx", "pose_Ty", "pose_Tz")
 POSE_ROTATION = ("pose_Rx", "pose_Ry", "pose_Rz")
@@ -156,7 +158,13 @@ def main():
     parser.add_argument("--output", type=Path, required=True, help="New run output directory")
     parser.add_argument("--min-confidence", type=float, default=0.8)
     parser.add_argument("--tracked-video", action="store_true", help="Write an OpenFace tracking overlay")
+    parser.add_argument("--recording-id", help="Team recording ID, for example F01_talk1, to write joinable CSVs")
+    parser.add_argument("--reference-video", type=Path, help="Original recording for timestamp alignment of --csv")
     args = parser.parse_args()
+    if args.reference_video and (not args.csv or not args.recording_id):
+        parser.error("--reference-video requires --csv and --recording-id")
+    if args.recording_id is not None and not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", args.recording_id):
+        parser.error("--recording-id must use letters, numbers, underscores, or hyphens")
     if args.csv and (args.tracked_video or args.openface):
         parser.error("--tracked-video and --openface require --video")
     try:
@@ -178,6 +186,12 @@ def main():
                 shutil.copyfile(input_path, csv_path)
             summary = convert_frames(csv_path, run_dir / "face_frames.jsonl", threshold)
             summary["source_file"] = input_path.name
+            if args.recording_id:
+                video = input_path if args.video else args.reference_video
+                if video:
+                    video = video.resolve(strict=True)
+                summary["recording_id"] = args.recording_id
+                summary["team_timeline"] = write_team_tables(run_dir, args.recording_id, video)
             (run_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
             run_dir.rename(output_dir)
     except (OSError, RuntimeError, ValueError, csv.Error, subprocess.CalledProcessError) as error:

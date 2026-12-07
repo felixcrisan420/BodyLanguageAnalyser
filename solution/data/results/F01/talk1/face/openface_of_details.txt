@@ -1,0 +1,11 @@
+Input:D:\Programming\Projects\BodyLanguaeAnalyser\BodyLanguageAnalyser\solution\data\personas\F01\talks\talk1.mp4
+Input full path:D:\Programming\Projects\BodyLanguaeAnalyser\BodyLanguageAnalyser\solution\data\personas\F01\talks\talk1.mp4
+Camera parameters:1750,1750,1280,720
+Output video:openface.avi
+Output csv:openface.csv
+Gaze: 1
+AUs: 1
+Landmarks 2D: 1
+Landmarks 3D: 0
+Pose: 1
+Shape parameters: 0

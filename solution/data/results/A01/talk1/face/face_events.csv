@@ -1,0 +1,24 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+A01_talk1,666,1066,brow_raise,,0.4,,00:00-00:01 eyebrows raised for 0.4 s
+A01_talk1,1966,2967,brow_raise,,1.0,,00:01-00:02 eyebrows raised for 1.0 s
+A01_talk1,3867,4667,brow_raise,,0.8,,00:03-00:04 eyebrows raised for 0.8 s
+A01_talk1,5767,6734,brow_raise,,0.97,,00:05-00:06 eyebrows raised for 1.0 s
+A01_talk1,12601,13101,brow_raise,,0.5,,00:12-00:13 eyebrows raised for 0.5 s
+A01_talk1,13334,14601,brow_raise,,1.27,,00:13-00:14 eyebrows raised for 1.3 s
+A01_talk1,16168,16601,brow_raise,,0.43,,00:16-00:16 eyebrows raised for 0.4 s
+A01_talk1,18135,19102,brow_raise,,0.97,,00:18-00:19 eyebrows raised for 1.0 s
+A01_talk1,21269,21869,brow_raise,,0.6,,00:21-00:21 eyebrows raised for 0.6 s
+A01_talk1,22902,23469,brow_raise,,0.57,,00:22-00:23 eyebrows raised for 0.6 s
+A01_talk1,27769,28603,brow_raise,,0.83,,00:27-00:28 eyebrows raised for 0.8 s
+A01_talk1,29270,29703,brow_raise,,0.43,,00:29-00:29 eyebrows raised for 0.4 s
+A01_talk1,31536,33903,brow_raise,,2.37,,00:31-00:33 eyebrows raised for 2.4 s
+A01_talk1,37837,38271,brow_raise,,0.43,,00:37-00:38 eyebrows raised for 0.4 s
+A01_talk1,38471,39837,brow_raise,,1.37,,00:38-00:39 eyebrows raised for 1.4 s
+A01_talk1,40437,40804,brow_raise,,0.37,,00:40-00:40 eyebrows raised for 0.4 s
+A01_talk1,41004,41838,brow_raise,,0.83,,00:41-00:41 eyebrows raised for 0.8 s
+A01_talk1,42071,43538,brow_raise,,1.47,,00:42-00:43 eyebrows raised for 1.5 s
+A01_talk1,46772,48472,brow_raise,,1.7,,00:46-00:48 eyebrows raised for 1.7 s
+A01_talk1,55173,57273,brow_raise,,2.1,,00:55-00:57 eyebrows raised for 2.1 s
+A01_talk1,63740,66307,brow_raise,,2.57,,01:03-01:06 eyebrows raised for 2.6 s
+A01_talk1,70374,70708,brow_raise,,0.33,,01:10-01:10 eyebrows raised for 0.3 s
+A01_talk1,75008,76108,brow_raise,,1.1,,01:15-01:16 eyebrows raised for 1.1 s

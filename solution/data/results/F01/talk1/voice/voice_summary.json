@@ -1,0 +1,13 @@
+{
+  "recording_id": "F01_talk1",
+  "clock": "audio_pts",
+  "sample_rate_hz": 16000,
+  "window_ms": 1000,
+  "feature_set": "eGeMAPSv02",
+  "opensmile_version": "2.6.0",
+  "pyav_version": "18.1.1",
+  "pause_threshold_dbfs": -45,
+  "min_pause_ms": 200,
+  "baseline_pitch_semitones": 27.79248809814453,
+  "baseline_loudness": 0.1336253359913826
+}

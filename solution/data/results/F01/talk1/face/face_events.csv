@@ -1,0 +1,44 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk1,0,30000,fewer_blinks,,16.5,25.02,"00:00-00:30 17 blinks per minute, normal is 25"
+F01_talk1,399,3151,brow_raise,,2.75,,00:00-00:03 eyebrows raised for 2.8 s
+F01_talk1,3000,6000,horizontal_gaze_change,positive,0.26565,-0.11888461538461538,Horizontal gaze moved from normal
+F01_talk1,3503,4047,brow_raise,,0.54,,00:03-00:04 eyebrows raised for 0.5 s
+F01_talk1,5000,7000,vertical_gaze_change,negative,0.0525,0.33057142857142857,Vertical gaze moved from normal
+F01_talk1,5679,6767,brow_raise,,1.09,,00:05-00:06 eyebrows raised for 1.1 s
+F01_talk1,7000,9000,head_turn,negative,-21.961472287364455,8.800207320027866,Head turned from normal
+F01_talk1,7000,9000,horizontal_gaze_change,positive,0.41655,-0.11888461538461538,Horizontal gaze moved from normal
+F01_talk1,8000,13000,head_pitch_change,negative,-15.232082983552935,11.782467801297429,Head pitch moved from normal
+F01_talk1,8000,13000,vertical_gaze_change,negative,-0.12040000000000001,0.33057142857142857,Vertical gaze moved from normal
+F01_talk1,8591,12687,brow_raise,,4.1,,00:08-00:12 eyebrows raised for 4.1 s
+F01_talk1,9000,12000,head_tilt,negative,-28.023365759848563,-6.1736202425346205,Head tilted towards a shoulder from normal
+F01_talk1,13567,14207,brow_raise,,0.64,,00:13-00:14 eyebrows raised for 0.6 s
+F01_talk1,16000,18000,head_turn,negative,-30.799346277257403,8.800207320027866,Head turned from normal
+F01_talk1,16000,19000,horizontal_gaze_change,positive,0.5443,-0.11888461538461538,Horizontal gaze moved from normal
+F01_talk1,19039,20671,brow_raise,,1.63,,00:19-00:20 eyebrows raised for 1.6 s
+F01_talk1,21167,21903,brow_raise,,0.74,,00:21-00:21 eyebrows raised for 0.7 s
+F01_talk1,22000,24000,head_turn,negative,-23.972554148273645,8.800207320027866,Head turned from normal
+F01_talk1,22000,24000,horizontal_gaze_change,positive,0.43270000000000003,-0.11888461538461538,Horizontal gaze moved from normal
+F01_talk1,24000,27000,vertical_gaze_change,negative,-0.012100000000000001,0.33057142857142857,Vertical gaze moved from normal
+F01_talk1,28000,33000,horizontal_gaze_change,positive,0.6013333333333333,-0.11888461538461538,Horizontal gaze moved from normal
+F01_talk1,29000,31000,head_tilt,positive,13.128918619854863,-6.1736202425346205,Head tilted towards a shoulder from normal
+F01_talk1,29000,33000,head_turn,negative,-45.47647871066934,8.800207320027866,Head turned from normal
+F01_talk1,29311,30191,brow_raise,,0.88,,00:29-00:30 eyebrows raised for 0.9 s
+F01_talk1,30000,60000,fewer_blinks,,14.44,25.02,"00:30-01:00 14 blinks per minute, normal is 25"
+F01_talk1,32063,32559,brow_raise,,0.5,,00:32-00:32 eyebrows raised for 0.5 s
+F01_talk1,32863,33295,brow_raise,,0.43,,00:32-00:33 eyebrows raised for 0.4 s
+F01_talk1,33000,36000,head_pitch_change,negative,-12.433184154338864,11.782467801297429,Head pitch moved from normal
+F01_talk1,33000,35000,vertical_gaze_change,negative,-0.08119047619047619,0.33057142857142857,Vertical gaze moved from normal
+F01_talk1,33599,36159,brow_raise,,2.56,,00:33-00:36 eyebrows raised for 2.6 s
+F01_talk1,36000,38000,head_tilt,negative,-25.078362692876134,-6.1736202425346205,Head tilted towards a shoulder from normal
+F01_talk1,38079,38527,brow_raise,,0.45,,00:38-00:38 eyebrows raised for 0.4 s
+F01_talk1,39119,40351,brow_raise,,1.23,,00:39-00:40 eyebrows raised for 1.2 s
+F01_talk1,40000,45000,horizontal_gaze_change,positive,0.4736,-0.11888461538461538,Horizontal gaze moved from normal
+F01_talk1,40895,41247,brow_raise,,0.35,,00:40-00:41 eyebrows raised for 0.4 s
+F01_talk1,42000,44000,head_turn,negative,-22.9326357501112,8.800207320027866,Head turned from normal
+F01_talk1,47263,47615,brow_raise,,0.35,,00:47-00:47 eyebrows raised for 0.4 s
+F01_talk1,50815,53727,brow_raise,,2.91,,00:50-00:53 eyebrows raised for 2.9 s
+F01_talk1,52000,55000,head_turn,negative,-30.194875803394382,8.800207320027866,Head turned from normal
+F01_talk1,52000,55000,horizontal_gaze_change,positive,0.5721,-0.11888461538461538,Horizontal gaze moved from normal
+F01_talk1,54815,56431,brow_raise,,1.62,,00:54-00:56 eyebrows raised for 1.6 s
+F01_talk1,56831,58751,brow_raise,,1.92,,00:56-00:58 eyebrows raised for 1.9 s
+F01_talk1,59007,60623,brow_raise,,1.62,,00:59-01:00 eyebrows raised for 1.6 s

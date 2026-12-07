@@ -1,0 +1,75 @@
+Combined solution: body (ARBEE), gestures (Mix-StAGE), face (OpenFace 2.0), voice (openSMILE eGeMAPS)
+
+Setup
+[x] 1. solution/ with copies of the four components; Felix/, Claudio/, Darius/ and Adrian/ unchanged
+[x] 2. F01's recordings, normal values, results and the pose models copied into solution/data/
+[x] 3. One venv for everything: openSMILE 2.6.0 and Parselmouth 0.4.7 added (requirements.txt)
+[x] 4. Install OpenFace 2.2.0 and its models, then Choose... in the app (done by Felix, U:\Tools\OpenFace_2.2.0)
+
+Code (all in runs/)
+[x] 5. project.py: one WINDOW_MS for all channels, pose model and OpenFace setting, channel folders
+[x] 6. Body: acceleration uses the time between the middles of the frame gaps (uneven frame times)
+[x] 7. Gestures read the body step's body_frames.csv (the video is tracked once)
+[x] 8. Face: head tilt, eyebrow raise and blink-rate events, runs without normal values too
+[x] 9. Voice: audio timestamp jitter tolerated (Camera app recordings work), window medians for the
+       pitch and loudness changes, voice events (review_voice.py)
+[x] 10. combine.py: combined_windows.csv and all_events.csv
+[x] 11. emphasis.py: label sheets, rater agreement, speaker split, logistic regression per channel and combined,
+        macro-F1, bootstrap interval over test speakers
+[x] 12. steps.py: one function per button; Analyse all and Make all skip a channel that cannot run
+[x] 13. app.py: persona setup with Record / Import per video, normal values per channel, talks with a mark per
+        channel, analyse / review / check buttons, emphasis test, pose model and OpenFace in the top bar,
+        Stop ends the whole process tree
+[x] 14. show_events.py: one timeline bar per channel, gestures under the gesture bar, head and voice values
+
+Checks
+[x] 15. Synthetic tracks: still wrist, constant speed, gap, constant acceleration on talk2's real timestamps,
+        lean sign, windows
+[x] 16. Teammates' tests: python -m unittest test_gestures test_face (7 pass)
+[x] 17. Analyse all on talk1 (with sound), talk2 and scripted (no sound); Make all for F01
+[x] 18. Scripted video against timeline.csv: still hands, lean left/right/forward, hidden right wrist found;
+        lean back not found (depth); waving partly before its step
+[x] 19. Check pitch on talk1: 86% of frames within 100 cents of Praat, 146 near-octave frames
+[x] 20. Face steps with a stand-in for OpenFace (same CSV format, known events): all events found, windows
+        match the body windows; the stand-in output was deleted
+[x] 21. Emphasis test on generated data with a known answer
+[x] 22. App window: screenshot checked, a button run end to end, Stop leaves no processes
+[x] 22b. README: "Full analysis, start to finish" (button and command for every step, in order) and "Every script
+         on its own"; every documented command was run from the project folder
+[x] 22c. Label sheets saved by Excel with ; (Romanian list separator) are read too; checked on generated sheets
+[x] 22d. README: "Install on another machine" with every download (Python, packages, MediaPipe models, OpenFace and
+         its models, Visual C++ runtime, recordings); all links checked, the model download snippet gives files
+         identical to data/checkpoints
+[x] 23a. Real OpenFace on F01's normal video: 2773/2793 frames accepted, frames matched the video timestamps
+[x] 23b. Real OpenFace on talk1: 1237/1242 frames accepted, 43 face events, seen in the events video
+[x] 23c. Events player: smaller video, list of all events, voice pitch/loudness graph, one colour per channel,
+         single gestures as events, face outline + gaze, finger lines, gesture trails, a research note per
+         event and the papers' findings (F); emphasis test also shows body without gestures and gestures only
+[x] 23e. Full screen: a Full screen button in the events player (F, Esc leaves it, the picture keeps its shape,
+         clicks still map to the bars) and in the app (button, F11, Esc); both checked by driving the windows
+[x] 23f. Player: the events list and the current events are drawn live and scroll with the mouse wheel (with
+         scrollbars and a counter); clicking an event jumps to it; the keys have their own strip (no overlap).
+         Checked by driving the player: scroll down/up, click a row (jumped to it), scroll the current events
+[x] 23g. Sound in the player: the talk's sound plays in sync (one clock, frames skipped when behind), follows every
+         jump and pause, M / Sound button mutes; the events video gets the sound track too. Checked with a
+         simulated speaker (within half a frame) and by comparing the events video's sound with the talk's
+[ ] 23h. Listen to it with the real speakers once
+[ ] 23d. Check talk1's 43 face events one by one against the video (many come from the different light/framing)
+[x] 24a. The app's recorder records the microphone into the video (normal, scripted and talks; SOUND,
+         MICROPHONE, SOUND_DELAY_MS in record_persona.py); checked with a simulated camera and microphone:
+         beep within 2 ms, video-only with a warning when the microphone is off, missing or silent
+[ ] 24b. Try it with the real camera and microphone; clap test for the sound delay
+[x] 24d. Scripted video: face steps (turn head left/right, look down, tilt head, raise eyebrows, cover face) and
+         voice steps (higher, lower, louder, quieter, silent) after the body steps, 6.3 min in all;
+         Check script (script_check.py) compares every channel with the timeline; tuning skips these steps.
+         Checked on F01's scripted video (body 6/8, gestures 2/2) and on generated face and voice events
+[ ] 24c. Record F01's normal and scripted videos again (sound, face and voice steps), then Make all,
+         All on scripted and Check script
+[ ] 25. Teammates: + New, normal and scripted videos, Make all; then Tune on all personas
+[ ] 26. Agree the window size with the group (WINDOW_MS = 1000 in project.py)
+[ ] 27. Tune the face, gesture and voice limits once there are marked or labelled recordings
+[ ] 28. Label sheets from 2+ raters for talks of 3+ speakers, then Run emphasis test
+
+How to run
+- python solution\runs\app.py (README.md, "The app")
+- without the window: python solution\runs\steps.py <step> <persona> [talk], e.g. all F01 talk1.mp4

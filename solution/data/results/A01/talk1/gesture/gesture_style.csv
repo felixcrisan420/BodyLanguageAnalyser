@@ -1,0 +1,5 @@
+recording_id,segment,start_ms,end_ms,tracked_s,gestures,gestures_per_min,time_gesturing,share_left,share_right,share_both,mean_duration_s,mean_amplitude,mean_peak_speed,share_high,share_repeated,share_beat_like,dominant_arm
+A01_talk1,00:00-00:30,0,30000,29.9727,8,16.0146,0.2357,0.125,0.75,0.125,0.883,0.7741,2.7112,0.0,0.625,0.375,right
+A01_talk1,00:30-01:00,30000,60000,30.006,5,9.998,0.1999,0.2,0.4,0.4,1.1998,1.1059,3.4152,0.2,0.2,0.2,balanced
+A01_talk1,01:00-01:30,60000,90000,16.57,5,18.105,0.175,0.4,0.6,0.0,0.5798,0.5821,2.4011,0.0,0.2,0.4,balanced
+A01_talk1,all,0,76542,76.5486,18,14.1087,0.2085,0.2222,0.6111,0.1667,0.8868,0.8129,2.8206,0.0556,0.3889,0.3333,right

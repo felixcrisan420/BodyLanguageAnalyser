@@ -1,0 +1,12 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_scripted,60000,90000,beat_change,more,0.5556,0.1379,"01:00-01:30 56% beat-like gestures, normal is 14%"
+F01_scripted,90000,120000,fewer_gestures,,6.8431,19.4753,"01:30-02:00 7 gestures/min, normal is 19"
+F01_scripted,90000,120000,repetition_change,more,1.0,0.3448,"01:30-02:00 100% repeated gestures, normal is 34%"
+F01_scripted,120000,150000,fewer_gestures,,9.34,19.4753,"02:00-02:30 9 gestures/min, normal is 19"
+F01_scripted,120000,150000,bigger_gestures,,0.8541,0.5063,02:00-02:30 gestures 1.7x bigger than normal
+F01_scripted,120000,150000,repetition_change,more,0.75,0.3448,"02:00-02:30 75% repeated gestures, normal is 34%"
+F01_scripted,150000,180000,fewer_gestures,,11.1342,19.4753,"02:30-03:00 11 gestures/min, normal is 19"
+F01_scripted,150000,180000,bigger_gestures,,1.1618,0.5063,02:30-03:00 gestures 2.3x bigger than normal
+F01_scripted,150000,180000,arm_change,right,,,"02:30-03:00 mostly right arm, normally balanced"
+F01_scripted,180000,210000,bigger_gestures,,0.9172,0.5063,03:00-03:30 gestures 1.8x bigger than normal
+F01_scripted,180000,210000,repetition_change,more,0.7778,0.3448,"03:00-03:30 78% repeated gestures, normal is 34%"

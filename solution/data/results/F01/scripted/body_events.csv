@@ -1,0 +1,18 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_scripted,24000,33000,fast_hand,right,38.9012,6.6227,"00:24-00:33 right hand accelerated 5.9x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_scripted,34000,38000,fast_hand,left,27.6921,6.5014,"00:34-00:38 left hand accelerated 4.3x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_scripted,59000,73000,still_hands,both,0.061,0.5274,"00:59-01:13 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+F01_scripted,96000,97000,lean_left,,11.1936,-0.6609,01:36-01:37 leaned 12 deg to your left compared with your normal posture
+F01_scripted,99000,105000,lean_left,,10.4531,-0.6609,01:39-01:45 leaned 11 deg to your left compared with your normal posture
+F01_scripted,101000,105000,still_hands,both,0.0657,0.5274,"01:41-01:45 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+F01_scripted,112000,120000,lean_right,,-17.2011,-0.6609,01:52-02:00 leaned 17 deg to your right compared with your normal posture
+F01_scripted,112000,120000,still_hands,both,0.0838,0.5274,"01:52-02:00 both hands much stiller than normal (0.2x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+F01_scripted,128000,136000,lean_forward,,35.2406,3.4817,"02:08-02:16 leaned 32 deg forward compared with your normal posture (depth is estimated, check the video)"
+F01_scripted,130000,135000,still_hands,both,0.0843,0.5274,"02:10-02:15 both hands much stiller than normal (0.2x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+F01_scripted,142000,150000,still_hands,both,0.0484,0.5274,"02:22-02:30 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+F01_scripted,155000,157000,fast_hand,left,47.8405,6.5014,"02:35-02:37 left hand accelerated 7.4x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_scripted,155000,157000,fast_hand,right,49.915,6.6227,"02:35-02:37 right hand accelerated 7.5x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_scripted,159000,169000,still_hands,both,0.0745,0.5274,"02:39-02:49 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+F01_scripted,174000,175000,fast_hand,right,20.0318,6.6227,"02:54-02:55 right hand accelerated 3.0x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_scripted,183000,194000,fast_hand,right,27.927,6.6227,"03:03-03:14 right hand accelerated 4.2x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_scripted,194000,198000,not_tracked,right,,,"03:14-03:18 right hand not tracked, its movement is unknown"

@@ -34,6 +34,14 @@ CMakeCache.txt
 *.log
 /Felix/data/**/*.jpg
 
+# The combined solution keeps its data the same way (openface.avi is covered by *.avi)
+/solution/data/**/*.mp4
+/solution/data/**/*.mov
+/solution/data/**/*.mkv
+/solution/data/**/*.avi
+/solution/data/**/*.jpg
+# /solution/data/checkpoints/
+
 # Editors and operating systems
 .idea/
 .vscode/

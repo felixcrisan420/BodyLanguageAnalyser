@@ -1,0 +1,4 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk1,9088,11288,long_pause,,2.2,,00:09-00:11 pause of 2.2 s
+F01_talk1,28000,30000,higher_pitch,,34.7157,27.7925,"00:28-00:30 pitch 6.9 semitones higher than usual (204 Hz, usual 137 Hz)"
+F01_talk1,54000,56000,higher_pitch,,31.9367,27.7925,"00:54-00:56 pitch 4.1 semitones higher than usual (174 Hz, usual 137 Hz)"

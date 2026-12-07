@@ -1,0 +1,14 @@
+start_s,end_s,event
+12.276,22.276,none
+32.276,37.276,fast_hand
+47.276,55.276,none
+65.276,71.276,still_hands
+81.276,89.276,none
+99.276,104.276,lean_left
+114.276,119.276,lean_right
+129.276,134.276,lean_forward
+144.276,149.276,lean_back
+159.276,167.276,none
+177.276,182.276,fast_hand
+192.276,197.276,not_tracked
+207.276,215.276,none

@@ -1,0 +1,13 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk2,30000,60000,more_gestures,,30.6301,19.4753,"00:30-01:00 31 gestures/min, normal is 19"
+F01_talk2,30000,60000,repetition_change,more,0.8571,0.3448,"00:30-01:00 86% repeated gestures, normal is 34%"
+F01_talk2,60000,90000,more_gestures,,30.7377,19.4753,"01:00-01:30 31 gestures/min, normal is 19"
+F01_talk2,60000,90000,repetition_change,more,0.7143,0.3448,"01:00-01:30 71% repeated gestures, normal is 34%"
+F01_talk2,90000,120000,repetition_change,more,0.9091,0.3448,"01:30-02:00 91% repeated gestures, normal is 34%"
+F01_talk2,120000,150000,repetition_change,more,0.8333,0.3448,"02:00-02:30 83% repeated gestures, normal is 34%"
+F01_talk2,150000,180000,repetition_change,more,0.8333,0.3448,"02:30-03:00 83% repeated gestures, normal is 34%"
+F01_talk2,150000,180000,arm_change,right,,,"02:30-03:00 mostly right arm, normally balanced"
+F01_talk2,180000,210000,arm_change,right,,,"03:00-03:30 mostly right arm, normally balanced"
+F01_talk2,210000,240000,beat_change,more,0.5,0.1379,"03:30-04:00 50% beat-like gestures, normal is 14%"
+F01_talk2,210000,240000,repetition_change,more,0.8,0.3448,"03:30-04:00 80% repeated gestures, normal is 34%"
+F01_talk2,210000,240000,arm_change,right,,,"03:30-04:00 mostly right arm, normally balanced"

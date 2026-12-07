@@ -1,0 +1,3 @@
+Read the codebase, the papers, out paper and all of the other papers from the /papers folder. You know my implementation in /Felix, look at the other implementations that match each paper and first analyse each codebase and see what they do
+compared to the papers and our paper. Understand everything that is currecntly happening and in the next message we'll have to combine all of them into an all-in-one solution, which will be in the /solution folder, without replacing the other
+folders. I have also attached the HTML presentation which we presented in front of the class.

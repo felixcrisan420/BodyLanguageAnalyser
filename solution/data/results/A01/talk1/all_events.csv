@@ -1,0 +1,57 @@
+recording_id,channel,start_ms,end_ms,event,side,value,usual,message
+A01_talk1,face,666,1066,brow_raise,,0.4,,00:00-00:01 eyebrows raised for 0.4 s
+A01_talk1,face,1966,2967,brow_raise,,1.0,,00:01-00:02 eyebrows raised for 1.0 s
+A01_talk1,face,3867,4667,brow_raise,,0.8,,00:03-00:04 eyebrows raised for 0.8 s
+A01_talk1,gestures,4400,4700,gesture,right,0.5905,,"00:04.4-00:04.7 right arm, 0.3 s, size 0.59 shoulder widths, middle, beat-like"
+A01_talk1,body,5000,7000,not_tracked,right,,,"00:05-00:07 right hand not tracked, its movement is unknown"
+A01_talk1,face,5767,6734,brow_raise,,0.97,,00:05-00:06 eyebrows raised for 1.0 s
+A01_talk1,gestures,6634,7467,gesture,both,0.929,,"00:06.6-00:07.5 both arms, 0.8 s, size 0.93 shoulder widths, middle, pattern P1 (2x)"
+A01_talk1,gestures,7800,8934,gesture,right,0.9789,,"00:07.8-00:08.9 right arm, 1.1 s, size 0.98 shoulder widths, middle, pattern P2 (3x)"
+A01_talk1,body,8000,12000,fast_hand,right,15.8929,2.5667,"00:08-00:12 right hand accelerated 6.2x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,gestures,10034,11801,gesture,right,1.4626,,"00:10.0-00:11.8 right arm, 1.8 s, size 1.46 shoulder widths, middle"
+A01_talk1,face,12601,13101,brow_raise,,0.5,,00:12-00:13 eyebrows raised for 0.5 s
+A01_talk1,body,13000,14000,fast_hand,left,6.0045,1.8676,"00:13-00:14 left hand accelerated 3.2x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,face,13334,14601,brow_raise,,1.27,,00:13-00:14 eyebrows raised for 1.3 s
+A01_talk1,gestures,14034,14968,gesture,right,0.756,,"00:14.0-00:15.0 right arm, 0.9 s, size 0.76 shoulder widths, middle, pattern P1 (2x)"
+A01_talk1,face,16168,16601,brow_raise,,0.43,,00:16-00:16 eyebrows raised for 0.4 s
+A01_talk1,face,18135,19102,brow_raise,,0.97,,00:18-00:19 eyebrows raised for 1.0 s
+A01_talk1,gestures,19735,20669,gesture,right,0.607,,"00:19.7-00:20.7 right arm, 0.9 s, size 0.61 shoulder widths, middle, pattern P3 (2x)"
+A01_talk1,body,20000,22000,fast_hand,right,9.6992,2.5667,"00:20-00:22 right hand accelerated 3.8x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,gestures,21202,21902,gesture,right,0.5444,,"00:21.2-00:21.9 right arm, 0.7 s, size 0.54 shoulder widths, middle, beat-like, pattern P3 (2x)"
+A01_talk1,face,21269,21869,brow_raise,,0.6,,00:21-00:21 eyebrows raised for 0.6 s
+A01_talk1,face,22902,23469,brow_raise,,0.57,,00:22-00:23 eyebrows raised for 0.6 s
+A01_talk1,voice,23000,25000,louder,,0.5811,0.3405,00:23-00:25 voice 1.7x louder than usual
+A01_talk1,face,27769,28603,brow_raise,,0.83,,00:27-00:28 eyebrows raised for 0.8 s
+A01_talk1,gestures,28536,29003,gesture,left,0.3243,,"00:28.5-00:29.0 left arm, 0.5 s, size 0.32 shoulder widths, middle, beat-like"
+A01_talk1,face,29270,29703,brow_raise,,0.43,,00:29-00:29 eyebrows raised for 0.4 s
+A01_talk1,body,30000,31000,fast_hand,right,9.6154,2.5667,"00:30-00:31 right hand accelerated 3.7x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,gestures,30170,30603,gesture,right,0.7338,,"00:30.2-00:30.6 right arm, 0.4 s, size 0.73 shoulder widths, middle, pattern P2 (3x)"
+A01_talk1,face,31536,33903,brow_raise,,2.37,,00:31-00:33 eyebrows raised for 2.4 s
+A01_talk1,face,37837,38271,brow_raise,,0.43,,00:37-00:38 eyebrows raised for 0.4 s
+A01_talk1,face,38471,39837,brow_raise,,1.37,,00:38-00:39 eyebrows raised for 1.4 s
+A01_talk1,gestures,39771,41104,gesture,right,0.5525,,"00:39.8-00:41.1 right arm, 1.3 s, size 0.55 shoulder widths, low"
+A01_talk1,face,40437,40804,brow_raise,,0.37,,00:40-00:40 eyebrows raised for 0.4 s
+A01_talk1,face,41004,41838,brow_raise,,0.83,,00:41-00:41 eyebrows raised for 0.8 s
+A01_talk1,voice,41450,43790,long_pause,,2.34,,00:41-00:43 pause of 2.3 s
+A01_talk1,face,42071,43538,brow_raise,,1.47,,00:42-00:43 eyebrows raised for 1.5 s
+A01_talk1,face,46772,48472,brow_raise,,1.7,,00:46-00:48 eyebrows raised for 1.7 s
+A01_talk1,body,47000,49000,not_tracked,right,,,"00:47-00:49 right hand not tracked, its movement is unknown"
+A01_talk1,gestures,48305,48872,gesture,left,0.566,,"00:48.3-00:48.9 left arm, 0.6 s, size 0.57 shoulder widths, middle, beat-like"
+A01_talk1,body,53000,57000,fast_hand,right,14.2889,2.5667,"00:53-00:57 right hand accelerated 5.6x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,gestures,53006,55006,gesture,both,2.1042,,"00:53.0-00:55.0 both arms, 2.0 s, size 2.10 shoulder widths, high"
+A01_talk1,body,55000,56000,fast_hand,left,7.6796,1.8676,"00:55-00:56 left hand accelerated 4.1x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,face,55173,57273,brow_raise,,2.1,,00:55-00:57 eyebrows raised for 2.1 s
+A01_talk1,gestures,55306,56973,gesture,both,1.5729,,"00:55.3-00:57.0 both arms, 1.7 s, size 1.57 shoulder widths, middle"
+A01_talk1,voice,58000,60000,quieter,,0.2008,0.3405,00:58-01:00 voice 1.7x quieter than usual
+A01_talk1,gestures,60006,60906,gesture,right,0.8398,,"01:00.0-01:00.9 right arm, 0.9 s, size 0.84 shoulder widths, middle"
+A01_talk1,body,61000,62000,fast_hand,right,9.064,2.5667,"01:01-01:02 right hand accelerated 3.5x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,gestures,61607,62307,gesture,right,0.69,,"01:01.6-01:02.3 right arm, 0.7 s, size 0.69 shoulder widths, middle"
+A01_talk1,body,63000,64000,fast_hand,left,5.7171,1.8676,"01:03-01:04 left hand accelerated 3.1x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,face,63740,66307,brow_raise,,2.57,,01:03-01:06 eyebrows raised for 2.6 s
+A01_talk1,gestures,63773,64307,gesture,left,0.2912,,"01:03.8-01:04.3 left arm, 0.5 s, size 0.29 shoulder widths, middle, beat-like"
+A01_talk1,body,64000,66000,not_tracked,left,,,"01:04-01:06 left hand not tracked, its movement is unknown"
+A01_talk1,gestures,65740,66174,gesture,left,0.2622,,"01:05.7-01:06.2 left arm, 0.4 s, size 0.26 shoulder widths, middle, beat-like"
+A01_talk1,body,69000,70000,fast_hand,right,11.7052,2.5667,"01:09-01:10 right hand accelerated 4.6x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,gestures,69207,69541,gesture,right,0.8273,,"01:09.2-01:09.5 right arm, 0.3 s, size 0.83 shoulder widths, middle, pattern P2 (3x)"
+A01_talk1,face,70374,70708,brow_raise,,0.33,,01:10-01:10 eyebrows raised for 0.3 s
+A01_talk1,face,75008,76108,brow_raise,,1.1,,01:15-01:16 eyebrows raised for 1.1 s

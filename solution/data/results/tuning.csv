@@ -1,0 +1,5 @@
+limit,in_use,suggested,group_f1_in_use,group_f1_tuned
+STILL,0.3,0.3,0.316,0.316
+STILL_MS,3000,3000,0.316,0.316
+LEAN_DEG,10,10,1.0,1.0
+PITCH_DEG,20,20,0.5,0.5

@@ -1,0 +1,13 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+A01_talk1,5000,7000,not_tracked,right,,,"00:05-00:07 right hand not tracked, its movement is unknown"
+A01_talk1,8000,12000,fast_hand,right,15.8929,2.5667,"00:08-00:12 right hand accelerated 6.2x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,13000,14000,fast_hand,left,6.0045,1.8676,"00:13-00:14 left hand accelerated 3.2x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,20000,22000,fast_hand,right,9.6992,2.5667,"00:20-00:22 right hand accelerated 3.8x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,30000,31000,fast_hand,right,9.6154,2.5667,"00:30-00:31 right hand accelerated 3.7x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,47000,49000,not_tracked,right,,,"00:47-00:49 right hand not tracked, its movement is unknown"
+A01_talk1,53000,57000,fast_hand,right,14.2889,2.5667,"00:53-00:57 right hand accelerated 5.6x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,55000,56000,fast_hand,left,7.6796,1.8676,"00:55-00:56 left hand accelerated 4.1x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,61000,62000,fast_hand,right,9.064,2.5667,"01:01-01:02 right hand accelerated 3.5x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,63000,64000,fast_hand,left,5.7171,1.8676,"01:03-01:04 left hand accelerated 3.1x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+A01_talk1,64000,66000,not_tracked,left,,,"01:04-01:06 left hand not tracked, its movement is unknown"
+A01_talk1,69000,70000,fast_hand,right,11.7052,2.5667,"01:09-01:10 right hand accelerated 4.6x more than usual. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"

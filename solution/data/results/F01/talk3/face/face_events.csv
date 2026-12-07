@@ -1,0 +1,20 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk3,0,3520,brow_raise,,3.52,,00:00-00:03 eyebrows raised for 3.5 s
+F01_talk3,7184,9536,brow_raise,,2.35,,00:07-00:09 eyebrows raised for 2.4 s
+F01_talk3,9776,12832,brow_raise,,3.06,,00:09-00:12 eyebrows raised for 3.1 s
+F01_talk3,12000,14000,horizontal_gaze_change,positive,0.501551724137931,-0.07947527472527471,Horizontal gaze moved from normal
+F01_talk3,13920,14864,brow_raise,,0.94,,00:13-00:14 eyebrows raised for 0.9 s
+F01_talk3,15888,19280,brow_raise,,3.39,,00:15-00:19 eyebrows raised for 3.4 s
+F01_talk3,21000,24000,head_turn,negative,-34.65655360160667,3.5829450496364688,Head turned from normal
+F01_talk3,21000,24000,horizontal_gaze_change,positive,0.532483870967742,-0.07947527472527471,Horizontal gaze moved from normal
+F01_talk3,24400,25024,brow_raise,,0.62,,00:24-00:25 eyebrows raised for 0.6 s
+F01_talk3,26000,28000,horizontal_gaze_change,positive,0.28876666666666667,-0.07947527472527471,Horizontal gaze moved from normal
+F01_talk3,29616,29920,brow_raise,,0.3,,00:29-00:29 eyebrows raised for 0.3 s
+F01_talk3,30816,35136,brow_raise,,4.32,,00:30-00:35 eyebrows raised for 4.3 s
+F01_talk3,35904,36432,brow_raise,,0.53,,00:35-00:36 eyebrows raised for 0.5 s
+F01_talk3,38128,38624,brow_raise,,0.5,,00:38-00:38 eyebrows raised for 0.5 s
+F01_talk3,39152,41552,brow_raise,,2.4,,00:39-00:41 eyebrows raised for 2.4 s
+F01_talk3,43936,45872,brow_raise,,1.94,,00:43-00:45 eyebrows raised for 1.9 s
+F01_talk3,46672,47104,brow_raise,,0.43,,00:46-00:47 eyebrows raised for 0.4 s
+F01_talk3,47360,47888,brow_raise,,0.53,,00:47-00:47 eyebrows raised for 0.5 s
+F01_talk3,58992,60720,brow_raise,,1.73,,00:58-01:00 eyebrows raised for 1.7 s

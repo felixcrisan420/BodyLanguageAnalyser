@@ -58,13 +58,22 @@ Checks
 [x] 24a. The app's recorder records the microphone into the video (normal, scripted and talks; SOUND,
          MICROPHONE, SOUND_DELAY_MS in record_persona.py); checked with a simulated camera and microphone:
          beep within 2 ms, video-only with a warning when the microphone is off, missing or silent
-[ ] 24b. Try it with the real camera and microphone; clap test for the sound delay
+[x] 24b. Recorded with the real camera and microphone (F01's new normal and scripted videos have sound)
+[ ] 24e. Clap test for the sound delay (SOUND_DELAY_MS)
 [x] 24d. Scripted video: face steps (turn head left/right, look down, tilt head, raise eyebrows, cover face) and
          voice steps (higher, lower, louder, quieter, silent) after the body steps, 6.3 min in all;
          Check script (script_check.py) compares every channel with the timeline; tuning skips these steps.
          Checked on F01's scripted video (body 6/8, gestures 2/2) and on generated face and voice events
-[ ] 24c. Record F01's normal and scripted videos again (sound, face and voice steps), then Make all,
-         All on scripted and Check script
+[x] 24c. F01's normal and scripted videos recorded again (by Felix), Make all (voice normal 131 Hz), All on
+         scripted. Check script: body 7/8, gestures 2/2, face 6/6, voice 3/5 (pitch steps missed: only 1-2 semitones)
+[x] 24f. Check videos again (button in Persona setup, steps.py check_videos): video details, sound, body in view
+         (from the body tracking) and the timeline (missing, unreadable, unknown steps, not fitting the video,
+         body steps only); checked on a test video and on F01
+[ ] 24g. Decide on the pitch limits (PITCH_ST, MIN_DURATION_MS) or exaggerate the pitch steps when recording
+[x] 24h. Fix: frames made contiguous before tracking (arbee_body.read_frames). A01's 1552x1552 normal video had no
+         body found in any frame; now 100% shoulders, 99% wrists. A01 body + gesture normal values and talk1 redone.
+         Check videos again warns about empty body normal values, the app shows Body ! empty
+[ ] 24i. A01: All on the scripted row, then Check script
 [ ] 25. Teammates: + New, normal and scripted videos, Make all; then Tune on all personas
 [ ] 26. Agree the window size with the group (WINDOW_MS = 1000 in project.py)
 [ ] 27. Tune the face, gesture and voice limits once there are marked or labelled recordings

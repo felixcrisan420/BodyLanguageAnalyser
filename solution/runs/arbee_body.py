@@ -132,7 +132,8 @@ def read_frames(path, start_ms=None, end_ms=None):
                 continue
             if end_ms is not None and ms >= end_ms:
                 break
-            yield ms, frame.to_ndarray(format="rgb24")
+            # contiguous: for some widths (e.g. 1552) PyAV pads every row, and MediaPipe would read a scrambled picture
+            yield ms, np.ascontiguousarray(frame.to_ndarray(format="rgb24"))
 
 
 def video_span(path):

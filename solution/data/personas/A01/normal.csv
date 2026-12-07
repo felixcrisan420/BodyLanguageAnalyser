@@ -1,0 +1,7 @@
+persona,name,feature,usual,valid_windows,video,fps,model
+A01,Adrian01,left_wrist_speed,0.0966,100,normal.mp4,29.8,full
+A01,Adrian01,right_wrist_speed,0.0932,101,normal.mp4,29.8,full
+A01,Adrian01,left_wrist_accel,1.1808,100,normal.mp4,29.8,full
+A01,Adrian01,right_wrist_accel,0.9459,101,normal.mp4,29.8,full
+A01,Adrian01,torso_lean_deg,-0.2963,101,normal.mp4,29.8,full
+A01,Adrian01,torso_pitch_deg,9.688,101,normal.mp4,29.8,full

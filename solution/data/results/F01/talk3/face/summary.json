@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "total_frames": 1849,
+  "tracking_success_frames": 1849,
+  "accepted_frames": 1848,
+  "accepted_frame_fraction": 0.9994591671173607,
+  "min_tracking_confidence": 0.8,
+  "last_timestamp_s": 61.424,
+  "source_file": "talk3.mp4",
+  "recording_id": "F01_talk3",
+  "team_timeline": "video_pts"
+}

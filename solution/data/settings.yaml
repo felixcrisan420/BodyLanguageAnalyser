@@ -6,24 +6,30 @@ personas:
     videos:
       normal:
         file: data/personas/F01/normal.mp4
-        recorded: 2026-12-05 15:53
+        recorded: 2026-12-07 19:47
+        imported: false
         size: 2560x1440
-        fps: 27.9
+        fps: 26.4
         seconds: 100.0
-        shoulders: 1.0
-        wrists: 1.0
-        hips: 1.0
+        sound: true
         warnings: []
+        shoulders: 1.0
+        wrists: 0.97
+        hips: 1.0
+        checked: 2026-12-07 21:09
       scripted:
         file: data/personas/F01/scripted.mp4
-        recorded: 2026-12-05 15:57
+        recorded: 2026-12-07 19:54
+        imported: false
         size: 2560x1440
-        fps: 27.6
-        seconds: 213.0
-        shoulders: 1.0
-        wrists: 1.0
-        hips: 1.0
+        fps: 26.2
+        seconds: 378.0
+        sound: true
         warnings: []
+        shoulders: 1.0
+        wrists: 0.95
+        hips: 1.0
+        checked: 2026-12-07 21:09
       talk2:
         file: data/personas/F01/talks/talk2.mp4
         recorded: 2026-12-05 16:03
@@ -38,6 +44,32 @@ personas:
     name: Adrian01
     first_name: Adrian
     created: '2026-12-07'
+    videos:
+      normal:
+        file: data/personas/A01/normal.mp4
+        recorded: 2026-12-07 20:13
+        imported: true
+        size: 1552x1552
+        fps: 29.8
+        seconds: 100.0
+        sound: true
+        warnings:
+        - The video is only 1552x1552
+        shoulders: 1.0
+        wrists: 0.99
+        hips: 1.0
+        checked: 2026-12-07 21:22
+      scripted:
+        file: data/personas/A01/scripted.mp4
+        recorded: 2026-12-07 21:06
+        imported: true
+        size: 1552x1552
+        fps: 29.7
+        seconds: 378.0
+        sound: true
+        warnings:
+        - The video is only 1552x1552
+        checked: 2026-12-07 21:22
   C01:
     name: Claudio01
     first_name: Claudio
@@ -50,5 +82,5 @@ limits:
   STILL: 0.3
   STILL_MS: 3000
   LEAN_DEG: 10
-  PITCH_DEG: 20
+  PITCH_DEG: 25
 openface: U:\Tools\OpenFace_2.2.0\OpenFace_2.2.0_win_x64\OpenFace_2.2.0_win_x64\FeatureExtraction.exe

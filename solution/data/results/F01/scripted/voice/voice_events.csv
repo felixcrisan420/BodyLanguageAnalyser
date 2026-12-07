@@ -1,0 +1,24 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_scripted,22817,49247,long_pause,,26.43,,00:22-00:49 pause of 26.4 s
+F01_scripted,49000,51000,louder,,0.3506,0.1997,00:49-00:51 voice 1.8x louder than normal
+F01_scripted,56137,83377,long_pause,,27.24,,00:56-01:23 pause of 27.2 s
+F01_scripted,90707,145177,long_pause,,54.47,,01:30-02:25 pause of 54.5 s
+F01_scripted,145187,160937,long_pause,,15.75,,02:25-02:40 pause of 15.8 s
+F01_scripted,167000,169000,higher_pitch,,30.0487,27.0007,"02:47-02:49 pitch 3.0 semitones higher than normal (156 Hz, normal 131 Hz)"
+F01_scripted,168707,208707,long_pause,,40.0,,02:48-03:28 pause of 40.0 s
+F01_scripted,214017,224047,long_pause,,10.03,,03:34-03:44 pause of 10.0 s
+F01_scripted,229267,239537,long_pause,,10.27,,03:49-03:59 pause of 10.3 s
+F01_scripted,239817,253947,long_pause,,14.13,,03:59-04:13 pause of 14.1 s
+F01_scripted,254000,256000,higher_pitch,,31.7053,27.0007,"04:14-04:16 pitch 4.7 semitones higher than normal (172 Hz, normal 131 Hz)"
+F01_scripted,257000,259000,higher_pitch,,34.2007,27.0007,"04:17-04:19 pitch 7.2 semitones higher than normal (198 Hz, normal 131 Hz)"
+F01_scripted,258507,269307,long_pause,,10.8,,04:18-04:29 pause of 10.8 s
+F01_scripted,273657,285247,long_pause,,11.59,,04:33-04:45 pause of 11.6 s
+F01_scripted,285000,287000,higher_pitch,,32.4935,27.0007,"04:45-04:47 pitch 5.5 semitones higher than normal (180 Hz, normal 131 Hz)"
+F01_scripted,287857,299047,long_pause,,11.19,,04:47-04:59 pause of 11.2 s
+F01_scripted,299000,302000,louder,,0.347,0.1997,04:59-05:02 voice 1.7x louder than normal
+F01_scripted,303807,314167,long_pause,,10.36,,05:03-05:14 pause of 10.4 s
+F01_scripted,318617,328987,long_pause,,10.37,,05:18-05:28 pause of 10.4 s
+F01_scripted,329000,333000,louder,,0.486,0.1997,05:29-05:33 voice 2.4x louder than normal
+F01_scripted,333207,344137,long_pause,,10.93,,05:33-05:44 pause of 10.9 s
+F01_scripted,345000,347000,quieter,,0.1129,0.1997,05:45-05:47 voice 1.8x quieter than normal
+F01_scripted,348557,374607,long_pause,,26.05,,05:48-06:14 pause of 26.1 s

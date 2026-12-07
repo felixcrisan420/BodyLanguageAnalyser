@@ -8,6 +8,6 @@
   "pyav_version": "18.1.1",
   "pause_threshold_dbfs": -45,
   "min_pause_ms": 200,
-  "baseline_pitch_semitones": 25.355728149414062,
-  "baseline_loudness": 0.3405036926269531
+  "baseline_pitch_semitones": 25.219368934631348,
+  "baseline_loudness": 0.10895174741744995
 }

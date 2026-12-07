@@ -152,6 +152,13 @@ def openface():
     return Path(found) if found else None
 
 
+def has_values(path):
+    """True when the body normal values (normal.csv) have at least one number."""
+    import csv
+    with open(path, newline="") as file:
+        return any(row["usual"] for row in csv.DictReader(file))
+
+
 def has_audio(path):
     import av  # loaded only here, so the app window starts without it
     try:

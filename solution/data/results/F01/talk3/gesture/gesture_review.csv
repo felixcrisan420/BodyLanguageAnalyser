@@ -1,0 +1,2 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk3,0,30000,arm_change,right,,,"00:00-00:30 mostly right arm, normally balanced"

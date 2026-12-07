@@ -134,7 +134,7 @@ One window, one button per step. Each button runs its step in the background, it
 |---|---|
 | Top bar | **Pose model** (lite / full / heavy), **CPU processes** for tracking, **OpenFace** location, **Full screen (F11)** (Esc leaves it) |
 | **Personas** | everyone recorded; **+ New** gives the next ID (`F01`, `G01`, ...); `3/3` = setup done |
-| **Persona setup** | 1 normal video, 2 scripted video (**Record** in the app with the camera and microphone, or **Import...** a Camera app video), 3 normal values per channel |
+| **Persona setup** | 1 normal video, 2 scripted video (**Record** in the app with the camera and microphone, or **Import...** a Camera app video), 3 normal values per channel; **Check videos again** looks at both videos once more (see below) |
 | **Body event limits** | tunes the body event limits on the scripted timelines (your ARBEE tuner) |
 | **Emphasis test** | the paper's hypothesis test, once label sheets exist |
 | **Talks** | every talk and the persona's scripted video, with a mark per channel: ✓ done, - not yet, "no sound" |
@@ -196,6 +196,7 @@ The steps are `STEPS` at the top of
 | (one channel) | **Body**, **Gestures**, **Face** or **Voice** | `python solution\runs\steps.py normal_body G01` (`normal_gestures`, `normal_face`, `normal_voice`) | one of the files above |
 | Analyse the scripted video | **Analyse: All** on the `scripted` row | `python solution\runs\steps.py all G01 scripted.mp4` | `data/results/G01/scripted/` |
 | Check every channel against the script | **Check script** | `python solution\runs\steps.py script G01` | `data/results/G01/scripted/script_check.csv` |
+| Check the videos again (after copying a video or `timeline.csv` in by hand) | **Check videos again** (top right of Persona setup) | `python solution\runs\steps.py check_videos G01` | the videos' details and warnings in `data/settings.yaml`, shown in the app |
 
 - Gestures need Body first (they use its wrist tracks); Face needs OpenFace; Voice needs the normal video with sound.
 - Make the normal values again when the normal video or the pose model changes (the app shows `!`).
@@ -499,6 +500,7 @@ Each file has its settings at the top. The main ones:
 | Where | Change | Why |
 |---|---|---|
 | `arbee_body.py` | acceleration divides by the time between the middles of the two frame gaps | the recordings have uneven frame gaps (24-73 ms); a constant acceleration of 2.0 read 1.66-2.52 before, exactly 2.00 now |
+| `arbee_body.py` | every video frame is made contiguous in memory before tracking | for some widths (A01's 1552x1552 videos) PyAV pads each row, MediaPipe read a scrambled picture and found no body in any frame |
 | `audio.py` | audio timestamps may jitter by up to half an audio frame | the Windows Camera app's audio jitters by ±0.3 ms; the voice component stopped with "Audio timestamps overlap" on every such recording |
 | `voice_analysis.py` | pitch and loudness changes use the window median | the normal value is a median; with the window mean, octave errors made a talk compared with itself +2.2 semitones "higher" in half of all windows |
 | `review_voice.py` (new) | voice events in the same columns as the other channels | the voice component had none, so the timeline could not show pitch or pause changes |
@@ -538,10 +540,16 @@ Each file has its settings at the top. The main ones:
   scrolling with the time, the voice graph, the notes), the findings card, and a talk without face and voice.
 - The emphasis test on generated data with known answers (a channel without information scored at chance, the
   combined model beat the best single channel).
-- **Check script** on F01's scripted video (recorded with the body steps only): body found 6 of 8 steps (not lean back
-  and one fast-hands step), gestures 2 of 2, 1 body false alarm while talking normally. With generated face and voice
-  events for the new steps, every found, missed and false-alarm case was counted right, and the tuner reads the new
-  timeline and skips its face and voice steps.
+- **Check script** on F01's new scripted video (6:18 min, recorded with sound and the face and voice steps):
+  body 7 of 8 steps (lean back missed), gestures 2 of 2, face 6 of 6, voice 3 of 5 (louder, quieter and silence
+  found; the higher and lower voice changed the pitch only by about 1-2 semitones, below the 3 semitone limit).
+  False alarms while talking normally: body 7, face 9, voice 8. With generated events every found, missed and
+  false-alarm case was counted right, and the tuner reads the new timeline and skips its face and voice steps.
+- A01's normal video (1552x1552): before the fix no body was found in any of its 2,982 frames, after it the
+  shoulders were found in 100% and the wrists in 99%; A01's body and gesture normal values and talk1 were made again.
+- **Check videos again**: it also warns when the body normal values are empty. On a test video it reported a missing timeline, an unreadable one, one from another
+  recording (its times did not fit the video) with an unknown step and no face or voice steps, and hips out of
+  view during a lean step; a fitting timeline gave no warning. On F01 it found no problems.
 - Recording with sound, with a simulated camera and microphone (nothing was recorded for real): a beep at a known
   moment lands within 2 ms of it; with the sound off, without a microphone and with a silent microphone the video
   is still saved, with a warning; openSMILE reads the recorded sound.
@@ -551,11 +559,9 @@ Each file has its settings at the top. The main ones:
 - **Face events depend on the normal video**: talk1 was filmed in other light and framing than F01's normal video,
   so it had 43 face events (gaze and head angles differ from normal). Make the normal values in the same spot and
   light as the talks.
-- **F01's videos are older than the recorder's sound and the face and voice steps**: there are no normal voice values
-  (talk1 is compared with itself) and the scripted video can only check the body. Record the normal and the
-  scripted video again, then **Make all**, **All** on `scripted` and **Check script**.
-- **The face and voice steps are new**: whether every channel finds them has only been checked with generated
-  events. The first real scripted video will show it.
+- **The pitch steps were not found** in F01's scripted video (see "Checks run"): either change the pitch more in
+  those steps, or lower `PITCH_ST` / `MIN_DURATION_MS` in `runs/review_voice.py`. The false alarms while talking
+  normally (body 7, face 9, voice 8 in 6 min) show the limits are not tuned yet.
 - **Sound and picture in the app's recordings** are matched on the computer's clock. The camera's own delay (often
   50-150 ms for webcams) is not measured, so the sound can come slightly before the picture. Check once: clap in
   front of the camera and look at the recording frame by frame; if the clap is heard before the hands meet, set

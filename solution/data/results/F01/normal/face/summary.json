@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "total_frames": 2793,
-  "tracking_success_frames": 2790,
-  "accepted_frames": 2773,
-  "accepted_frame_fraction": 0.9928392409595417,
+  "total_frames": 2639,
+  "tracking_success_frames": 2548,
+  "accepted_frames": 2526,
+  "accepted_frame_fraction": 0.9571807502841986,
   "min_tracking_confidence": 0.8,
-  "last_timestamp_s": 100.031,
+  "last_timestamp_s": 100.005,
   "source_file": "normal.mp4",
   "recording_id": "F01_normal",
   "team_timeline": "video_pts"

@@ -1,0 +1,52 @@
+recording_id,channel,start_ms,end_ms,event,side,value,usual,message
+F01_talk3,gestures,0,30000,arm_change,right,,,"00:00-00:30 mostly right arm, normally balanced"
+F01_talk3,face,0,3520,brow_raise,,3.52,,00:00-00:03 eyebrows raised for 3.5 s
+F01_talk3,voice,3000,5000,higher_pitch,,31.6847,27.0007,"00:03-00:05 pitch 4.7 semitones higher than normal (171 Hz, normal 131 Hz)"
+F01_talk3,voice,3000,14000,louder,,0.4246,0.1997,00:03-00:14 voice 2.1x louder than normal
+F01_talk3,gestures,5680,7344,gesture,both,0.9874,,"00:05.7-00:07.3 both arms, 1.7 s, size 0.99 shoulder widths, middle, pattern P1 (2x)"
+F01_talk3,face,7184,9536,brow_raise,,2.35,,00:07-00:09 eyebrows raised for 2.4 s
+F01_talk3,gestures,8208,8800,gesture,right,0.4672,,"00:08.2-00:08.8 right arm, 0.6 s, size 0.47 shoulder widths, middle, beat-like, pattern P2 (3x)"
+F01_talk3,face,9776,12832,brow_raise,,3.06,,00:09-00:12 eyebrows raised for 3.1 s
+F01_talk3,gestures,9968,11328,gesture,both,0.6072,,"00:10.0-00:11.3 both arms, 1.4 s, size 0.61 shoulder widths, middle"
+F01_talk3,face,12000,14000,horizontal_gaze_change,positive,0.501551724137931,-0.07947527472527471,00:12-00:14 Horizontal gaze moved from normal
+F01_talk3,gestures,13728,16320,gesture,both,0.3794,,"00:13.7-00:16.3 both arms, 2.6 s, size 0.38 shoulder widths, middle"
+F01_talk3,face,13920,14864,brow_raise,,0.94,,00:13-00:14 eyebrows raised for 0.9 s
+F01_talk3,voice,15000,20000,louder,,0.3583,0.1997,00:15-00:20 voice 1.8x louder than normal
+F01_talk3,gestures,15648,17712,gesture,right,0.4969,,"00:15.6-00:17.7 right arm, 2.1 s, size 0.50 shoulder widths, middle"
+F01_talk3,face,15888,19280,brow_raise,,3.39,,00:15-00:19 eyebrows raised for 3.4 s
+F01_talk3,gestures,18784,19440,gesture,right,0.3806,,"00:18.8-00:19.4 right arm, 0.7 s, size 0.38 shoulder widths, middle, beat-like"
+F01_talk3,gestures,20800,21200,gesture,right,0.2719,,"00:20.8-00:21.2 right arm, 0.4 s, size 0.27 shoulder widths, middle, beat-like"
+F01_talk3,face,21000,24000,head_turn,negative,-34.65655360160667,3.5829450496364688,00:21-00:24 Head turned from normal
+F01_talk3,face,21000,24000,horizontal_gaze_change,positive,0.532483870967742,-0.07947527472527471,00:21-00:24 Horizontal gaze moved from normal
+F01_talk3,voice,21000,23000,higher_pitch,,30.293,27.0007,"00:21-00:23 pitch 3.3 semitones higher than normal (158 Hz, normal 131 Hz)"
+F01_talk3,voice,21000,23000,louder,,0.453,0.1997,00:21-00:23 voice 2.3x louder than normal
+F01_talk3,voice,22363,24573,long_pause,,2.21,,00:22-00:24 pause of 2.2 s
+F01_talk3,voice,24000,26000,higher_pitch,,31.2218,27.0007,"00:24-00:26 pitch 4.2 semitones higher than normal (167 Hz, normal 131 Hz)"
+F01_talk3,voice,24000,27000,louder,,0.3567,0.1997,00:24-00:27 voice 1.8x louder than normal
+F01_talk3,face,24400,25024,brow_raise,,0.62,,00:24-00:25 eyebrows raised for 0.6 s
+F01_talk3,face,26000,28000,horizontal_gaze_change,positive,0.28876666666666667,-0.07947527472527471,00:26-00:28 Horizontal gaze moved from normal
+F01_talk3,gestures,26384,26896,gesture,both,0.6638,,"00:26.4-00:26.9 both arms, 0.5 s, size 0.66 shoulder widths, middle, pattern P2 (3x)"
+F01_talk3,gestures,27856,29008,gesture,both,0.7557,,"00:27.9-00:29.0 both arms, 1.2 s, size 0.76 shoulder widths, middle, pattern P1 (2x)"
+F01_talk3,voice,28000,33000,louder,,0.4431,0.1997,00:28-00:33 voice 2.2x louder than normal
+F01_talk3,face,29616,29920,brow_raise,,0.3,,00:29-00:29 eyebrows raised for 0.3 s
+F01_talk3,face,30816,35136,brow_raise,,4.32,,00:30-00:35 eyebrows raised for 4.3 s
+F01_talk3,gestures,32800,34208,gesture,right,0.6022,,"00:32.8-00:34.2 right arm, 1.4 s, size 0.60 shoulder widths, middle"
+F01_talk3,voice,34000,41000,louder,,0.4254,0.1997,00:34-00:41 voice 2.1x louder than normal
+F01_talk3,gestures,34800,36224,gesture,right,0.4195,,"00:34.8-00:36.2 right arm, 1.4 s, size 0.42 shoulder widths, middle, pattern P3 (2x)"
+F01_talk3,face,35904,36432,brow_raise,,0.53,,00:35-00:36 eyebrows raised for 0.5 s
+F01_talk3,gestures,36832,37584,gesture,both,0.4579,,"00:36.8-00:37.6 both arms, 0.8 s, size 0.46 shoulder widths, middle, beat-like, pattern P4 (2x)"
+F01_talk3,face,38128,38624,brow_raise,,0.5,,00:38-00:38 eyebrows raised for 0.5 s
+F01_talk3,face,39152,41552,brow_raise,,2.4,,00:39-00:41 eyebrows raised for 2.4 s
+F01_talk3,gestures,39488,41808,gesture,both,0.4875,,"00:39.5-00:41.8 both arms, 2.3 s, size 0.49 shoulder widths, middle"
+F01_talk3,voice,42000,54000,louder,,0.4742,0.1997,00:42-00:54 voice 2.4x louder than normal
+F01_talk3,gestures,42176,42944,gesture,right,0.5618,,"00:42.2-00:42.9 right arm, 0.8 s, size 0.56 shoulder widths, middle, beat-like, pattern P3 (2x)"
+F01_talk3,face,43936,45872,brow_raise,,1.94,,00:43-00:45 eyebrows raised for 1.9 s
+F01_talk3,gestures,46160,52784,gesture,both,0.7126,,"00:46.2-00:52.8 both arms, 6.6 s, size 0.71 shoulder widths, high"
+F01_talk3,face,46672,47104,brow_raise,,0.43,,00:46-00:47 eyebrows raised for 0.4 s
+F01_talk3,face,47360,47888,brow_raise,,0.53,,00:47-00:47 eyebrows raised for 0.5 s
+F01_talk3,voice,49000,51000,higher_pitch,,32.2433,27.0007,"00:49-00:51 pitch 5.2 semitones higher than normal (177 Hz, normal 131 Hz)"
+F01_talk3,gestures,52384,54480,gesture,both,0.6527,,"00:52.4-00:54.5 both arms, 2.1 s, size 0.65 shoulder widths, middle"
+F01_talk3,voice,55000,59000,louder,,0.494,0.1997,00:55-00:59 voice 2.5x louder than normal
+F01_talk3,gestures,55200,56112,gesture,left,0.4025,,"00:55.2-00:56.1 left arm, 0.9 s, size 0.40 shoulder widths, middle, pattern P4 (2x)"
+F01_talk3,gestures,57264,58128,gesture,both,0.5674,,"00:57.3-00:58.1 both arms, 0.9 s, size 0.57 shoulder widths, middle, pattern P2 (3x)"
+F01_talk3,face,58992,60720,brow_raise,,1.73,,00:58-01:00 eyebrows raised for 1.7 s

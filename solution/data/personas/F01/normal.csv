@@ -1,7 +1,7 @@
 persona,name,feature,usual,valid_windows,video,fps,model
-F01,Felix01,left_wrist_speed,0.5007,101,normal.mp4,27.9,full
-F01,Felix01,right_wrist_speed,0.5541,100,normal.mp4,27.9,full
-F01,Felix01,left_wrist_accel,6.5014,100,normal.mp4,27.9,full
-F01,Felix01,right_wrist_accel,6.6227,100,normal.mp4,27.9,full
-F01,Felix01,torso_lean_deg,-0.6609,101,normal.mp4,27.9,full
-F01,Felix01,torso_pitch_deg,3.4817,101,normal.mp4,27.9,full
+F01,Felix01,left_wrist_speed,0.5235,100,normal.mp4,26.4,full
+F01,Felix01,right_wrist_speed,0.7441,100,normal.mp4,26.4,full
+F01,Felix01,left_wrist_accel,7.7595,99,normal.mp4,26.4,full
+F01,Felix01,right_wrist_accel,9.4516,99,normal.mp4,26.4,full
+F01,Felix01,torso_lean_deg,-0.5365,101,normal.mp4,26.4,full
+F01,Felix01,torso_pitch_deg,0.8459,101,normal.mp4,26.4,full

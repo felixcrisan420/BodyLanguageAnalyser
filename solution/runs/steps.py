@@ -1,3 +1,4 @@
+import csv
 import json
 import os
 import re
@@ -140,6 +141,132 @@ def import_video(persona, key, source):
     if key == "scripted":
         print("An imported scripted video has no timeline, so tuning cannot use it (Record writes one).")
     return True
+
+
+BODY_WARNINGS = ("Shoulders", "Wrists", "Hips")  # the recorder's in-view warnings start like this
+
+
+def read_timeline(path):
+    """The timeline's steps, or None when it cannot be read."""
+    try:
+        with open(path, newline="") as file:
+            steps = []
+            for row in csv.DictReader(file):
+                if not row["event"]:
+                    raise ValueError("a step without a name")
+                steps.append({"event": row["event"], "start_ms": float(row["start_s"]) * 1000,
+                              "end_ms": float(row["end_s"]) * 1000})
+            return steps
+    except (OSError, KeyError, ValueError, TypeError):
+        return None
+
+
+def timeline_check(persona, video):
+    path = project.persona_file(persona, "timeline.csv", ab.PERSONAS)
+    if not path.exists():
+        return "missing", ["No timeline.csv, so tuning and Check script cannot use this video (Record writes one)"]
+    steps = read_timeline(path)
+    if steps is None:
+        return "cannot be read", ["timeline.csv cannot be read: it needs the columns start_s, end_s and event"]
+    if not steps:
+        return "empty", ["timeline.csv has no steps"]
+    warnings = []
+    unknown = sorted({step["event"] for step in steps} - set(script_check.EXPECTED) - {"none"})
+    if unknown:
+        warnings.append(f"timeline.csv has steps this version does not know: {', '.join(unknown)}")
+    first, last = ab.video_span(str(video))
+    begin, finish = min(step["start_ms"] for step in steps), max(step["end_ms"] for step in steps)
+    if begin < first - 1000 or finish > last + 1000:
+        warnings.append(f"timeline.csv ({begin / 1000:.0f}-{finish / 1000:.0f} s) does not fit the video "
+                        f"({first / 1000:.0f}-{last / 1000:.0f} s): it may belong to another recording")
+    other = sum(step["event"] in tune.OTHER for step in steps)
+    if not other:
+        warnings.append("The timeline has only body steps: record the scripted video again to also check face and voice")
+    return f"{len(steps)} steps, {other} of them face and voice", warnings
+
+
+def body_check(persona, key, video):
+    """Shoulders, wrists and hips in view, from the body tracking of this video (only if it is newer than the video)."""
+    path = project.results_folder(persona, key, ab.OUTPUT) / "body_frames.csv"
+    if not path.exists() or path.stat().st_mtime < video.stat().st_mtime:
+        return None
+    with open(path, newline="") as file:
+        rows = list(csv.DictReader(file))
+    if not rows:
+        return None
+    times = np.array([float(row["timestamp_ms"]) for row in rows])
+    seen = {label: np.array([all(row[f"{joint}_x"] for joint in joints) for row in rows])
+            for label, joints, limit in record_persona.CHECKS}
+    shares, warnings = {}, []
+    for label, joints, limit in record_persona.CHECKS:  # the recorder's limits and words
+        share = float(seen[label].mean())
+        shares[label.lower()] = round(share, 2)
+        if share < limit:
+            note = ", so lean cannot be measured then" if label == "Hips" else ""
+            warnings.append(f"{label} in view only {share:.0%} of the time{note}")
+    steps = read_timeline(project.persona_file(persona, "timeline.csv", ab.PERSONAS)) if key == "scripted" else None
+    texts = {event: text for event, length, text in record_persona.STEPS}
+    for step in steps or []:
+        if step["event"].startswith("lean"):
+            during = seen["Hips"][(times >= step["start_ms"]) & (times < step["end_ms"])]
+            share = float(during.mean()) if len(during) else 0.0
+            if share < 0.7:
+                warnings.append(f"Hips out of view during '{texts.get(step['event'], step['event'])}' "
+                                f"(in view {share:.0%})")
+    return shares, warnings
+
+
+def check_videos(persona):
+    """Looks at the persona's normal and scripted videos again: details, sound, body in view and the timeline."""
+    found = False
+    for key in ["normal", "scripted"]:
+        video = project.persona_file(persona, f"{key}.mp4", ab.PERSONAS)
+        if not video.exists():
+            print(f"{key.capitalize()} video: not there yet")
+            continue
+        found = True
+        old = project.video_info(persona, key) or {}
+        info = video_info(video)
+        info["recorded"] = old.get("recorded", datetime.fromtimestamp(video.stat().st_mtime).strftime("%Y-%m-%d %H:%M"))
+        info["imported"] = old.get("imported", not old)  # no details yet: copied in by hand
+        body = body_check(persona, key, video)
+        if body is not None:
+            info.update(body[0])
+            info["warnings"] += body[1]
+            source = "from the body tracking"
+        else:  # no newer tracking: keep what the recorder saw
+            info.update({label.lower(): old[label.lower()] for label, joints, limit in record_persona.CHECKS
+                         if label.lower() in old})
+            info["warnings"] += [warning for warning in old.get("warnings", []) if warning.startswith(BODY_WARNINGS)]
+            source = "from the recording"
+        values = project.persona_file(persona, "normal.csv", ab.PERSONAS)
+        if key == "normal" and values.exists() and not project.has_values(values):
+            info["warnings"].append("The body normal values are empty: no body was found in the normal video, "
+                                    "make them again (Normal values: Body)")
+        timeline = ""
+        if key == "scripted":
+            timeline, warnings = timeline_check(persona, video)
+            info["warnings"] += warnings
+        info["checked"] = datetime.now().strftime("%Y-%m-%d %H:%M")
+        project.save_video(persona, key, info)
+
+        minutes, seconds = divmod(int(info["seconds"]), 60)
+        print(f"{key.capitalize()} video: {minutes}:{seconds:02d}, {info['size']}, {info['fps']:.0f} fps, "
+              f"sound: {'yes' if info['sound'] else 'no'}")
+        if "shoulders" in info:
+            print(f"  in view ({source}): shoulders {info['shoulders']:.0%}, wrists {info['wrists']:.0%}, "
+                  f"hips {info['hips']:.0%}")
+        else:
+            print("  in view: not known yet (make the body normal values, or analyse the scripted video)")
+        if timeline:
+            print(f"  timeline.csv: {timeline}")
+        for warning in info["warnings"]:
+            print(f"  Warning: {warning}")
+        if not info["warnings"]:
+            print("  No problems found")
+    if not found:
+        print(f"{persona} has no normal or scripted video yet.")
+    return found
 
 
 def add_talk(persona, source):
@@ -423,6 +550,7 @@ STEPS = {
     "normal": record_persona.record_normal,
     "scripted": record_persona.record_scripted,
     "import": import_video,
+    "check_videos": check_videos,
     "normal_all": normal_all,
     "normal_body": normal_body,
     "normal_gestures": normal_gestures,

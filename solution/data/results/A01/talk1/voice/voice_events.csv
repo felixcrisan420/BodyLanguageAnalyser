@@ -1,4 +1,10 @@
 recording_id,start_ms,end_ms,event,side,value,usual,message
-A01_talk1,23000,25000,louder,,0.5811,0.3405,00:23-00:25 voice 1.7x louder than usual
+A01_talk1,3000,5000,louder,,0.2911,0.109,00:03-00:05 voice 2.7x louder than normal
+A01_talk1,6000,12000,louder,,0.4213,0.109,00:06-00:12 voice 3.9x louder than normal
+A01_talk1,13000,37000,louder,,0.4203,0.109,00:13-00:37 voice 3.9x louder than normal
+A01_talk1,38000,42000,louder,,0.3691,0.109,00:38-00:42 voice 3.4x louder than normal
 A01_talk1,41450,43790,long_pause,,2.34,,00:41-00:43 pause of 2.3 s
-A01_talk1,58000,60000,quieter,,0.2008,0.3405,00:58-01:00 voice 1.7x quieter than usual
+A01_talk1,44000,46000,louder,,0.3065,0.109,00:44-00:46 voice 2.8x louder than normal
+A01_talk1,47000,52000,louder,,0.3606,0.109,00:47-00:52 voice 3.3x louder than normal
+A01_talk1,55000,61000,louder,,0.3035,0.109,00:55-01:01 voice 2.8x louder than normal
+A01_talk1,62000,69000,louder,,0.3375,0.109,01:02-01:09 voice 3.1x louder than normal

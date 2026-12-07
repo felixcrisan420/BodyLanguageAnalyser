@@ -190,6 +190,8 @@ class App:
         right.grid(row=2, column=1, sticky="nsew")
         right.columnconfigure(0, weight=1)
         frame, head, self.setup_title = self.card(right, "Persona setup", 0, 0, sticky="ew")
+        self.button(head, "Check videos again", lambda: self.persona_step("check_videos", "Check videos"),
+                    side="right")
         for key, title, text in SETUP:
             row = ttk.Frame(frame, style="Card.TFrame")
             row.pack(fill="x", pady=4)
@@ -330,7 +332,9 @@ class App:
         states = {}
         for channel, name in NORMALS:
             path = project.persona_file(persona, name)
-            if path.exists():
+            if path.exists() and channel == "Body" and not project.has_values(path):
+                states[channel] = ("old", "empty")  # made, but no body was found in the normal video
+            elif path.exists():
                 old = video.exists() and video.stat().st_mtime > path.stat().st_mtime
                 states[channel] = ("old", "") if old else ("done", "")
             elif channel == "Face" and project.openface() is None:

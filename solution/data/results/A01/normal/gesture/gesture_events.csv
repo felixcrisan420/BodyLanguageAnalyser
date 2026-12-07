@@ -1,0 +1,8 @@
+recording_id,start_ms,end_ms,arm,duration_ms,amplitude,path_length,reach,height,peak_speed,mean_speed,beat_like,pattern_id,pattern_count,message
+A01_normal,20263,21134,both,871,0.9736,2.2811,1.6467,middle,3.3405,1.3917,0,P1,2,"00:20.3-00:21.1 both arms, 0.9 s, size 0.97 shoulder widths, middle, pattern P1 (2x)"
+A01_normal,35433,37469,both,2036,0.7898,4.4956,1.4497,middle,3.7663,1.4693,0,,1,"00:35.4-00:37.5 both arms, 2.0 s, size 0.79 shoulder widths, middle"
+A01_normal,39903,40403,both,500,0.847,1.7751,1.2365,middle,3.8438,1.9784,0,,1,"00:39.9-00:40.4 both arms, 0.5 s, size 0.85 shoulder widths, middle"
+A01_normal,41598,42099,both,501,0.8341,1.5158,1.2693,middle,3.9813,1.7182,0,,1,"00:41.6-00:42.1 both arms, 0.5 s, size 0.83 shoulder widths, middle"
+A01_normal,48735,49269,both,534,0.751,1.4224,1.8183,middle,2.8074,1.4663,0,,1,"00:48.7-00:49.3 both arms, 0.5 s, size 0.75 shoulder widths, middle"
+A01_normal,56205,57204,both,999,0.9706,1.9793,1.6049,middle,3.0843,1.3002,0,P1,2,"00:56.2-00:57.2 both arms, 1.0 s, size 0.97 shoulder widths, middle, pattern P1 (2x)"
+A01_normal,77738,78872,both,1134,1.2506,2.4136,1.8322,middle,3.5725,1.6411,0,,1,"01:17.7-01:18.9 both arms, 1.1 s, size 1.25 shoulder widths, middle"

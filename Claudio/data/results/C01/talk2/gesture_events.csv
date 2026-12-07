@@ -1,0 +1,4 @@
+recording_id,start_ms,end_ms,arm,duration_ms,amplitude,path_length,reach,height,peak_speed,mean_speed,beat_like,pattern_id,pattern_count,message
+C01_talk2,8716,9333,both,617,0.4741,2.6566,1.3933,high,5.6854,2.4836,1,,1,"00:08.7-00:09.3 both arms, 0.6 s, size 0.47 shoulder widths, high, beat-like"
+C01_talk2,9916,11016,both,1100,0.6668,2.3628,1.1474,high,5.1077,1.3661,0,,1,"00:09.9-00:11.0 both arms, 1.1 s, size 0.67 shoulder widths, high"
+C01_talk2,11683,16201,left,4518,0.6019,5.0902,0.9899,middle,3.2784,1.1264,0,,1,"00:11.7-00:16.2 left arm, 4.5 s, size 0.60 shoulder widths, middle"

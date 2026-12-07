@@ -26,13 +26,13 @@ CMakeCache.txt
 !.env.*.example
 
 # Videos and model checkpoints in data/ stay local (CSVs, sheets and settings.yaml are kept)
-/data/**/*.mp4
-/data/**/*.mov
-/data/**/*.mkv
-/data/**/*.avi
-# /data/checkpoints/
+/Felix/data/**/*.mp4
+/Felix/data/**/*.mov
+/Felix/data/**/*.mkv
+/Felix/data/**/*.avi
+# /Felix/data/checkpoints/
 *.log
-/data/**/*.jpg
+/Felix/data/**/*.jpg
 
 # Editors and operating systems
 .idea/

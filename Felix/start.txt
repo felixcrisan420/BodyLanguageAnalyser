@@ -1,0 +1,119 @@
+START - Body Language Analyser (body component)
+
+Project folder
+  Windows: D:\Programming\Projects\BodyLanguaeAnalyser\BodyLanguageAnalyser
+  WSL:     /mnt/d/Programming/Projects/BodyLanguaeAnalyser/BodyLanguageAnalyser
+
+
+1. Activate the environment
+
+  WSL (Ubuntu terminal)
+    cd /mnt/d/Programming/Projects/BodyLanguaeAnalyser/BodyLanguageAnalyser
+    source ~/.venvs/bla/bin/activate
+    python arbee_body.py
+
+    The prompt starts with (bla) when it is active.
+    To leave it: deactivate
+
+  Windows (PowerShell)
+    cd D:\Programming\Projects\BodyLanguaeAnalyser\BodyLanguageAnalyser
+    venv\Scripts\activate
+    python arbee_body.py
+
+    If PowerShell says running scripts is disabled, run this once:
+      Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+
+2. One time setup for the camera in WSL
+
+  a) Install usbipd (Windows PowerShell, not WSL)
+       winget install usbipd
+     Close and open PowerShell again so the usbipd command is found.
+
+  b) Find the camera (Windows PowerShell)
+       usbipd list
+     Look for "Integrated Camera". On this laptop the BUSID is 1-11.
+     If it is different, use your BUSID in all commands below.
+
+  c) Share the camera (Windows PowerShell as Administrator)
+       usbipd bind --busid 1-11
+     This stays after a restart, you only do it once.
+
+  d) Allow your WSL user to use the camera (Windows PowerShell)
+       wsl -u root usermod -aG video felix
+     Then close all WSL terminals and open a new one.
+     Check with: id
+     The list must contain "video".
+
+
+3. Give the camera to WSL (every time)
+
+  Windows PowerShell:
+    usbipd attach --wsl --busid 1-11
+
+  WSL, check that it is there:
+    ls /dev/video*
+    You should see /dev/video0 and /dev/video1.
+
+  In arbee_body.py:
+    SOURCE = "live"
+    CAMERA = 0
+    DEVICE = "cpu"
+
+  Run:
+    python arbee_body.py
+    Press q in the preview window to stop.
+
+  While the camera is in WSL, Windows cannot use it
+  (Teams, Zoom, Camera app will not see it).
+
+
+4. Give the camera back to Windows
+
+  Windows PowerShell:
+    usbipd detach --busid 1-11
+
+  The camera also goes back to Windows by itself when:
+    - the laptop sleeps, hibernates or restarts (closing the lid)
+    - WSL shuts down (wsl --shutdown)
+  After that, use step 3 again to give it to WSL.
+
+  To stop sharing it completely (PowerShell as Administrator):
+    usbipd unbind --busid 1-11
+
+
+5. Problems
+
+  "Permission denied" on /dev/video0
+    Your user is not in the video group. Do step 2d, then open a new WSL terminal.
+
+  "Cannot open camera 0" and no /dev/video0
+    The camera is not attached. Do step 3.
+
+  Camera is missing in Windows
+    It is still attached to WSL. Do step 4.
+
+  "usbipd is not recognized"
+    Open a new PowerShell after installing, or use the full path:
+      & "C:\Program Files\usbipd-win\usbipd.exe" list
+
+  "winget not found"
+    You are inside WSL. winget and usbipd run in Windows PowerShell.
+
+  Preview is all green or black (in Windows: a lock symbol)
+    The camera privacy switch is on. It is on the side of the laptop.
+    Switch it off and run again.
+
+  Only the top of the picture shows, the rest is green
+    The camera sends uncompressed video and usbipd drops part of it.
+    arbee_body.py asks the camera for compressed MJPG 640x480, which arrives complete.
+
+  It looks like it hangs / no preview window
+    The terminal prints nothing while live runs, it waits for q.
+    The preview window can open behind other windows, look in the taskbar.
+    Ctrl+C in the terminal also stops it and still saves the CSVs.
+    In arbee_body.py "import cv2" must stay above "import av",
+    otherwise the preview window really hangs in WSL.
+
+  Use CAMERA = 0. /dev/video1 is the camera's metadata device, it gives no picture.
+  Use DEVICE = "cpu". "gpu" still runs on the CPU in WSL (see steps.txt, step 3).

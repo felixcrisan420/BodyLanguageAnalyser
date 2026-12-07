@@ -1,6 +1,8 @@
 # Python environments, caches and packaging
 .venv/
 venv/
+.venv-wsl/
+venv-wsl/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -23,14 +25,22 @@ CMakeCache.txt
 !.env.example
 !.env.*.example
 
-# Local recordings, generated analyses and model checkpoints
-/recordings/
-/outputs/
-/checkpoints/
+# Videos and model checkpoints in data/ stay local (CSVs, sheets and settings.yaml are kept)
+/Felix/data/**/*.mp4
+/Felix/data/**/*.mov
+/Felix/data/**/*.mkv
+/Felix/data/**/*.avi
+# /Felix/data/checkpoints/
 *.log
+/Felix/data/**/*.jpg
 
 # Editors and operating systems
 .idea/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Papers
+/papers
+
+CLAUDE.md

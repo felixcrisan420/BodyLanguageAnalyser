@@ -1,0 +1,2 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk1,3000,8000,still_hands,both,0.116,0.5343,"00:03-00:08 both hands much stiller than normal (0.2x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"

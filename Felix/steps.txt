@@ -1,0 +1,158 @@
+ARBEE body movement component
+
+Setup
+[x] 1. WSL venv with mediapipe, av, numpy (requirements.txt)
+[x] 2. Download pose_landmarker lite, full and heavy into data/checkpoints/
+[ ] 3. GPU in WSL: loads, but MediaPipe runs the model through Vulkan, and WSL only has
+       the software Vulkan driver (llvmpipe), so "gpu" still runs on the CPU. Use cpu.
+
+Code (all scripts are in runs/, they work from any folder)
+[x] 4. Read frames and timestamps with PyAV (read_frames)
+[x] 5. MediaPipe Pose Landmarker in VIDEO mode, one person, 8 joints (track_pose)
+[x] 6. Drop low visibility and out of frame joints, keep them blank (read_landmarks)
+[x] 7. Wrist minus shoulder midpoint, divided by median shoulder width (normalise_wrists)
+[x] 8. Smooth each wrist track, restart after gaps (smooth, find_runs)
+[x] 9. Wrist speed and acceleration in shoulder widths/s and /s^2 (speed_and_accel)
+[x] 10. Torso lean in degrees (torso_lean)
+[x] 11. Write body_frames.csv (write_frames)
+[x] 12. Write body_windows.csv with [start_ms, end_ms) windows (build_windows, write_windows)
+[x] 13. Live webcam option with preview window, q to stop (read_camera, show_live)
+[x] 13b. Optional hands: MediaPipe Hand Landmarker, 21 points per hand, HANDS = True,
+         raw pixels in hands_frames.csv (read_hands, write_hands)
+[x] 13d. Lines between points in the preview (BONES, MediaPipe hand connections)
+[x] 13e. Live mode saves the video next to its results (RECORD = True),
+         with the same timestamps as the CSVs, so file mode can be run on it later
+[x] 13c. Check on real video that left/right hands are not swapped
+         (was swapped, fixed: hand wrist now within ~10 px of the same-side pose wrist in 96-98% of frames)
+[x] 13f. Forward/back lean (torso_pitch_deg) from MediaPipe's 3D world landmarks, for the paper's
+         "shoulders shift back" example (torso_pitch)
+[x] 13g. body_events.csv: moments compared with the speaker's own usual values, with a plain message
+         (fast hand, still hands, lean left/right, lean forward/back, hand not tracked) (build_events)
+[x] 13h. pose_check.py: coverage, error against hand-marked frames, and speed for lite/full/heavy
+         (paper section 3.2)
+[x] 13i. show_events.py: plays the video with the skeleton, an event timeline and what each event
+         means, saves <video>_events.mp4 and events_sheet.jpg (one picture per event)
+
+[x] 13j. Smoothing in milliseconds (SMOOTH_MS = 150), right for any frame rate
+[x] 13k. Personas: settings.yaml lists them (ID = first letter of the first name + two digits,
+         e.g. F01, name = first name + the same digits, e.g. Felix01). make_persona.py saves
+         personas/<ID>/normal.csv from a 1-2 min normal video; arbee_body.py compares a talk
+         with it when PERSONA is set
+[x] 13l. tune.py: tunes FAST, STILL, STILL_MS, LEAN_DEG, PITCH_DEG on the personas' scripted takes
+         and timelines, checks each persona left out of tuning, prints the suggested values
+[x] 13m. pose_check.py also tries several MIN_VISIBILITY values and counts false points
+         (marked not visible but tracked anyway)
+[x] 13o. App (runs/app.py): one window, a button per step, each step runs in its own process
+         (runs/steps.py), output and a Stop button at the bottom. + New asks for the first name
+         and assigns the ID (first letter + next free number) in data/settings.yaml
+[x] 13p. Everything local in data/: checkpoints/, personas/<ID>/ (normal.mp4, scripted.mp4,
+         timeline.csv, normal.csv, talks/), results/<ID>/<run>/ (all outputs), settings.yaml
+         (persona list + tuned limits). F01's files and results moved there on 4 Dec
+[x] 13q. Recorder: full screen, mirrored preview, get-in-position screen with live shoulders /
+         wrists / hips check, SPACE or click to start, big countdown, writes to a temporary file
+         so a stopped recording never leaves a broken video; talks can be recorded too (no sound)
+[x] 13s. Scripted video: 10 s to get ready (GAP_S) with the next step in large text and a
+         countdown that flashes red at the end; red edge flash when a step starts (FLASH_S) and the
+         instruction large for 5 s (SHOW_S). The scripted video is now about 3.5 min
+[x] 13w. ARBEE features (arbee_ columns): speed, acceleration and jerk of hands, elbows and shoulders over a
+         0.5 s step (STEP_MS, ARBEE: 15 frames), sides averaged; hands-shoulder distance, hands distance,
+         torso height, upper body area; windows get mean and max. Event messages now say energy (arousal):
+         ARBEE found no movement link to valence, dominance or emotion categories (R2 < 0.02)
+[x] 13x. Check on F01's 5 Dec scripted video: every movement feature 1.3-1.9x higher during fast hand and
+         0.08-0.17x during still hands; sideways lean +10.5 / -16.8 deg left / right; forward lean 38.5 deg,
+         back lean barely visible (9.3 vs 6.8 deg normal)
+[x] 13y. pose_check marking is shown like a mirror (MIRROR = True): click your own left/right as seen,
+         clicks are flipped back to the video (tested on talk2: within 1 px of the tracker's points).
+         An empty marks.csv now asks for marking again
+[x] 13z. pose_check: every model x every MIN_VISIBILITY value, from one tracking run per model (the
+         visibility filter is applied afterwards, checked identical to tracking with that setting)
+[ ] 20f. Mark a video with hidden joints (n) so the false points column means something
+[x] 13aa. Parallel tracking in file mode: the video is split into parts, each tracked in its own process
+          (2 s warm-up dropped), then joined. CPU processes field in the app (1-24, default 16).
+          talk2: Analyse 319 s -> 52 s, Check pose model ~18 min -> 127 s; features correlate 0.99-1.00
+          with one process, 70 of 78 events identical. No console windows, worker log output silenced
+[x] 13t. Normal video: the next topic shows large for the last 3 s before it changes and the new one
+         large for 2 s with a red flash (TOPIC_S = 30)
+[x] 13u. Review after every recording: length, size, fps, shoulders / wrists / hips in view (checked
+         on every 5th frame while recording), warnings incl. hips out of view during lean steps;
+         Proceed keeps it and registers it in data/settings.yaml, Start over records again
+[x] 13v. Events player: the events video is made once (keyframe every 15 frames), then a player
+         where clicking or dragging the timeline bar jumps; space, A/D, N/P, Q. Tested: click at 80%
+         jumped to 8.3 s of 10.4, P went to the previous event, seeks land within 20 ms
+[x] 13r. Tuned limits can be applied from the app (saved in data/settings.yaml, used by every
+         analysis); Defaults goes back to the values in arbee_body.py
+[x] 13n. record_persona.py: one guided run per person. Records the normal video (with talk topics)
+         and the scripted video (on-screen instructions + countdown) at the camera's largest size,
+         writes timeline.csv itself, adds the persona to settings.yaml, then runs make_persona.py
+         and tune.py. Tested with the real camera: 2560x1440 at 29-30 fps, timeline matches the video
+
+Checks
+[x] 14. Synthetic tracks: stationary, constant speed, constant acceleration, tracking gap, lean, windows
+[x] 15. Full run on a generated video with no person (lite cpu, heavy cpu, heavy gpu)
+[x] 16. Live mode run with a video file in place of the camera (WSL and Windows)
+[x] 17a. Synthetic checks for torso_pitch and events, pose_check run with fake clicks
+[x] 17. Replaced by the scripted persona video, which records the same moves with a timeline
+[~] 18. demo.mp4 (3 Dec, 39 s, 19 fps): hand events match the video (still 0-2 s, wave 2-3 s,
+        hands held still 13-18 s, fast gestures at 18, 21, 25, 33 s; 38-40 s is the arms
+        dropping at the end). Not tested yet: lean left/right, lean forward/back, hidden wrist.
+        demo.mp4 has no audio track, the group pipeline needs a recording with sound.
+[x] 19. pose_check.py on demo.mp4, 13 marked frames, 52 points, all joints tracked 100%:
+        lite  81 frames/s, median error 9.6 px (0.068 shoulder widths)
+        full  60 frames/s, median error 9.5 px (0.067)
+        heavy 19 frames/s, median error 8.4 px (0.060)
+        lite is about as accurate as full and faster (CLAUDE.md asks for lite)
+[x] 20a. Persona and tuning checks: make_persona -> arbee_body with PERSONA -> tune on 2 personas
+         (run from another folder); tuner lowers FAST to 1.5 and LEAN_DEG to 5 when real
+         1.7x gestures and a 7 deg lean were missed; smoothing in ms checked at 30 and 19 fps
+[x] 20. F01 recorded (4 Dec): normal 90 s at 29.8 fps, scripted video, talk1 analysed and shown.
+        Tuning on F01 alone: fast_hand F1 0.41, still_hands 0.86, all four leans F1 0:
+        the hips were not tracked during any lean step, so there was no lean value at all
+[x] 20c. F01's scripted video re-recorded on 5 Dec with the hips in view (100%), no warnings
+[x] 20e. Tuned on F01 and applied: STILL 0.3, STILL_MS 3000, LEAN_DEG 10, PITCH_DEG 20
+[x] 20g. Fewer, clearer events: FAST 3.0 set by hand and no longer tuned (scripted waving only
+         1.9x normal, real gestures 2-5x; FAST 2.0 gave 14.5 fast-hand events/min in talk2),
+         TRIM_S = 3 skips starting/stopping the recording, MERGE_MS = 2000 joins same-kind events.
+         talk2: 78 -> 16 events (13 fast hand, 2 lean right, 1 still hands); talk1 re-analysed
+[ ] 20d. Teammates: + New in the app, record normal + scripted, make persona; then tune on all
+[ ] 20b. Run pose_check.py on a new video (MIN_VISIBILITY test needs some joints marked n)
+[ ] 21. Check torso_pitch_deg with real forward/back leans. On demo.mp4 (no leaning) it still
+        moved 0-14 deg, higher when the arms hang down: so far it follows the arms, not the torso
+[ ] 22. Agree window size with the group (now 1000 ms), it has to match the emphasis-labelled segments
+
+How to run
+- With the app: python runs/app.py, everything is in README.md (steps A, B, C)
+- Each script on its own: workflow.md (written before the data/ folder, its paths are the old ones)
+
+Models: https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker#models
+Put them in data/checkpoints/ as pose_landmarker_lite.task, pose_landmarker_full.task, pose_landmarker_heavy.task
+
+Notes
+- left and right are the person's own sides (body and hands)
+- hands_frames.csv: raw pixel positions only, not smoothed or normalised, not in body_windows.csv
+- hand model: data/checkpoints/hand_landmarker.task
+  https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker#models
+- torso_lean_deg: 0 = upright, positive = shoulders toward the right of the image,
+  negative = toward the left. Measured in the image only, best with a fixed camera.
+- torso_pitch_deg: 0 = upright, positive = shoulders toward the camera (forward),
+  negative = away (back). From MediaPipe's estimated depth, one camera only: noisy,
+  check against the video. Needs the hips in view, like torso_lean_deg.
+- body_events.csv: "usual" is the median over the whole recording; with PERSONA set it is
+  the persona's normal from normal.csv (blank features fall back to the recording).
+  The ARBEE lines only say what viewers tended to perceive in ARBEE's movie data
+  (hand acceleration explained ~10% of perceived arousal), not what this speaker felt.
+  Saying what a moment means for emphasis needs the group's labelled model.
+- blank field = not tracked, 0 = tracked and not moving
+- the *_valid columns in body_windows.csv are the fraction of frames in that window with a value
+- file mode: timestamps come from the video file, so they match the other components
+- live mode: timestamps are time since start. The saved video has the same timestamps,
+  but no audio, so the voice component cannot use it. For the group pipeline record a normal
+  video with sound and use file mode.
+- use DEVICE = "cpu"; "gpu" does not reach the real GPU in WSL or on Windows (see step 3)
+- live in WSL: attach the camera with usbipd, be in the video group, use CAMERA = 0
+- live mode speed on this laptop (body + hands + saving, 3 Dec): 2560x1440 13.6 fps,
+  1920x1080 17.8 fps, 1280x720 22.8 fps; the camera gives 30. Live mode is for a quick look,
+  record with the Camera app for real measurements.
+- videos, images and checkpoints in data/ are not in git; CSVs and settings.yaml are (consent needed per person)
+- tune on scripted takes from the group, never on the speakers held out for the emphasis test
+- show_events.py and pose_check.py show big videos at 1280 wide (WIDTH setting),
+  clicks in pose_check are scaled back to the real size

@@ -1,0 +1,2 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk5,30000,60000,repetition_change,less,0.0,0.3333,"00:30-01:00 0% repeated gestures, normal is 33%"

@@ -559,17 +559,261 @@ Each file has its settings at the top. The main ones:
 - **Face events depend on the normal video**: talk1 was filmed in other light and framing than F01's normal video,
   so it had 43 face events (gaze and head angles differ from normal). Make the normal values in the same spot and
   light as the talks.
-- **The pitch steps were not found** in F01's scripted video (see "Checks run"): either change the pitch more in
-  those steps, or lower `PITCH_ST` / `MIN_DURATION_MS` in `runs/review_voice.py`. The false alarms while talking
-  normally (body 7, face 9, voice 8 in 6 min) show the limits are not tuned yet.
+- **The pitch steps were found only once in 8** (see "Results"): the speakers changed their pitch by 1-2.5
+  semitones. Either change the pitch more in those steps, or lower `PITCH_ST` / `MIN_DURATION_MS` in
+  `runs/review_voice.py`. The events in the "talk normally" parts of the scripted videos (see "Results") show the
+  limits are not tuned yet.
 - **Sound and picture in the app's recordings** are matched on the computer's clock. The camera's own delay (often
   50-150 ms for webcams) is not measured, so the sound can come slightly before the picture. Check once: clap in
   front of the camera and look at the recording frame by frame; if the clap is heard before the hands meet, set
   `SOUND_DELAY_MS` to the difference. The Windows Camera app does not have this problem. Not yet tried with the
   real camera and microphone.
-- **Thresholds are not tuned** on labelled data except the body limits (on F01 only). The pause threshold of
+- **Thresholds are not tuned** on labelled data except the body limits (suggested on all four personas, not applied,
+  see "Results"). The pause threshold of
   -45 dBFS counted some quiet speech as pause in talk1; check it with your microphone.
 - **Times are the video's own timestamps.** Videos recorded in the app start at a few seconds (talk2 at 16.1 s), so
   their times are later than a normal video player shows; the BLA player uses the same times as the CSVs.
-- **Forward/back lean** comes from MediaPipe's estimated depth and is experimental.
+- **Forward/back lean** comes from MediaPipe's estimated depth and is experimental: leaning back was found for none
+  of the four people (see "Results").
 - **The emphasis test** needs label sheets from 2 or more raters for talks of at least 3 speakers.
+
+## Results
+
+From the files in `data/` on 8 December 2026. For this section **Check script** was run for all four people (D01
+had none yet) and **Tune** on all four (the earlier `tuning.csv` used F01 only and kept every limit as it was);
+nothing was analysed again.
+
+### The data
+
+Four people, each standing in front of a camera at home:
+
+| Person | Normal video (100 s) | Scripted video (6:18, 24 steps) | Talks |
+|---|---|---|---|
+| F01 (Felix) | 2560x1440, 26 fps, the app's recorder | same camera | talk1 61 s, talk2 4:50 (no sound), talk3 61 s |
+| A01 (Adrian) | 1552x1552, 30 fps, imported | same camera | talk1 77 s |
+| C01 (Claudio) | 1552x1552, 22 fps, whole body from afar | **another camera**: 1280x720, close up | talk1 64 s |
+| D01 (Darius) | 1280x720, 30 fps | same camera | none |
+
+In all 13 recordings: 6.7 min of normal video, 25.2 min of scripted video and 9.2 min of talks, all four channels
+analysed (talk2: body and gestures only).
+
+### Research question, part 1: are the measurements reliable?
+
+These are the checks of the paper's "Proposed evaluation".
+
+**Pose** (**Check pose model**: joints clicked by hand in four talks, at the visibility limit in use, 0.5):
+
+| Talk | Clicked points | Missed: lite / full / heavy | Median error in shoulder widths: lite / full / heavy | Frames per second: lite / full / heavy |
+|---|---|---|---|---|
+| F01 talk2 | 388 | 2 / 0 / 7 | 0.087 / 0.077 / 0.076 | 287 / 263 / 128 |
+| F01 talk3 | 84 | 0 / 0 / 0 | 0.073 / 0.073 / 0.084 | 140 / 84 / 42 |
+| A01 talk1 | 97 | 0 / 0 / 0 | 0.083 / 0.075 / 0.067 | 292 / 253 / 98 |
+| C01 talk1 | 85 | 0 / 0 / 0 | 0.093 / 0.080 / 0.071 | 140 / 125 / 72 |
+
+The full model missed no clicked joint and was within 0.07-0.08 shoulder widths (about 3 cm for 40 cm shoulders).
+Heavy was more accurate in two talks, the same in one and less in one, missed 7 joints in talk2 and was 1.7-2.6x
+slower; lite was the least accurate in three talks. Full, the model in use, is the best balance.
+
+The body was in view (share of frames with the joint found): in the normal videos wrists 95-100%, shoulders and
+hips 95-100%; in the scripted videos wrists 95-98% for F01 and A01, 83-89% for C01 (lost mostly during the face
+steps) and only **35-38% for D01**: from the lean steps on D01's wrists were often lost (in the frames checked the
+arms hang at the sides, and the person is small in a 1280x720 picture), though shoulders and hips stayed at 99.8%.
+
+**Face** (OpenFace): 93-100% of the frames were accepted (tracking confidence 0.8 or more) in the 12 recordings with
+a face analysis; the lowest was A01's scripted video, which includes covering the face. All 24 face steps were
+found at the right time (below). The head movements were large: turns of 38-61°, looking down 22-54°, tilts
+19-74°, far above OpenFace's published head pose error of 2.6°. Small head movements were not tested.
+
+**Gestures**: no hand-marked gesture file was made, so precision and recall against marked gestures (**Check
+gestures...**) are **not measured**. A gesture was found in all 8 hand-waving steps.
+
+**Voice** (**Check pitch**, openSMILE against Praat, four talks, 2,735-3,180 voiced 10 ms frames each): median
+difference 18-30 cents (a fifth to a third of a semitone); 66-83% of the frames within half a semitone, 85-94%
+within one; near-octave disagreements in 0.4-4.9% of the frames (most in F01 talk1). The 3 semitone event limit is
+about ten times the usual disagreement, so a missed pitch step is not a measuring error.
+
+### Every channel against the script (Check script)
+
+Steps found (an event of the right kind during the 5-6 s step):
+
+| Channel (steps per person) | F01 | A01 | C01 | D01 | All four |
+|---|---|---|---|---|---|
+| Body (8) | 7 | 6 | 3 | 5 | 21 of 32 (66%) |
+| Gestures (2) | 2 | 2 | 2 | 2 | 8 of 8 |
+| Face (6) | 6 | 6 | 6 | 6 | 24 of 24 |
+| Voice (5) | 3 | 4 | 2 | 2 | 11 of 20 (55%) |
+| All (21) | 18 | 18 | 13 | 15 | 64 of 84 (76%) |
+
+Per step, out of four people:
+
+- **always found**: fast hands (both times, in body and gestures), turn head left, turn head right, look down,
+  tilt head, raise eyebrows, cover face, quieter, silence;
+- **3 of 4**: still hands (A01 missed), lean right (C01), hand hidden (C01);
+- **2 of 4**: lean left (F01, A01), lean forward (F01, A01), louder (F01, A01);
+- **1 or 0**: higher pitch 1 (A01), lower pitch 0, lean back 0.
+
+Why the misses happened, from the measured values:
+
+| Step | Missed by | What the numbers show |
+|---|---|---|
+| Lean back | all four | Against the rest of each scripted video the forward/back angle moved only -7° (F01), -3° (A01) and about 0° (C01, D01), far from the 25° limit. Against the normal video (what the rule uses) three of the four even point forward, because the angle's level differs between videos: F01's was 16° higher in the scripted video than in the normal one, same camera, 7 minutes apart. The angle comes from MediaPipe's estimated depth with one camera in front, and sideways leans moved it too (A01 +5° and +12°). It does not measure leaning back. |
+| Lean forward | C01, D01 | +16° and +6°, under the 25° limit (F01 +42° and A01 +35° were found) |
+| Lean left, right | C01 both, D01 left | C01's sideways angle hardly moved (+0.7° and 0° against the rest of the scripted video): in the frames checked C01 stays upright and stands further to one side, which is not a lean. C01's normal values come from the other camera, so the usual angle (-4.8°) does not fit the scripted video either (there both steps read +3 to +4°). D01 leaned left 9.3°, just under the 10° limit (right 10.5°, found). |
+| Still hands | A01 | A01's hands slowed to 0.30x the normal speed and the rule needs less than 0.3x. A01's normal hand speed (0.1 shoulder widths/s) is 2-7x lower than the others', so there was little room to get stiller. |
+| Hand hidden | C01 | Both wrists were tracked through the whole step and both hands are in view in the video: the hand was not hidden. |
+| Higher, lower pitch | 7 of 8 | During the steps the pitch moved mostly 1-2.5 semitones: F01 at most +1.3 up and -2.4 down, C01 +1.6 up and one second at -7.6 down, D01 went down when asked to go up. The rule needs 3 semitones for 2 s. Only A01's higher voice (+2.5 to +14) was found. |
+| Louder | C01, D01 | 1.3-1.8x louder, with at most one second above 1.5x; the rule needs 1.5x for 2 s (F01 up to 2.8x and A01 up to 3.2x were found) |
+
+Two of the "always found" steps say less than they seem: people raise their eyebrows 9-15 times a minute while
+talking, so a 5 s step holds one by chance more often than not (54-70%); the same goes for gestures. The head steps,
+cover face, quieter and silence are the clear successes.
+
+For A01 and D01 the pitch also rose when speaking louder and fell when speaking quieter (D01: +2.4 against -2.7
+semitones on average), as GeMAPS describes (pitch and loudness rise together with vocal arousal); F01 and C01 show
+no such pattern.
+
+**Events where the script asked for nothing** (the "talk normally" parts, about 0.7 min per person):
+
+| Channel | F01 | A01 | C01 | D01 | Mostly |
+|---|---|---|---|---|---|
+| Body | 7 | 13 | 3 | 11 | A01: 10 fast hands (any movement is fast next to A01's very calm normal video); D01: fast hands and lost wrists |
+| Gestures | 21 | 13 | 20 | 16 | single gestures, which belong to normal talking |
+| Face | 9 | 15 | 22 | 19 | eyebrow raises (6, 9, 16, 18) |
+| Voice | 8 | 5 | 3 | 11 | long pauses (6, 5, 2, 7) |
+
+Many of these are normal behaviour rather than mistakes (gestures, eyebrow raises, pauses); the body events are the
+real false alarms. Events that only overlap these parts are counted too.
+
+### Body limits tuned on all four (Tune)
+
+F1 per window of the body events against the scripted steps:
+
+| Limit | In use | Suggested | F1 in use -> tuned | F1 on the person left out: A01, C01, D01, F01 |
+|---|---|---|---|---|
+| STILL, STILL_MS | 0.3, 3000 | 0.4, 3000 | 0.33 -> 0.37 | 0.00, 0.26, 0.60, 0.26 |
+| LEAN_DEG | 10 | 7.5 | 0.75 -> 0.85 | 1.00, 0.00, 0.44, 0.95 |
+| PITCH_DEG | 25 | 25 | 0.33 -> 0.33 (lean back 0.00) | 0.50, 0.00, 0.00, 0.14 |
+
+The suggestions are saved in `data/results/tuning.csv` and **not applied**. With them A01's still hands (0.30x) and
+D01's lean left (9.3°) would probably be found; C01's leans would not. The scores on the person left out swing from
+0 to 1: four people are too few to fix these limits.
+
+### The four people differ a lot (normal videos)
+
+| | F01 | A01 | C01 | D01 |
+|---|---|---|---|---|
+| Hand speed, left / right (shoulder widths/s) | 0.52 / 0.74 | 0.10 / 0.09 | 0.45 / 0.55 | 0.21 / 0.23 |
+| Gestures per minute | 22.7 | 4.3 | 21.1 | 7.5 |
+| Share of time gesturing | 60% | 7% | 70% | 17% |
+| Gestures with both arms | 58% | 100% | 62% | 64% |
+| Dominant arm | balanced | balanced | balanced | right |
+| Blinks per minute | 35.3 | 12.2 | 10.7 | 18.6 |
+| Eyebrow raises per minute | 9.4 | 11.6 | 11.5 | 14.5 |
+| Voice pitch | 131 Hz | 118 Hz | 99 Hz | 110 Hz |
+
+Hand speed differs up to 7x, the gesture rate 5x, the blink rate 3x, and C01's usual pitch is 4.8 semitones below
+F01's, more than the 3 semitone event limit. One limit for everyone would not work: F01's normal hand speed is 7x
+A01's. This supports the paper's choice to compare each speaker with their own normal video, and to keep each
+speaker in only one of training, validation and test.
+
+The other side: the events are only as good as the normal video. In this data:
+
+- C01's normal and scripted videos came from different cameras and framing, so C01's lean angles did not fit;
+- A01 gestured 14 times a minute in the talk but 4.3 in the normal video, so the talk got 15 fast-hand events in
+  77 s;
+- loudness depends on the microphone, the distance and the way of speaking: A01's talk was 3.3x louder than A01's normal video and F01's
+  talk3 2.1x, through the whole talk (one "louder" event after another). That is a change of level, not moments of
+  emphasis.
+
+### The talks
+
+| Talk | Length | Body | Gestures: single / style changes | Face | Voice |
+|---|---|---|---|---|---|
+| F01 talk1 | 61 s | 1 | 20 / 0 | 43 | 3 |
+| F01 talk2 | 4:50 | 18 | 109 / 12 | not analysed | no sound |
+| F01 talk3 | 61 s | 0 | 18 / 1 | 19 | 13 |
+| A01 talk1 | 77 s | 18 | 18 / 8 | 53 | 9 |
+| C01 talk1 | 64 s | 2 | 19 / 1 | 25 | 4 |
+
+- Gesture rates in the talks (per minute of tracked time) were close to the normal videos for F01 (18.3-25.2 vs
+  22.7 a minute) and C01 (18.2 vs 21.1); A01 gestured 3x more than in the normal video (14.1 vs 4.3).
+- Every number of every button, with the talks' cameras (A01's talk 1280x720, C01's talk 2880x2160 at 60 fps), is
+  in the appendix of `papers/paper.tex` ("Complete Prototype Data").
+- Eyebrow raises are the largest group of face events (14-23 per talk); F01 talk1's 43 come partly from its
+  different light and framing (see "Known limitations").
+- In F01 talk3 the voice was 2.1x louder and 1.2 semitones higher than normal throughout: a presenting voice
+  against a conversational one.
+
+### Research question, part 2: the hypothesis (H1: Δ > 0)
+
+**Outcome: H1 is not supported, and H0 cannot be rejected.** The four of you labelled the four talks (10 sheets,
+`labels_<rater>.csv`; one cell of Darius's sheet for A01 read `` `1 `` and was corrected to 1). D01 has no talk, so
+there were 3 speakers and the automatic split was: training A01, validation C01, test F01.
+
+| Talk | Raters | Agreement | Cohen's kappa | Marks within 1 s of another rater's | Seconds marked by more than half |
+|---|---|---|---|---|---|
+| A01 talk1 | Darius, Felix | 83% | 0.48 | 74% | 9 of 77 |
+| C01 talk1 | Adrian, Felix | 70% | -0.01 | 35% | 2 of 64 |
+| F01 talk1 | Adrian, Claudio, Darius, Felix | 70% | -0.04 | 30% | 1 of 62 |
+| F01 talk3 | Claudio, Felix | 60% | 0.04 | 48% | 4 of 62 |
+
+| Model | Validation (C01) | Test (F01) |
+|---|---|---|
+| Body (gestures included) | 0.256 | 0.301 |
+| Face (strongest on validation) | 0.327 | 0.493 |
+| Voice | 0.273 | 0.394 |
+| Combined | 0.211 | 0.434 |
+| Never emphasis (baseline) | 0.492 | 0.490 |
+
+- Δ = combined - face = **-0.059** on the only test speaker: the combined model did worse.
+- Neither model beat a model that never says "emphasis" (0.49).
+- With one test speaker the interval has no width; the rule needs the whole interval above 0.
+- The raters mostly did not agree on which second was emphasis (kappa about 0 on three of the four talks), though
+  many marks were within a second of each other: longer segments (for example 3-5 s) would likely agree better.
+- The test is in `data/results/emphasis.csv`. Choosing another split now because it gives a better Δ would be
+  cherry-picking; the split was the automatic one, fixed before the labels existed.
+
+What a conclusive test needs: labels the raters agree on (longer segments, a short shared definition), a talk from
+D01 and more speakers, so that two or more speakers can be held out (`TEST` in `runs/emphasis.py`).
+
+### Exploratory hypothesis H2 (formulated after the emphasis test)
+
+**H2: the analyser's events coincide with the instructed changes in the scripted videos more often than expected by
+chance.** It answers the first part of the research question and is reported as exploratory, because it was written
+after the data were collected. Test: a permutation test. Each channel's events are shifted circularly by a random
+offset within the scripted video (keeping their rate and clustering), the 84 checks of **Check script** are counted
+again, 10,000 times; p is one-sided, and 0.0001 is the smallest possible value. Run it with
+`python solution\runs\chance_test.py` (set `PERSONAS` at the top to leave someone out).
+
+| Channel | Found | By chance (95% of shuffles) | p | Without F01 (body limits were tuned on F01) | p |
+|---|---|---|---|---|---|
+| Body | 21 of 32 | 5.4 (2-11) | 0.0001 | 14 of 24 (chance 3.9) | 0.0002 |
+| Gestures | 8 of 8 | 3.5 (1-6) | 0.0016 | 6 of 6 (2.2) | 0.0030 |
+| Face | 24 of 24 | 5.7 (2-11) | 0.0001 | 18 of 18 (4.5) | 0.0001 |
+| Voice | 11 of 20 | 4.0 (2-7) | 0.0003 | 8 of 15 (3.0) | 0.0010 |
+| All | 64 of 84 | 18.5 (12-27) | 0.0001 | 46 of 63 (13.5) | 0.0001 |
+
+**Outcome: H2 is supported**, for every channel and also without F01. Being exploratory, it should be confirmed on
+new speakers before it is presented as a finding of the study.
+
+### What these four people show
+
+1. **The whole pipeline ran on all four people's recordings**, from at least five camera setups, on one timeline: the
+   events of every channel lined up with the scripted steps.
+2. **Reliable here**: pose tracking with the full model (no missed joint, 0.07-0.08 shoulder widths), face tracking
+   and head movements (all head steps found), fast hand movements (8 of 8 in body and gestures), the quieter and
+   silent voice (8 of 8), and the pitch measurement (openSMILE agrees with Praat within a third of a semitone).
+3. **Partly reliable**: sideways lean (5 of 8: only a real tilt counts and the 10° limit is borderline), still
+   hands (3 of 4), louder voice (2 of 4).
+4. **Not reliable as built**: forward/back lean (2 of 8, lean back 0 of 4: one camera in front does not see depth
+   well) and pitch changes on request (1 of 8: people changed their pitch by only 1-2.5 semitones, the measurement
+   itself was fine).
+5. **People differ more than the changes we look for**: 7x in hand speed, 5x in gesture rate, 3x in blink rate,
+   4.8 semitones in pitch. Comparing each person with their own normal video is necessary, and that video has to be
+   made with the same camera, framing, microphone and way of speaking as the talks.
+6. **The hypothesis is not supported.** The scripted videos show that each channel catches changes the others
+   cannot see (a head turn, a lean, a pause), so together they describe the behaviour more completely than any one
+   channel. But on perceived emphasis the combined model did worse than face alone on the one test speaker
+   (Δ = -0.059), no model beat "never emphasis", and the raters agreed little, so H0 cannot be rejected.
+7. **The analyser's events are far above chance (exploratory H2, supported).** Every channel matched the instructed
+   changes far more often than chance (p ≤ 0.002), also without F01.

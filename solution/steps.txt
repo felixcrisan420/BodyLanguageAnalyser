@@ -73,11 +73,36 @@ Checks
 [x] 24h. Fix: frames made contiguous before tracking (arbee_body.read_frames). A01's 1552x1552 normal video had no
          body found in any frame; now 100% shoulders, 99% wrists. A01 body + gesture normal values and talk1 redone.
          Check videos again warns about empty body normal values, the app shows Body ! empty
-[ ] 24i. A01: All on the scripted row, then Check script
-[ ] 25. Teammates: + New, normal and scripted videos, Make all; then Tune on all personas
+[x] 24i. A01: All on the scripted row, then Check script
+[x] 25. Teammates: + New, normal and scripted videos, Make all (A01, C01, D01); Check script for all four;
+         Tune on all four (suggested STILL 0.4, LEAN_DEG 7.5, PITCH_DEG 25; saved in tuning.csv, not applied)
+[ ] 25b. Decide whether to apply the tuned body limits (Apply tuned in the app)
+[ ] 25c. D01: record a talk; C01: normal video again with the scripted video's camera and framing
+[ ] 25d. Hand-marked gestures for one talk, then Check gestures (precision and recall are not measured yet)
 [ ] 26. Agree the window size with the group (WINDOW_MS = 1000 in project.py)
 [ ] 27. Tune the face, gesture and voice limits once there are marked or labelled recordings
-[ ] 28. Label sheets from 2+ raters for talks of 3+ speakers, then Run emphasis test
+[x] 28. Label sheets from 2+ raters for talks of 3+ speakers, then Run emphasis test: 10 sheets by the team (one
+         stray character in Darius's A01 sheet corrected to 1); train A01, validation C01, test F01; face strongest;
+         test macro-F1 combined 0.434, face 0.493, delta -0.059, never-emphasis baseline 0.490; kappa -0.04 to 0.48.
+         H1 not supported, H0 cannot be rejected (paper section 5, Conclusions, Tables A17-A18; README)
+[x] 29. README "Results": the data of the four people against the research question and the hypothesis
+[x] 30. papers/paper.tex: the original text kept as it was, one new section "5 Prototype Results" (2 tables)
+         between Results and Discussion, booktabs + float added; the duplicated second copy removed.
+         Compiled with Tectonic: 7 pages, no heading at a page bottom, bibliography on one page, no overfull lines
+[x] 30b. paper.tex: Appendix A "Complete Prototype Data" with every number of every button (16 tables + the events
+         player figure in papers/figures/events_player.jpg), tables generated from data/ by a script; compiled with
+         Tectonic: 15 pages, no heading left at a page bottom (needspace), no overfull lines
+[x] 30c. paper.tex: hypothesis outcome stated (H1 not confirmed: not supported, H0 cannot be rejected) in 5 and in
+         the Conclusions, which now answer both parts of the research question; Summary paragraph folded into the
+         Conclusions; Table 2 moved to the appendix (Table A3) so the bibliography ends on page 7; image moved next to
+         paper.tex (papers/events_player.jpg)
+[x] 30d. paper.tex: the events player figure removed (and papers/events_player.jpg, graphicx); 15 pages
+[x] 30e. Exploratory H2 (events coincide with the instructed changes more often than chance): permutation test,
+         10,000 circular shifts per channel; 64 of 84 found vs 18.5 by chance, p < 0.001 for every channel, also
+         without F01; in paper section 5 (labelled exploratory), Conclusions, Table A19, README.
+         Script: runs/chance_test.py (gestures p 0.0016, voice 0.0003 with all four; without F01 all p <= 0.003)
+[ ] 31. Abstract still says "The numerical results reported here come from the reviewed studies" (decide)
+[ ] 32. For a conclusive test: labels raters agree on (longer segments), a D01 talk and more speakers, TEST = 2+
 
 How to run
 - python solution\runs\app.py (README.md, "The app")

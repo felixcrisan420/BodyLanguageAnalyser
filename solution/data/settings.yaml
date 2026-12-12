@@ -40,6 +40,18 @@ personas:
         wrists: 0.99
         hips: 1.0
         warnings: []
+      talk5:
+        file: data/personas/F01/talks/talk5.mp4
+        recorded: 2026-12-10 11:17
+        size: 2560x1440
+        fps: 19.2
+        seconds: 35.0
+        sound: true
+        shoulders: 1.0
+        wrists: 1.0
+        hips: 1.0
+        warnings:
+        - 'Only 19 fps: add light, the camera slows down in the dark'
   A01:
     name: Adrian01
     first_name: Adrian
@@ -74,13 +86,63 @@ personas:
     name: Claudio01
     first_name: Claudio
     created: '2026-12-07'
+    videos:
+      normal:
+        file: data/personas/C01/normal.mp4
+        recorded: 2026-12-08 20:47
+        imported: true
+        size: 1552x1552
+        fps: 21.8
+        seconds: 100.1
+        sound: true
+        warnings:
+        - 'Only 22 fps: add light, the camera slows down in the dark'
+        - The video is only 1552x1552
+        shoulders: 1.0
+        wrists: 0.99
+        hips: 0.99
+        checked: 2026-12-08 20:50
+      scripted:
+        file: data/personas/C01/scripted.mp4
+        recorded: 2026-12-08 20:47
+        imported: true
+        size: 1280x720
+        fps: 28.1
+        seconds: 378.0
+        sound: true
+        warnings:
+        - The video is only 1280x720
+        checked: 2026-12-08 20:50
   D01:
     name: Darius01
     first_name: Darius
     created: '2026-12-07'
+    videos:
+      normal:
+        file: data/personas/D01/normal.mp4
+        recorded: 2026-12-08 21:00
+        imported: true
+        size: 1280x720
+        fps: 29.9
+        seconds: 100.0
+        sound: true
+        warnings:
+        - The video is only 1280x720
+        checked: 2026-12-08 21:02
+      scripted:
+        file: data/personas/D01/scripted.mp4
+        recorded: 2026-12-08 21:00
+        imported: true
+        size: 1280x720
+        fps: 30.0
+        seconds: 378.0
+        sound: true
+        warnings:
+        - The video is only 1280x720
+        checked: 2026-12-08 21:02
 limits:
-  STILL: 0.3
+  STILL: 0.4
   STILL_MS: 3000
-  LEAN_DEG: 10
+  LEAN_DEG: 7.5
   PITCH_DEG: 25
 openface: U:\Tools\OpenFace_2.2.0\OpenFace_2.2.0_win_x64\OpenFace_2.2.0_win_x64\FeatureExtraction.exe

@@ -1,0 +1,23 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk4,3000,10000,not_tracked,left,,,"00:03-00:10 left hand not tracked, its movement is unknown"
+F01_talk4,3000,10000,not_tracked,right,,,"00:03-00:10 right hand not tracked, its movement is unknown"
+F01_talk4,10000,13000,lean_right,,-10.1615,-0.5365,00:10-00:13 leaned 10 deg to your right compared with your normal posture
+F01_talk4,15000,16000,fast_hand,right,29.8387,9.4516,"00:15-00:16 right hand accelerated 3.2x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_talk4,20000,21000,lean_right,,-8.6232,-0.5365,00:20-00:21 leaned 8 deg to your right compared with your normal posture
+F01_talk4,26000,27000,lean_right,,-8.6658,-0.5365,00:26-00:27 leaned 8 deg to your right compared with your normal posture
+F01_talk4,32000,33000,lean_right,,-8.5408,-0.5365,00:32-00:33 leaned 8 deg to your right compared with your normal posture
+F01_talk4,38000,39000,fast_hand,left,30.3193,7.7595,"00:38-00:39 left hand accelerated 3.9x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_talk4,38000,39000,fast_hand,right,28.7876,9.4516,"00:38-00:39 right hand accelerated 3.0x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_talk4,53000,57000,not_tracked,right,,,"00:53-00:57 right hand not tracked, its movement is unknown"
+F01_talk4,54000,57000,not_tracked,left,,,"00:54-00:57 left hand not tracked, its movement is unknown"
+F01_talk4,60000,61000,fast_hand,left,24.6193,7.7595,"01:00-01:01 left hand accelerated 3.2x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_talk4,64000,66000,lean_right,,-11.9188,-0.5365,01:04-01:06 leaned 11 deg to your right compared with your normal posture
+F01_talk4,88000,89000,lean_right,,-8.0995,-0.5365,01:28-01:29 leaned 8 deg to your right compared with your normal posture
+F01_talk4,94000,95000,not_tracked,left,,,"01:34-01:35 left hand not tracked, its movement is unknown"
+F01_talk4,94000,95000,not_tracked,right,,,"01:34-01:35 right hand not tracked, its movement is unknown"
+F01_talk4,99000,106000,lean_right,,-9.803,-0.5365,01:39-01:46 leaned 9 deg to your right compared with your normal posture
+F01_talk4,114000,115000,lean_right,,-8.7628,-0.5365,01:54-01:55 leaned 8 deg to your right compared with your normal posture
+F01_talk4,121000,123000,lean_right,,-9.885,-0.5365,02:01-02:03 leaned 9 deg to your right compared with your normal posture
+F01_talk4,127000,129000,lean_right,,-9.0744,-0.5365,02:07-02:09 leaned 9 deg to your right compared with your normal posture
+F01_talk4,130000,132000,not_tracked,left,,,"02:10-02:12 left hand not tracked, its movement is unknown"
+F01_talk4,130000,132000,not_tracked,right,,,"02:10-02:12 right hand not tracked, its movement is unknown"

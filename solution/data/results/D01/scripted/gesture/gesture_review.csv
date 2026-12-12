@@ -1,0 +1,10 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+D01_scripted,2460000,2490000,more_gestures,,12.9032,7.4913,"41:00-41:30 13 gestures/min, normal is 7"
+D01_scripted,2460000,2490000,bigger_gestures,,1.0406,0.6723,41:00-41:30 gestures 1.5x bigger than normal
+D01_scripted,2460000,2490000,height_change,more,0.3333,0.0,"41:00-41:30 33% gestures above the shoulders, normal is 0%"
+D01_scripted,2460000,2490000,arm_change,balanced,,,"41:00-41:30 mostly balanced arm, normally right"
+D01_scripted,2490000,2520000,bigger_gestures,,1.2113,0.6723,41:30-42:00 gestures 1.8x bigger than normal
+D01_scripted,2490000,2520000,height_change,more,0.6667,0.0,"41:30-42:00 67% gestures above the shoulders, normal is 0%"
+D01_scripted,2520000,2550000,fewer_gestures,,2.1505,7.4913,"42:00-42:30 2 gestures/min, normal is 7"
+D01_scripted,2520000,2550000,smaller_gestures,,0.4297,0.6723,42:00-42:30 gestures 1.6x smaller than normal
+D01_scripted,2520000,2550000,repetition_change,more,1.0,0.4545,"42:00-42:30 100% repeated gestures, normal is 45%"

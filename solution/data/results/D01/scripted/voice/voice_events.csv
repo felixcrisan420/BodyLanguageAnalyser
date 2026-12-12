@@ -1,0 +1,23 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+D01_scripted,2476375,2502305,long_pause,,25.93,,41:16-41:42 pause of 25.9 s
+D01_scripted,2510005,2536535,long_pause,,26.53,,41:50-42:16 pause of 26.5 s
+D01_scripted,2541000,2543000,quieter,,0.1167,0.1961,42:21-42:23 voice 1.7x quieter than normal
+D01_scripted,2544165,2614535,long_pause,,70.37,,42:24-43:34 pause of 70.4 s
+D01_scripted,2616000,2620000,lower_pitch,,20.7003,23.9344,"43:36-43:40 pitch 3.2 semitones lower than normal (91 Hz, normal 110 Hz)"
+D01_scripted,2616000,2620000,quieter,,0.1031,0.1961,43:36-43:40 voice 1.9x quieter than normal
+D01_scripted,2618475,2664045,long_pause,,45.57,,43:38-44:24 pause of 45.6 s
+D01_scripted,2664000,2668000,quieter,,0.095,0.1961,44:24-44:28 voice 2.1x quieter than normal
+D01_scripted,2668605,2678065,long_pause,,9.46,,44:28-44:38 pause of 9.5 s
+D01_scripted,2677000,2679000,quieter,,0.1021,0.1961,44:37-44:39 voice 1.9x quieter than normal
+D01_scripted,2679105,2692815,long_pause,,13.71,,44:39-44:52 pause of 13.7 s
+D01_scripted,2693465,2708295,long_pause,,14.83,,44:53-45:08 pause of 14.8 s
+D01_scripted,2712795,2722455,long_pause,,9.66,,45:12-45:22 pause of 9.7 s
+D01_scripted,2727575,2752055,long_pause,,24.48,,45:27-45:52 pause of 24.5 s
+D01_scripted,2754000,2756000,quieter,,0.1203,0.1961,45:54-45:56 voice 1.6x quieter than normal
+D01_scripted,2755715,2767085,long_pause,,11.37,,45:55-46:07 pause of 11.4 s
+D01_scripted,2770535,2782545,long_pause,,12.01,,46:10-46:22 pause of 12.0 s
+D01_scripted,2786765,2797585,long_pause,,10.82,,46:26-46:37 pause of 10.8 s
+D01_scripted,2797000,2799000,quieter,,0.0632,0.1961,46:37-46:39 voice 3.1x quieter than normal
+D01_scripted,2798295,2827485,long_pause,,29.19,,46:38-47:07 pause of 29.2 s
+D01_scripted,2827915,2830145,long_pause,,2.23,,47:07-47:10 pause of 2.2 s
+D01_scripted,2828000,2832000,quieter,,0.1089,0.1961,47:08-47:12 voice 1.8x quieter than normal

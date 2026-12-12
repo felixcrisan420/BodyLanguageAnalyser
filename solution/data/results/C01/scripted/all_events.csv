@@ -1,0 +1,260 @@
+recording_id,channel,start_ms,end_ms,event,side,value,usual,message
+C01_scripted,face,221808,222375,brow_raise,,0.57,,03:41-03:42 eyebrows raised for 0.6 s
+C01_scripted,face,223609,224075,brow_raise,,0.47,,03:43-03:44 eyebrows raised for 0.5 s
+C01_scripted,body,224000,225000,not_tracked,left,,,"03:44-03:45 left hand not tracked, its movement is unknown"
+C01_scripted,body,224000,225000,not_tracked,right,,,"03:44-03:45 right hand not tracked, its movement is unknown"
+C01_scripted,face,224375,225344,brow_raise,,0.97,,03:44-03:45 eyebrows raised for 1.0 s
+C01_scripted,face,226945,227844,brow_raise,,0.9,,03:46-03:47 eyebrows raised for 0.9 s
+C01_scripted,gestures,227644,228278,gesture,both,2.5217,,"03:47.6-03:48.3 both arms, 0.6 s, size 2.52 shoulder widths, high"
+C01_scripted,body,228000,230000,not_tracked,left,,,"03:48-03:50 left hand not tracked, its movement is unknown"
+C01_scripted,body,228000,230000,not_tracked,right,,,"03:48-03:50 right hand not tracked, its movement is unknown"
+C01_scripted,face,229511,230312,brow_raise,,0.8,,03:49-03:50 eyebrows raised for 0.8 s
+C01_scripted,face,230912,231479,brow_raise,,0.57,,03:50-03:51 eyebrows raised for 0.6 s
+C01_scripted,body,232000,233000,not_tracked,right,,,"03:52-03:53 right hand not tracked, its movement is unknown"
+C01_scripted,face,232479,233813,brow_raise,,1.33,,03:52-03:53 eyebrows raised for 1.3 s
+C01_scripted,face,235381,236015,brow_raise,,0.63,,03:55-03:56 eyebrows raised for 0.6 s
+C01_scripted,face,236448,237714,brow_raise,,1.27,,03:56-03:57 eyebrows raised for 1.3 s
+C01_scripted,face,237950,238315,brow_raise,,0.36,,03:57-03:58 eyebrows raised for 0.4 s
+C01_scripted,gestures,239317,239683,gesture,both,0.3353,,"03:59.3-03:59.7 both arms, 0.4 s, size 0.34 shoulder widths, middle, beat-like, pattern P1 (4x)"
+C01_scripted,voice,239356,242296,long_pause,,2.94,,03:59-04:02 pause of 2.9 s
+C01_scripted,face,239850,240351,brow_raise,,0.5,,03:59-04:00 eyebrows raised for 0.5 s
+C01_scripted,gestures,240000,270000,fewer_gestures,,10.5708,21.0566,"04:00-04:30 11 gestures/min, normal is 21"
+C01_scripted,face,240000,270000,more_blinks,,19.03,10.71,"04:00-04:30 19 blinks per minute, normal is 11"
+C01_scripted,body,242000,257000,fast_hand,right,28.3956,6.2415,"04:02-04:17 right hand accelerated 4.5x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+C01_scripted,gestures,242384,258393,gesture,both,0.9691,,"04:02.4-04:18.4 both arms, 16.0 s, size 0.97 shoulder widths, high"
+C01_scripted,voice,244056,253766,long_pause,,9.71,,04:04-04:13 pause of 9.7 s
+C01_scripted,face,246920,247320,brow_raise,,0.4,,04:06-04:07 eyebrows raised for 0.4 s
+C01_scripted,face,248022,248687,brow_raise,,0.67,,04:08-04:08 eyebrows raised for 0.7 s
+C01_scripted,face,248921,249487,brow_raise,,0.57,,04:08-04:09 eyebrows raised for 0.6 s
+C01_scripted,face,250922,251389,brow_raise,,0.47,,04:10-04:11 eyebrows raised for 0.5 s
+C01_scripted,face,253190,253656,brow_raise,,0.47,,04:13-04:13 eyebrows raised for 0.5 s
+C01_scripted,face,254190,256858,brow_raise,,2.67,,04:14-04:16 eyebrows raised for 2.7 s
+C01_scripted,face,257091,257759,brow_raise,,0.67,,04:17-04:17 eyebrows raised for 0.7 s
+C01_scripted,gestures,257892,258426,gesture,left,0.4446,,"04:17.9-04:18.4 left arm, 0.5 s, size 0.44 shoulder widths, middle, beat-like, pattern P1 (4x)"
+C01_scripted,face,258192,264729,brow_raise,,6.54,,04:18-04:24 eyebrows raised for 6.5 s
+C01_scripted,gestures,263228,264128,gesture,right,0.3031,,"04:23.2-04:24.1 right arm, 0.9 s, size 0.30 shoulder widths, middle, pattern P2 (2x)"
+C01_scripted,body,265000,268000,still_hands,both,0.0541,0.4993,"04:25-04:28 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,face,265129,270197,brow_raise,,5.07,,04:25-04:30 eyebrows raised for 5.1 s
+C01_scripted,gestures,268297,268797,gesture,left,0.6328,,"04:28.3-04:28.8 left arm, 0.5 s, size 0.63 shoulder widths, high, pattern P3 (3x)"
+C01_scripted,gestures,269431,271832,gesture,both,0.796,,"04:29.4-04:31.8 both arms, 2.4 s, size 0.80 shoulder widths, middle, pattern P4 (4x)"
+C01_scripted,gestures,270000,300000,fewer_gestures,,10.6202,21.0566,"04:30-05:00 11 gestures/min, normal is 21"
+C01_scripted,gestures,270000,300000,height_change,less,0.0,0.3462,"04:30-05:00 0% gestures above the shoulders, normal is 35%"
+C01_scripted,gestures,271466,271832,gesture,right,0.2855,,"04:31.5-04:31.8 right arm, 0.4 s, size 0.29 shoulder widths, middle, beat-like"
+C01_scripted,face,273000,276000,head_pitch_change,positive,10.392268973752174,-7.906817572805361,04:33-04:36 Head pitch moved from normal
+C01_scripted,gestures,273066,273599,gesture,right,0.2538,,"04:33.1-04:33.6 right arm, 0.5 s, size 0.25 shoulder widths, middle, beat-like, pattern P2 (2x)"
+C01_scripted,gestures,277535,278401,gesture,left,0.6115,,"04:37.5-04:38.4 left arm, 0.9 s, size 0.61 shoulder widths, middle"
+C01_scripted,body,279000,291000,still_hands,both,0.0466,0.4993,"04:39-04:51 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,voice,279366,284466,long_pause,,5.1,,04:39-04:44 pause of 5.1 s
+C01_scripted,face,284905,285505,brow_raise,,0.6,,04:44-04:45 eyebrows raised for 0.6 s
+C01_scripted,voice,285516,288576,long_pause,,3.06,,04:45-04:48 pause of 3.1 s
+C01_scripted,face,285873,287007,brow_raise,,1.13,,04:45-04:47 eyebrows raised for 1.1 s
+C01_scripted,face,288207,291241,brow_raise,,3.03,,04:48-04:51 eyebrows raised for 3.0 s
+C01_scripted,gestures,291409,292243,gesture,both,0.8122,,"04:51.4-04:52.2 both arms, 0.8 s, size 0.81 shoulder widths, middle, pattern P3 (3x)"
+C01_scripted,face,291476,292543,brow_raise,,1.07,,04:51-04:52 eyebrows raised for 1.1 s
+C01_scripted,face,292777,293177,brow_raise,,0.4,,04:52-04:53 eyebrows raised for 0.4 s
+C01_scripted,face,293000,295000,horizontal_gaze_change,positive,0.35924137931034483,0.04925,04:53-04:55 Horizontal gaze moved from normal
+C01_scripted,voice,293000,296000,quieter,,0.1606,0.2776,04:53-04:56 voice 1.7x quieter than normal
+C01_scripted,gestures,293177,294944,gesture,both,0.6835,,"04:53.2-04:54.9 both arms, 1.8 s, size 0.68 shoulder widths, middle, pattern P5 (2x)"
+C01_scripted,face,295178,295510,brow_raise,,0.33,,04:55-04:55 eyebrows raised for 0.3 s
+C01_scripted,face,296611,298846,brow_raise,,2.23,,04:56-04:58 eyebrows raised for 2.2 s
+C01_scripted,body,299000,310000,still_hands,both,0.0688,0.4993,"04:59-05:10 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,face,299879,300380,brow_raise,,0.5,,04:59-05:00 eyebrows raised for 0.5 s
+C01_scripted,gestures,300000,330000,bigger_gestures,,1.0345,0.6819,05:00-05:30 gestures 1.5x bigger than normal
+C01_scripted,gestures,300000,330000,fewer_gestures,,2.1093,21.0566,"05:00-05:30 2 gestures/min, normal is 21"
+C01_scripted,gestures,300000,330000,height_change,less,0.0,0.3462,"05:00-05:30 0% gestures above the shoulders, normal is 35%"
+C01_scripted,gestures,300000,330000,repetition_change,more,1.0,0.6923,"05:00-05:30 100% repeated gestures, normal is 69%"
+C01_scripted,voice,300256,302746,long_pause,,2.49,,05:00-05:02 pause of 2.5 s
+C01_scripted,face,302313,303114,brow_raise,,0.8,,05:02-05:03 eyebrows raised for 0.8 s
+C01_scripted,face,303548,304215,brow_raise,,0.67,,05:03-05:04 eyebrows raised for 0.7 s
+C01_scripted,face,306850,307483,brow_raise,,0.63,,05:06-05:07 eyebrows raised for 0.6 s
+C01_scripted,voice,308976,317876,long_pause,,8.9,,05:08-05:17 pause of 8.9 s
+C01_scripted,gestures,310818,311885,gesture,both,1.0345,,"05:10.8-05:11.9 both arms, 1.1 s, size 1.03 shoulder widths, middle, pattern P4 (4x)"
+C01_scripted,face,311000,314000,head_pitch_change,positive,12.961578565403956,-7.906817572805361,05:11-05:14 Head pitch moved from normal
+C01_scripted,face,311000,314000,head_tilt,positive,25.14380050421476,-3.3536261490452777,05:11-05:14 Head tilted towards a shoulder from normal
+C01_scripted,body,312000,313000,lean_left,,5.6767,-4.767,05:12-05:13 leaned 10 deg to your left compared with your normal posture
+C01_scripted,face,313387,313987,brow_raise,,0.6,,05:13-05:13 eyebrows raised for 0.6 s
+C01_scripted,face,314253,315220,brow_raise,,0.97,,05:14-05:15 eyebrows raised for 1.0 s
+C01_scripted,body,315000,324000,still_hands,both,0.0337,0.4993,"05:15-05:24 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,voice,318566,324756,long_pause,,6.19,,05:18-05:24 pause of 6.2 s
+C01_scripted,face,318622,319023,brow_raise,,0.4,,05:18-05:19 eyebrows raised for 0.4 s
+C01_scripted,face,321323,322490,brow_raise,,1.17,,05:21-05:22 eyebrows raised for 1.2 s
+C01_scripted,face,325559,326326,brow_raise,,0.77,,05:25-05:26 eyebrows raised for 0.8 s
+C01_scripted,voice,326016,329226,long_pause,,3.21,,05:26-05:29 pause of 3.2 s
+C01_scripted,face,327000,340000,horizontal_gaze_change,positive,0.3512068965517241,0.04925,05:27-05:40 Horizontal gaze moved from normal
+C01_scripted,body,328000,339000,still_hands,both,0.0232,0.4993,"05:28-05:39 both hands much stiller than normal (0.0x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,voice,329756,331896,long_pause,,2.14,,05:29-05:31 pause of 2.1 s
+C01_scripted,gestures,330000,360000,fewer_gestures,,0.0,21.0566,"05:30-06:00 0 gestures/min, normal is 21"
+C01_scripted,face,330000,360000,fewer_blinks,,6.42,10.71,"05:30-06:00 6 blinks per minute, normal is 11"
+C01_scripted,voice,335136,339576,long_pause,,4.44,,05:35-05:39 pause of 4.4 s
+C01_scripted,face,339000,354000,head_pitch_change,positive,27.23391176927188,-7.906817572805361,05:39-05:54 Head pitch moved from normal
+C01_scripted,face,340000,354000,vertical_gaze_change,positive,0.5506333333333333,0.08497332015810277,05:40-05:54 Vertical gaze moved from normal
+C01_scripted,face,340533,341868,brow_raise,,1.33,,05:40-05:41 eyebrows raised for 1.3 s
+C01_scripted,face,342101,343869,brow_raise,,1.77,,05:42-05:43 eyebrows raised for 1.8 s
+C01_scripted,voice,343000,345000,quieter,,0.1698,0.2776,05:43-05:45 voice 1.6x quieter than normal
+C01_scripted,face,344869,345269,brow_raise,,0.4,,05:44-05:45 eyebrows raised for 0.4 s
+C01_scripted,body,345000,354000,still_hands,both,0.0557,0.4993,"05:45-05:54 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,voice,346316,351376,long_pause,,5.06,,05:46-05:51 pause of 5.1 s
+C01_scripted,face,346603,348237,brow_raise,,1.63,,05:46-05:48 eyebrows raised for 1.6 s
+C01_scripted,face,348805,350005,brow_raise,,1.2,,05:48-05:50 eyebrows raised for 1.2 s
+C01_scripted,voice,352026,355456,long_pause,,3.43,,05:52-05:55 pause of 3.4 s
+C01_scripted,face,352505,352873,brow_raise,,0.37,,05:52-05:52 eyebrows raised for 0.4 s
+C01_scripted,face,353105,353940,brow_raise,,0.83,,05:53-05:53 eyebrows raised for 0.8 s
+C01_scripted,body,356000,369000,still_hands,both,0.0439,0.4993,"05:56-06:09 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,gestures,360000,390000,fewer_gestures,,8.5161,21.0566,"06:00-06:30 9 gestures/min, normal is 21"
+C01_scripted,face,360000,390000,fewer_blinks,,2.14,10.71,"06:00-06:30 2 blinks per minute, normal is 11"
+C01_scripted,voice,360000,362000,quieter,,0.1548,0.2776,06:00-06:02 voice 1.8x quieter than normal
+C01_scripted,voice,361816,369526,long_pause,,7.71,,06:01-06:09 pause of 7.7 s
+C01_scripted,face,370214,375684,brow_raise,,5.47,,06:10-06:15 eyebrows raised for 5.5 s
+C01_scripted,gestures,370714,371548,gesture,both,0.5443,,"06:10.7-06:11.5 both arms, 0.8 s, size 0.54 shoulder widths, middle, pattern P5 (2x)"
+C01_scripted,body,372000,375000,still_hands,both,0.1016,0.4993,"06:12-06:15 both hands much stiller than normal (0.2x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,voice,372806,375206,long_pause,,2.4,,06:12-06:15 pause of 2.4 s
+C01_scripted,gestures,376618,379086,gesture,both,0.3441,,"06:16.6-06:19.1 both arms, 2.5 s, size 0.34 shoulder widths, middle"
+C01_scripted,voice,378000,380000,quieter,,0.1577,0.2776,06:18-06:20 voice 1.8x quieter than normal
+C01_scripted,face,379952,380986,brow_raise,,1.03,,06:19-06:20 eyebrows raised for 1.0 s
+C01_scripted,face,382221,382587,brow_raise,,0.37,,06:22-06:22 eyebrows raised for 0.4 s
+C01_scripted,gestures,385555,386855,gesture,both,0.428,,"06:25.6-06:26.9 both arms, 1.3 s, size 0.43 shoulder widths, middle, pattern P1 (4x)"
+C01_scripted,gestures,386855,394459,gesture,both,1.2354,,"06:26.9-06:34.5 both arms, 7.6 s, size 1.24 shoulder widths, high"
+C01_scripted,face,388589,388989,brow_raise,,0.4,,06:28-06:28 eyebrows raised for 0.4 s
+C01_scripted,face,391525,392959,brow_raise,,1.43,,06:31-06:32 eyebrows raised for 1.4 s
+C01_scripted,body,393000,395000,fast_hand,right,19.0249,6.2415,"06:33-06:35 right hand accelerated 3.0x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+C01_scripted,face,394459,395361,brow_raise,,0.9,,06:34-06:35 eyebrows raised for 0.9 s
+C01_scripted,gestures,394828,396060,gesture,both,1.6995,,"06:34.8-06:36.1 both arms, 1.2 s, size 1.70 shoulder widths, high"
+C01_scripted,body,395000,401000,fast_hand,left,24.3157,6.0191,"06:35-06:41 left hand accelerated 4.0x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+C01_scripted,face,395628,396161,brow_raise,,0.53,,06:35-06:36 eyebrows raised for 0.5 s
+C01_scripted,gestures,395793,396161,gesture,right,0.9527,,"06:35.8-06:36.2 right arm, 0.4 s, size 0.95 shoulder widths, middle"
+C01_scripted,gestures,396662,402297,gesture,both,1.6043,,"06:36.7-06:42.3 both arms, 5.6 s, size 1.60 shoulder widths, high"
+C01_scripted,body,397000,404000,fast_hand,right,24.1035,6.2415,"06:37-06:44 right hand accelerated 3.9x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+C01_scripted,voice,397000,399000,quieter,,0.1709,0.2776,06:37-06:39 voice 1.6x quieter than normal
+C01_scripted,face,397629,398362,brow_raise,,0.73,,06:37-06:38 eyebrows raised for 0.7 s
+C01_scripted,voice,401396,405156,long_pause,,3.76,,06:41-06:45 pause of 3.8 s
+C01_scripted,face,402163,403297,brow_raise,,1.13,,06:42-06:43 eyebrows raised for 1.1 s
+C01_scripted,gestures,403197,404197,gesture,both,0.9967,,"06:43.2-06:44.2 both arms, 1.0 s, size 1.00 shoulder widths, middle, pattern P4 (4x)"
+C01_scripted,gestures,404632,406199,gesture,left,0.4623,,"06:44.6-06:46.2 left arm, 1.6 s, size 0.46 shoulder widths, middle"
+C01_scripted,gestures,407332,407865,gesture,left,0.2642,,"06:47.3-06:47.9 left arm, 0.5 s, size 0.26 shoulder widths, middle, beat-like, pattern P1 (4x)"
+C01_scripted,voice,408766,411146,long_pause,,2.38,,06:48-06:51 pause of 2.4 s
+C01_scripted,face,410267,412169,brow_raise,,1.9,,06:50-06:52 eyebrows raised for 1.9 s
+C01_scripted,face,413669,414037,brow_raise,,0.37,,06:53-06:54 eyebrows raised for 0.4 s
+C01_scripted,face,414503,415402,brow_raise,,0.9,,06:54-06:55 eyebrows raised for 0.9 s
+C01_scripted,voice,416036,419986,long_pause,,3.95,,06:56-06:59 pause of 4.0 s
+C01_scripted,face,416905,417370,brow_raise,,0.47,,06:56-06:57 eyebrows raised for 0.5 s
+C01_scripted,gestures,418337,418839,gesture,left,0.9109,,"06:58.3-06:58.8 left arm, 0.5 s, size 0.91 shoulder widths, middle, pattern P4 (4x)"
+C01_scripted,body,419000,438000,not_tracked,left,,,"06:59-07:18 left hand not tracked, its movement is unknown"
+C01_scripted,body,419000,438000,not_tracked,right,,,"06:59-07:18 right hand not tracked, its movement is unknown"
+C01_scripted,face,419000,422000,head_pitch_change,positive,31.295349913352553,-7.906817572805361,06:59-07:02 Head pitch moved from normal
+C01_scripted,face,419000,432000,head_turn,negative,-74.13086010725385,-2.508982184877875,06:59-07:12 Head turned from normal
+C01_scripted,face,419000,432000,horizontal_gaze_change,positive,0.7577586206896552,0.04925,06:59-07:12 Horizontal gaze moved from normal
+C01_scripted,face,420000,450000,fewer_blinks,,2.16,10.71,"07:00-07:30 2 blinks per minute, normal is 11"
+C01_scripted,face,420000,432000,head_tilt,positive,37.88634027389195,-3.3536261490452777,07:00-07:12 Head tilted towards a shoulder from normal
+C01_scripted,face,423000,425000,head_pitch_change,positive,14.696367445105615,-7.906817572805361,07:03-07:05 Head pitch moved from normal
+C01_scripted,face,432446,433079,brow_raise,,0.63,,07:12-07:13 eyebrows raised for 0.6 s
+C01_scripted,face,433000,442000,head_turn,positive,78.76941916344967,-2.508982184877875,07:13-07:22 Head turned from normal
+C01_scripted,face,433000,442000,horizontal_gaze_change,negative,-0.6907931034482758,0.04925,07:13-07:22 Horizontal gaze moved from normal
+C01_scripted,face,435000,442000,head_tilt,negative,-42.8177287450869,-3.3536261490452777,07:15-07:22 Head tilted towards a shoulder from normal
+C01_scripted,face,435380,435747,brow_raise,,0.37,,07:15-07:15 eyebrows raised for 0.4 s
+C01_scripted,face,436000,439000,head_pitch_change,positive,31.7181532518284,-7.906817572805361,07:16-07:19 Head pitch moved from normal
+C01_scripted,gestures,438948,439916,gesture,both,0.3832,,"07:18.9-07:19.9 both arms, 1.0 s, size 0.38 shoulder widths, middle"
+C01_scripted,body,440000,445000,not_tracked,left,,,"07:20-07:25 left hand not tracked, its movement is unknown"
+C01_scripted,body,440000,460000,not_tracked,right,,,"07:20-07:40 right hand not tracked, its movement is unknown"
+C01_scripted,face,443000,447000,head_turn,positive,48.14073245802767,-2.508982184877875,07:23-07:27 Head turned from normal
+C01_scripted,face,443000,447000,horizontal_gaze_change,negative,-0.49125,0.04925,07:23-07:27 Horizontal gaze moved from normal
+C01_scripted,face,444000,447000,head_tilt,negative,-25.661633728319313,-3.3536261490452777,07:24-07:27 Head tilted towards a shoulder from normal
+C01_scripted,voice,445000,447000,quieter,,0.1381,0.2776,07:25-07:27 voice 2.0x quieter than normal
+C01_scripted,voice,446386,448856,long_pause,,2.47,,07:26-07:28 pause of 2.5 s
+C01_scripted,face,447152,448553,brow_raise,,1.4,,07:27-07:28 eyebrows raised for 1.4 s
+C01_scripted,face,448000,464000,head_pitch_change,positive,34.041595896910636,-7.906817572805361,07:28-07:44 Head pitch moved from normal
+C01_scripted,face,448000,464000,vertical_gaze_change,positive,0.5260434782608696,0.08497332015810277,07:28-07:44 Vertical gaze moved from normal
+C01_scripted,face,448820,449787,brow_raise,,0.97,,07:28-07:29 eyebrows raised for 1.0 s
+C01_scripted,body,449000,452000,not_tracked,left,,,"07:29-07:32 left hand not tracked, its movement is unknown"
+C01_scripted,voice,449926,453476,long_pause,,3.55,,07:29-07:33 pause of 3.5 s
+C01_scripted,gestures,450000,480000,bigger_gestures,,1.5712,0.6819,07:30-08:00 gestures 2.3x bigger than normal
+C01_scripted,gestures,450000,480000,fewer_gestures,,3.2123,21.0566,"07:30-08:00 3 gestures/min, normal is 21"
+C01_scripted,gestures,450000,480000,height_change,more,1.0,0.3462,"07:30-08:00 100% gestures above the shoulders, normal is 35%"
+C01_scripted,gestures,450000,480000,repetition_change,less,0.0,0.6923,"07:30-08:00 0% repeated gestures, normal is 69%"
+C01_scripted,face,450000,480000,fewer_blinks,,6.56,10.71,"07:30-08:00 7 blinks per minute, normal is 11"
+C01_scripted,face,451455,452456,brow_raise,,1.0,,07:31-07:32 eyebrows raised for 1.0 s
+C01_scripted,body,456000,459000,not_tracked,left,,,"07:36-07:39 left hand not tracked, its movement is unknown"
+C01_scripted,voice,456836,458926,long_pause,,2.09,,07:36-07:38 pause of 2.1 s
+C01_scripted,gestures,460226,461693,gesture,left,1.5712,,"07:40.2-07:41.7 left arm, 1.5 s, size 1.57 shoulder widths, high"
+C01_scripted,face,461893,462728,brow_raise,,0.83,,07:41-07:42 eyebrows raised for 0.8 s
+C01_scripted,body,462000,463000,not_tracked,left,,,"07:42-07:43 left hand not tracked, its movement is unknown"
+C01_scripted,body,462000,467000,not_tracked,right,,,"07:42-07:47 right hand not tracked, its movement is unknown"
+C01_scripted,voice,463000,465000,quieter,,0.0826,0.2776,07:43-07:45 voice 3.4x quieter than normal
+C01_scripted,voice,463696,466386,long_pause,,2.69,,07:43-07:46 pause of 2.7 s
+C01_scripted,face,463894,466662,brow_raise,,2.77,,07:43-07:46 eyebrows raised for 2.8 s
+C01_scripted,face,465000,478000,head_tilt,negative,-37.84181609055112,-3.3536261490452777,07:45-07:58 Head tilted towards a shoulder from normal
+C01_scripted,face,466863,474799,brow_raise,,7.94,,07:46-07:54 eyebrows raised for 7.9 s
+C01_scripted,body,467000,470000,still_hands,both,0.0833,0.4993,"07:47-07:50 both hands much stiller than normal (0.2x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,body,471000,482000,not_tracked,right,,,"07:51-08:02 right hand not tracked, its movement is unknown"
+C01_scripted,face,475067,478468,brow_raise,,3.4,,07:55-07:58 eyebrows raised for 3.4 s
+C01_scripted,body,477000,481000,not_tracked,left,,,"07:57-08:01 left hand not tracked, its movement is unknown"
+C01_scripted,voice,477296,480526,long_pause,,3.23,,07:57-08:00 pause of 3.2 s
+C01_scripted,face,478769,479601,brow_raise,,0.83,,07:58-07:59 eyebrows raised for 0.8 s
+C01_scripted,face,479802,481102,brow_raise,,1.3,,07:59-08:01 eyebrows raised for 1.3 s
+C01_scripted,gestures,480000,510000,arm_change,left,,,"08:00-08:30 mostly left arm, normally balanced"
+C01_scripted,gestures,480000,510000,bigger_gestures,,1.1592,0.6819,08:00-08:30 gestures 1.7x bigger than normal
+C01_scripted,gestures,480000,510000,fewer_gestures,,9.0457,21.0566,"08:00-08:30 9 gestures/min, normal is 21"
+C01_scripted,gestures,480000,510000,repetition_change,less,0.25,0.6923,"08:00-08:30 25% repeated gestures, normal is 69%"
+C01_scripted,body,481000,482000,fast_hand,left,26.9727,6.0191,"08:01-08:02 left hand accelerated 4.5x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+C01_scripted,gestures,481136,482169,gesture,left,0.8309,,"08:01.1-08:02.2 left arm, 1.0 s, size 0.83 shoulder widths, middle"
+C01_scripted,face,481769,484771,brow_raise,,3.0,,08:01-08:04 eyebrows raised for 3.0 s
+C01_scripted,body,483000,484000,lean_forward,,27.4306,2.2824,"08:03-08:04 leaned 25 deg forward compared with your normal posture (depth is estimated, check the video)"
+C01_scripted,body,484000,487000,fast_hand,left,26.2871,6.0191,"08:04-08:07 left hand accelerated 4.4x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+C01_scripted,gestures,484171,486539,gesture,left,1.4407,,"08:04.2-08:06.5 left arm, 2.4 s, size 1.44 shoulder widths, high"
+C01_scripted,voice,485456,487586,long_pause,,2.13,,08:05-08:07 pause of 2.1 s
+C01_scripted,face,486438,487039,brow_raise,,0.6,,08:06-08:07 eyebrows raised for 0.6 s
+C01_scripted,face,487272,487638,brow_raise,,0.37,,08:07-08:07 eyebrows raised for 0.4 s
+C01_scripted,body,488000,492000,still_hands,both,0.0499,0.4993,"08:08-08:12 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,face,488139,489440,brow_raise,,1.3,,08:08-08:09 eyebrows raised for 1.3 s
+C01_scripted,face,489807,491574,brow_raise,,1.77,,08:09-08:11 eyebrows raised for 1.8 s
+C01_scripted,voice,489946,492946,long_pause,,3.0,,08:09-08:12 pause of 3.0 s
+C01_scripted,gestures,492409,492842,gesture,both,0.7289,,"08:12.4-08:12.8 both arms, 0.4 s, size 0.73 shoulder widths, middle, pattern P3 (3x)"
+C01_scripted,face,493000,507000,face_not_tracked,,0.0,,08:13-08:27 Low face tracking coverage
+C01_scripted,body,494000,507000,still_hands,both,0.0572,0.4993,"08:14-08:27 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,voice,495656,507986,long_pause,,12.33,,08:15-08:27 pause of 12.3 s
+C01_scripted,voice,508000,514000,higher_pitch,,28.6719,22.2312,"08:28-08:34 pitch 6.4 semitones higher than normal (144 Hz, normal 99 Hz)"
+C01_scripted,voice,508000,510000,louder,,0.4809,0.2776,08:28-08:30 voice 1.7x louder than normal
+C01_scripted,gestures,508183,510717,gesture,both,1.6364,,"08:28.2-08:30.7 both arms, 2.5 s, size 1.64 shoulder widths, high"
+C01_scripted,face,509250,510017,brow_raise,,0.77,,08:29-08:30 eyebrows raised for 0.8 s
+C01_scripted,body,510000,511000,fast_hand,left,30.9594,6.0191,"08:30-08:31 left hand accelerated 5.1x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+C01_scripted,gestures,510000,540000,fewer_gestures,,2.4242,21.0566,"08:30-09:00 2 gestures/min, normal is 21"
+C01_scripted,gestures,510000,540000,height_change,less,0.0,0.3462,"08:30-09:00 0% gestures above the shoulders, normal is 35%"
+C01_scripted,gestures,510000,540000,repetition_change,less,0.0,0.6923,"08:30-09:00 0% repeated gestures, normal is 69%"
+C01_scripted,face,510000,540000,fewer_blinks,,2.2,10.71,"08:30-09:00 2 blinks per minute, normal is 11"
+C01_scripted,face,510685,513418,brow_raise,,2.73,,08:30-08:33 eyebrows raised for 2.7 s
+C01_scripted,body,512000,516000,not_tracked,right,,,"08:32-08:36 right hand not tracked, its movement is unknown"
+C01_scripted,face,513000,515000,head_pitch_change,negative,-27.90304462287109,-7.906817572805361,08:33-08:35 Head pitch moved from normal
+C01_scripted,face,513000,515000,vertical_gaze_change,negative,-0.24906896551724136,0.08497332015810277,08:33-08:35 Vertical gaze moved from normal
+C01_scripted,body,514000,516000,not_tracked,left,,,"08:34-08:36 left hand not tracked, its movement is unknown"
+C01_scripted,face,514686,515852,brow_raise,,1.17,,08:34-08:35 eyebrows raised for 1.2 s
+C01_scripted,gestures,516220,516888,gesture,both,0.8008,,"08:36.2-08:36.9 both arms, 0.7 s, size 0.80 shoulder widths, middle"
+C01_scripted,face,516787,520388,brow_raise,,3.6,,08:36-08:40 eyebrows raised for 3.6 s
+C01_scripted,face,520000,522000,head_pitch_change,positive,8.33039708563422,-7.906817572805361,08:40-08:42 Head pitch moved from normal
+C01_scripted,body,521000,545000,still_hands,both,0.0665,0.4993,"08:41-09:05 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,face,523000,525000,head_pitch_change,positive,8.33335282029164,-7.906817572805361,08:43-08:45 Head pitch moved from normal
+C01_scripted,face,530000,537000,head_pitch_change,positive,14.88667128420264,-7.906817572805361,08:50-08:57 Head pitch moved from normal
+C01_scripted,voice,537446,540156,long_pause,,2.71,,08:57-09:00 pause of 2.7 s
+C01_scripted,gestures,540000,570000,fewer_gestures,,0.0,21.0566,"09:00-09:30 0 gestures/min, normal is 21"
+C01_scripted,face,540000,570000,more_blinks,,19.98,10.71,"09:00-09:30 20 blinks per minute, normal is 11"
+C01_scripted,voice,540000,542000,louder,,0.525,0.2776,09:00-09:02 voice 1.9x louder than normal
+C01_scripted,voice,543000,545000,louder,,0.5112,0.2776,09:03-09:05 voice 1.8x louder than normal
+C01_scripted,face,544934,545801,brow_raise,,0.87,,09:04-09:05 eyebrows raised for 0.9 s
+C01_scripted,face,546068,546669,brow_raise,,0.6,,09:06-09:06 eyebrows raised for 0.6 s
+C01_scripted,body,547000,582000,still_hands,both,0.0406,0.4993,"09:07-09:42 both hands much stiller than normal (0.1x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,voice,561000,563000,quieter,,0.1749,0.2776,09:21-09:23 voice 1.6x quieter than normal
+C01_scripted,voice,564000,566000,quieter,,0.1494,0.2776,09:24-09:26 voice 1.9x quieter than normal
+C01_scripted,voice,568566,577476,long_pause,,8.91,,09:28-09:37 pause of 8.9 s
+C01_scripted,gestures,570000,600000,fewer_gestures,,4.4563,21.0566,"09:30-10:00 4 gestures/min, normal is 21"
+C01_scripted,gestures,570000,600000,height_change,less,0.0,0.3462,"09:30-10:00 0% gestures above the shoulders, normal is 35%"
+C01_scripted,gestures,570000,600000,repetition_change,less,0.0,0.6923,"09:30-10:00 0% repeated gestures, normal is 69%"
+C01_scripted,face,570000,600000,fewer_blinks,,6.68,10.71,"09:30-10:00 7 blinks per minute, normal is 11"
+C01_scripted,voice,580236,582626,long_pause,,2.39,,09:40-09:42 pause of 2.4 s
+C01_scripted,gestures,582485,583387,gesture,both,0.5581,,"09:42.5-09:43.4 both arms, 0.9 s, size 0.56 shoulder widths, middle"
+C01_scripted,face,584287,584653,brow_raise,,0.37,,09:44-09:44 eyebrows raised for 0.4 s
+C01_scripted,body,585000,590000,still_hands,both,0.0854,0.4993,"09:45-09:50 both hands much stiller than normal (0.2x your normal speed). In ARBEE, less hand acceleration went with lower perceived energy (arousal)"
+C01_scripted,face,585121,585821,brow_raise,,0.7,,09:45-09:45 eyebrows raised for 0.7 s
+C01_scripted,face,587000,590000,head_tilt,positive,22.981534734350813,-3.3536261490452777,09:47-09:50 Head tilted towards a shoulder from normal
+C01_scripted,face,591424,591792,brow_raise,,0.37,,09:51-09:51 eyebrows raised for 0.4 s
+C01_scripted,gestures,591957,593491,gesture,both,0.6946,,"09:52.0-09:53.5 both arms, 1.5 s, size 0.69 shoulder widths, middle"
+C01_scripted,face,593825,594326,brow_raise,,0.5,,09:53-09:54 eyebrows raised for 0.5 s
+C01_scripted,face,594758,597561,brow_raise,,2.8,,09:54-09:57 eyebrows raised for 2.8 s
+C01_scripted,face,597000,599000,head_pitch_change,positive,12.935016154212068,-7.906817572805361,09:57-09:59 Head pitch moved from normal

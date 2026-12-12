@@ -1,0 +1,22 @@
+step,start_ms,end_ms,channel,result,found
+fast_hand,251173,256173,body,found,fast_hand
+fast_hand,251173,256173,gestures,found,gesture
+still_hands,284173,290173,body,found,still_hands
+lean_left,318173,323173,body,missed,
+lean_right,333173,338173,body,missed,
+lean_forward,348173,353173,body,missed,
+lean_back,363173,368173,body,missed,
+fast_hand,396173,401173,body,found,fast_hand
+fast_hand,396173,401173,gestures,found,gesture
+not_tracked,411173,416173,body,missed,
+turn_head_left,426173,431173,face,found,head_turn
+turn_head_right,441173,446173,face,found,head_turn
+look_down,456173,461173,face,found,"head_pitch_change, vertical_gaze_change"
+tilt_head,471173,476173,face,found,head_tilt
+raise_eyebrows,486173,491173,face,found,brow_raise
+cover_face,501173,506173,face,found,face_not_tracked
+higher_pitch,516173,521173,voice,missed,
+lower_pitch,531173,536173,voice,missed,
+louder,546173,551173,voice,missed,
+quieter,561173,566173,voice,found,quieter
+silence,576173,581173,voice,found,long_pause

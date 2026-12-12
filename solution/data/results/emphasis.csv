@@ -1,0 +1,16 @@
+model,split,speakers,windows,macro_f1
+body,validation,C01,64,0.2779
+body,test,F01,124,0.288
+face,validation,C01,64,0.2821
+face,test,F01,124,0.4489
+voice,validation,C01,64,0.3003
+voice,test,F01,124,0.3763
+combined,validation,C01,64,0.1992
+combined,test,F01,124,0.4371
+body without gestures,validation,C01,64,0.1803
+body without gestures,test,F01,124,0.2465
+gestures only,validation,C01,64,0.4167
+gestures only,test,F01,124,0.4082
+combined - voice,test,F01,124,0.0608
+interval_low,test,F01,124,0.0608
+interval_high,test,F01,124,0.0608

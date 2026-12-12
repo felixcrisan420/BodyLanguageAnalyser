@@ -1,0 +1,25 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+C01_scripted,240000,270000,fewer_gestures,,10.5708,21.0566,"04:00-04:30 11 gestures/min, normal is 21"
+C01_scripted,270000,300000,fewer_gestures,,10.6202,21.0566,"04:30-05:00 11 gestures/min, normal is 21"
+C01_scripted,270000,300000,height_change,less,0.0,0.3462,"04:30-05:00 0% gestures above the shoulders, normal is 35%"
+C01_scripted,300000,330000,fewer_gestures,,2.1093,21.0566,"05:00-05:30 2 gestures/min, normal is 21"
+C01_scripted,300000,330000,bigger_gestures,,1.0345,0.6819,05:00-05:30 gestures 1.5x bigger than normal
+C01_scripted,300000,330000,height_change,less,0.0,0.3462,"05:00-05:30 0% gestures above the shoulders, normal is 35%"
+C01_scripted,300000,330000,repetition_change,more,1.0,0.6923,"05:00-05:30 100% repeated gestures, normal is 69%"
+C01_scripted,330000,360000,fewer_gestures,,0.0,21.0566,"05:30-06:00 0 gestures/min, normal is 21"
+C01_scripted,360000,390000,fewer_gestures,,8.5161,21.0566,"06:00-06:30 9 gestures/min, normal is 21"
+C01_scripted,450000,480000,fewer_gestures,,3.2123,21.0566,"07:30-08:00 3 gestures/min, normal is 21"
+C01_scripted,450000,480000,bigger_gestures,,1.5712,0.6819,07:30-08:00 gestures 2.3x bigger than normal
+C01_scripted,450000,480000,height_change,more,1.0,0.3462,"07:30-08:00 100% gestures above the shoulders, normal is 35%"
+C01_scripted,450000,480000,repetition_change,less,0.0,0.6923,"07:30-08:00 0% repeated gestures, normal is 69%"
+C01_scripted,480000,510000,fewer_gestures,,9.0457,21.0566,"08:00-08:30 9 gestures/min, normal is 21"
+C01_scripted,480000,510000,bigger_gestures,,1.1592,0.6819,08:00-08:30 gestures 1.7x bigger than normal
+C01_scripted,480000,510000,repetition_change,less,0.25,0.6923,"08:00-08:30 25% repeated gestures, normal is 69%"
+C01_scripted,480000,510000,arm_change,left,,,"08:00-08:30 mostly left arm, normally balanced"
+C01_scripted,510000,540000,fewer_gestures,,2.4242,21.0566,"08:30-09:00 2 gestures/min, normal is 21"
+C01_scripted,510000,540000,height_change,less,0.0,0.3462,"08:30-09:00 0% gestures above the shoulders, normal is 35%"
+C01_scripted,510000,540000,repetition_change,less,0.0,0.6923,"08:30-09:00 0% repeated gestures, normal is 69%"
+C01_scripted,540000,570000,fewer_gestures,,0.0,21.0566,"09:00-09:30 0 gestures/min, normal is 21"
+C01_scripted,570000,600000,fewer_gestures,,4.4563,21.0566,"09:30-10:00 4 gestures/min, normal is 21"
+C01_scripted,570000,600000,height_change,less,0.0,0.3462,"09:30-10:00 0% gestures above the shoulders, normal is 35%"
+C01_scripted,570000,600000,repetition_change,less,0.0,0.6923,"09:30-10:00 0% repeated gestures, normal is 69%"

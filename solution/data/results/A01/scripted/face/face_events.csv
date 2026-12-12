@@ -1,0 +1,110 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+A01_scripted,0,30000,fewer_blinks,,6.78,12.19,"00:00-00:30 7 blinks per minute, normal is 12"
+A01_scripted,11000,13000,head_pitch_change,positive,39.46246813963545,6.5949417936092685,Head pitch moved from normal
+A01_scripted,11000,13000,vertical_gaze_change,positive,0.6767500000000001,0.17146666666666666,Vertical gaze moved from normal
+A01_scripted,11670,12471,brow_raise,,0.8,,00:11-00:12 eyebrows raised for 0.8 s
+A01_scripted,13538,14133,brow_raise,,0.59,,00:13-00:14 eyebrows raised for 0.6 s
+A01_scripted,21000,24000,head_pitch_change,positive,29.14254331967077,6.5949417936092685,Head pitch moved from normal
+A01_scripted,25173,25973,brow_raise,,0.8,,00:25-00:25 eyebrows raised for 0.8 s
+A01_scripted,28000,30000,head_turn,positive,22.98706674064863,-4.003065128647352,Head turned from normal
+A01_scripted,28000,30000,horizontal_gaze_change,negative,-0.2878,0.0756,Horizontal gaze moved from normal
+A01_scripted,31939,33142,brow_raise,,1.2,,00:31-00:33 eyebrows raised for 1.2 s
+A01_scripted,33371,34374,brow_raise,,1.0,,00:33-00:34 eyebrows raised for 1.0 s
+A01_scripted,36000,48000,head_pitch_change,positive,27.035968492906445,6.5949417936092685,Head pitch moved from normal
+A01_scripted,48742,49445,brow_raise,,0.7,,00:48-00:49 eyebrows raised for 0.7 s
+A01_scripted,49000,51000,head_turn,negative,-38.27358071473899,-4.003065128647352,Head turned from normal
+A01_scripted,49000,51000,horizontal_gaze_change,positive,0.4749,0.0756,Horizontal gaze moved from normal
+A01_scripted,49677,50676,brow_raise,,1.0,,00:49-00:50 eyebrows raised for 1.0 s
+A01_scripted,54709,56476,brow_raise,,1.77,,00:54-00:56 eyebrows raised for 1.8 s
+A01_scripted,57811,58242,brow_raise,,0.43,,00:57-00:58 eyebrows raised for 0.4 s
+A01_scripted,67042,68244,brow_raise,,1.2,,01:07-01:08 eyebrows raised for 1.2 s
+A01_scripted,83611,84980,brow_raise,,1.37,,01:23-01:24 eyebrows raised for 1.4 s
+A01_scripted,85848,86246,brow_raise,,0.4,,01:25-01:26 eyebrows raised for 0.4 s
+A01_scripted,90000,120000,more_blinks,,22.47,12.19,"01:30-02:00 22 blinks per minute, normal is 12"
+A01_scripted,103000,115000,head_tilt,positive,33.13605915173261,-0.08220698799703115,Head tilted towards a shoulder from normal
+A01_scripted,107783,108317,brow_raise,,0.53,,01:47-01:48 eyebrows raised for 0.5 s
+A01_scripted,112383,113951,brow_raise,,1.57,,01:52-01:53 eyebrows raised for 1.6 s
+A01_scripted,116000,130000,head_tilt,negative,-44.18690030379607,-0.08220698799703115,Head tilted towards a shoulder from normal
+A01_scripted,118983,119586,brow_raise,,0.6,,01:58-01:59 eyebrows raised for 0.6 s
+A01_scripted,121000,126000,horizontal_gaze_change,positive,0.40703333333333336,0.0756,Horizontal gaze moved from normal
+A01_scripted,124987,125317,brow_raise,,0.33,,02:04-02:05 eyebrows raised for 0.3 s
+A01_scripted,131000,145000,head_pitch_change,positive,36.40955802124672,6.5949417936092685,Head pitch moved from normal
+A01_scripted,132000,136000,vertical_gaze_change,positive,0.5504333333333333,0.17146666666666666,Vertical gaze moved from normal
+A01_scripted,141000,143000,vertical_gaze_change,positive,0.4392666666666667,0.17146666666666666,Vertical gaze moved from normal
+A01_scripted,145221,146954,brow_raise,,1.73,,02:25-02:26 eyebrows raised for 1.7 s
+A01_scripted,147000,155000,face_not_tracked,,0.0,,Low face tracking coverage
+A01_scripted,150000,180000,more_blinks,,19.25,12.19,"02:30-03:00 19 blinks per minute, normal is 12"
+A01_scripted,154489,156156,brow_raise,,1.67,,02:34-02:36 eyebrows raised for 1.7 s
+A01_scripted,156387,158090,brow_raise,,1.7,,02:36-02:38 eyebrows raised for 1.7 s
+A01_scripted,158000,161000,face_not_tracked,,0.0,,Low face tracking coverage
+A01_scripted,161023,162124,brow_raise,,1.1,,02:41-02:42 eyebrows raised for 1.1 s
+A01_scripted,162489,163753,brow_raise,,1.26,,02:42-02:43 eyebrows raised for 1.3 s
+A01_scripted,164691,165157,brow_raise,,0.47,,02:44-02:45 eyebrows raised for 0.5 s
+A01_scripted,165421,167789,brow_raise,,2.37,,02:45-02:47 eyebrows raised for 2.4 s
+A01_scripted,169322,170154,brow_raise,,0.83,,02:49-02:50 eyebrows raised for 0.8 s
+A01_scripted,172126,172456,brow_raise,,0.33,,02:52-02:52 eyebrows raised for 0.3 s
+A01_scripted,173088,173958,brow_raise,,0.87,,02:53-02:53 eyebrows raised for 0.9 s
+A01_scripted,174724,175220,brow_raise,,0.5,,02:54-02:55 eyebrows raised for 0.5 s
+A01_scripted,175489,177722,brow_raise,,2.23,,02:55-02:57 eyebrows raised for 2.2 s
+A01_scripted,180000,184000,head_pitch_change,positive,27.056976945394577,6.5949417936092685,Head pitch moved from normal
+A01_scripted,185360,185823,brow_raise,,0.46,,03:05-03:05 eyebrows raised for 0.5 s
+A01_scripted,186660,191128,brow_raise,,4.47,,03:06-03:11 eyebrows raised for 4.5 s
+A01_scripted,192291,192758,brow_raise,,0.47,,03:12-03:12 eyebrows raised for 0.5 s
+A01_scripted,195000,198000,head_pitch_change,positive,23.157373505959928,6.5949417936092685,Head pitch moved from normal
+A01_scripted,199195,199962,brow_raise,,0.77,,03:19-03:19 eyebrows raised for 0.8 s
+A01_scripted,208793,225263,brow_raise,,16.47,,03:28-03:45 eyebrows raised for 16.5 s
+A01_scripted,210000,240000,fewer_blinks,,8.09,12.19,"03:30-04:00 8 blinks per minute, normal is 12"
+A01_scripted,210000,224000,head_turn,negative,-44.217062909562735,-4.003065128647352,Head turned from normal
+A01_scripted,210000,224000,horizontal_gaze_change,positive,0.5386000000000001,0.0756,Horizontal gaze moved from normal
+A01_scripted,211000,216000,head_pitch_change,positive,26.018013476890683,6.5949417936092685,Head pitch moved from normal
+A01_scripted,211000,216000,head_tilt,positive,21.88125819604614,-0.08220698799703115,Head tilted towards a shoulder from normal
+A01_scripted,220000,224000,head_tilt,positive,21.042829955838034,-0.08220698799703115,Head tilted towards a shoulder from normal
+A01_scripted,225000,243000,head_turn,positive,69.29733546175596,-4.003065128647352,Head turned from normal
+A01_scripted,225000,243000,horizontal_gaze_change,negative,-0.7653333333333333,0.0756,Horizontal gaze moved from normal
+A01_scripted,225763,247264,brow_raise,,21.5,,03:45-04:07 eyebrows raised for 21.5 s
+A01_scripted,226000,228000,head_tilt,negative,-43.514234680868924,-0.08220698799703115,Head tilted towards a shoulder from normal
+A01_scripted,233000,243000,head_pitch_change,positive,26.875540310269816,6.5949417936092685,Head pitch moved from normal
+A01_scripted,233000,243000,head_tilt,negative,-19.715477730451628,-0.08220698799703115,Head tilted towards a shoulder from normal
+A01_scripted,245000,261000,head_pitch_change,positive,60.29689292964687,6.5949417936092685,Head pitch moved from normal
+A01_scripted,245000,261000,vertical_gaze_change,positive,0.7393666666666666,0.17146666666666666,Vertical gaze moved from normal
+A01_scripted,250395,250934,brow_raise,,0.54,,04:10-04:10 eyebrows raised for 0.5 s
+A01_scripted,261702,263833,brow_raise,,2.13,,04:21-04:23 eyebrows raised for 2.1 s
+A01_scripted,262000,267000,head_pitch_change,positive,81.66176468067913,6.5949417936092685,Head pitch moved from normal
+A01_scripted,262000,267000,head_tilt,positive,73.7052907656291,-0.08220698799703115,Head tilted towards a shoulder from normal
+A01_scripted,262000,264000,head_turn,negative,-49.94091128291966,-4.003065128647352,Head turned from normal
+A01_scripted,262000,264000,horizontal_gaze_change,positive,0.6819999999999999,0.0756,Horizontal gaze moved from normal
+A01_scripted,262000,265000,vertical_gaze_change,positive,0.802,0.17146666666666666,Vertical gaze moved from normal
+A01_scripted,264399,266902,brow_raise,,2.5,,04:24-04:26 eyebrows raised for 2.5 s
+A01_scripted,267000,269000,face_not_tracked,,0.06666666666666667,,Low face tracking coverage
+A01_scripted,269000,272000,head_pitch_change,positive,72.64913856327128,6.5949417936092685,Head pitch moved from normal
+A01_scripted,269000,271000,head_tilt,positive,37.19642005989304,-0.08220698799703115,Head tilted towards a shoulder from normal
+A01_scripted,269000,272000,head_turn,negative,-82.77521266255003,-4.003065128647352,Head turned from normal
+A01_scripted,269000,272000,horizontal_gaze_change,positive,0.6648,0.0756,Horizontal gaze moved from normal
+A01_scripted,269266,272068,brow_raise,,2.8,,04:29-04:32 eyebrows raised for 2.8 s
+A01_scripted,270000,300000,fewer_blinks,,0.0,12.19,"04:30-05:00 0 blinks per minute, normal is 12"
+A01_scripted,273468,274937,brow_raise,,1.47,,04:33-04:34 eyebrows raised for 1.5 s
+A01_scripted,275333,275804,brow_raise,,0.47,,04:35-04:35 eyebrows raised for 0.5 s
+A01_scripted,277104,278968,brow_raise,,1.86,,04:37-04:38 eyebrows raised for 1.9 s
+A01_scripted,279235,282200,brow_raise,,2.96,,04:39-04:42 eyebrows raised for 3.0 s
+A01_scripted,288000,301000,face_not_tracked,,0.0,,Low face tracking coverage
+A01_scripted,300000,330000,more_blinks,,21.37,12.19,"05:00-05:30 21 blinks per minute, normal is 12"
+A01_scripted,301804,302405,brow_raise,,0.6,,05:01-05:02 eyebrows raised for 0.6 s
+A01_scripted,305106,305437,brow_raise,,0.33,,05:05-05:05 eyebrows raised for 0.3 s
+A01_scripted,307971,309506,brow_raise,,1.53,,05:07-05:09 eyebrows raised for 1.5 s
+A01_scripted,311766,313137,brow_raise,,1.37,,05:11-05:13 eyebrows raised for 1.4 s
+A01_scripted,313000,315000,head_pitch_change,positive,29.784256050217294,6.5949417936092685,Head pitch moved from normal
+A01_scripted,314971,315340,brow_raise,,0.37,,05:14-05:15 eyebrows raised for 0.4 s
+A01_scripted,316772,317273,brow_raise,,0.5,,05:16-05:17 eyebrows raised for 0.5 s
+A01_scripted,322908,323873,brow_raise,,0.96,,05:22-05:23 eyebrows raised for 1.0 s
+A01_scripted,324408,324943,brow_raise,,0.54,,05:24-05:24 eyebrows raised for 0.5 s
+A01_scripted,329075,330173,brow_raise,,1.1,,05:29-05:30 eyebrows raised for 1.1 s
+A01_scripted,331207,333106,brow_raise,,1.9,,05:31-05:33 eyebrows raised for 1.9 s
+A01_scripted,333474,333943,brow_raise,,0.47,,05:33-05:33 eyebrows raised for 0.5 s
+A01_scripted,336609,337107,brow_raise,,0.5,,05:36-05:37 eyebrows raised for 0.5 s
+A01_scripted,338511,340741,brow_raise,,2.23,,05:38-05:40 eyebrows raised for 2.2 s
+A01_scripted,346000,349000,head_pitch_change,positive,29.997304149900998,6.5949417936092685,Head pitch moved from normal
+A01_scripted,354112,355075,brow_raise,,0.96,,05:54-05:55 eyebrows raised for 1.0 s
+A01_scripted,356278,357445,brow_raise,,1.17,,05:56-05:57 eyebrows raised for 1.2 s
+A01_scripted,360710,361447,brow_raise,,0.74,,06:00-06:01 eyebrows raised for 0.7 s
+A01_scripted,380446,383348,brow_raise,,2.9,,06:20-06:23 eyebrows raised for 2.9 s
+A01_scripted,384182,386315,brow_raise,,2.13,,06:24-06:26 eyebrows raised for 2.1 s

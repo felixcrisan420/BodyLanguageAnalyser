@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "total_frames": 11335,
+  "tracking_success_frames": 11062,
+  "accepted_frames": 11049,
+  "accepted_frame_fraction": 0.9747684164093515,
+  "min_tracking_confidence": 0.8,
+  "last_timestamp_s": 378.044,
+  "source_file": "scripted.mp4",
+  "recording_id": "D01_scripted",
+  "team_timeline": "video_pts"
+}

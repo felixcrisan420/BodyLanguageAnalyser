@@ -1,0 +1,7 @@
+persona,name,feature,usual,valid_windows,video,fps,model
+D01,Darius01,left_wrist_speed,0.2068,96,normal.mp4,29.9,full
+D01,Darius01,right_wrist_speed,0.2327,96,normal.mp4,29.9,full
+D01,Darius01,left_wrist_accel,4.7723,96,normal.mp4,29.9,full
+D01,Darius01,right_wrist_accel,5.2715,96,normal.mp4,29.9,full
+D01,Darius01,torso_lean_deg,0.786,96,normal.mp4,29.9,full
+D01,Darius01,torso_pitch_deg,4.4497,96,normal.mp4,29.9,full

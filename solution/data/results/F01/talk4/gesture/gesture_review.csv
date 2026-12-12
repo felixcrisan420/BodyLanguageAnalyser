@@ -1,0 +1,4 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk4,30000,60000,arm_change,right,,,"00:30-01:00 mostly right arm, normally balanced"
+F01_talk4,60000,90000,repetition_change,more,0.8,0.3333,"01:00-01:30 80% repeated gestures, normal is 33%"
+F01_talk4,90000,120000,beat_change,more,0.5714,0.1818,"01:30-02:00 57% beat-like gestures, normal is 18%"

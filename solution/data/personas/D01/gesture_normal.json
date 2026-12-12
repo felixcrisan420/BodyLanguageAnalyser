@@ -1,0 +1,17 @@
+{
+  "gestures_per_min": 7.4913,
+  "time_gesturing": 0.1726,
+  "mean_amplitude": 0.6723,
+  "mean_duration_s": 1.3823,
+  "mean_peak_speed": 5.4315,
+  "share_left": 0.0,
+  "share_right": 0.3636,
+  "share_both": 0.6364,
+  "share_high": 0.0,
+  "share_repeated": 0.4545,
+  "share_beat_like": 0.2727,
+  "dominant_arm": "right",
+  "gestures": 11,
+  "tracked_s": 88.102,
+  "recording_id": "D01_normal"
+}

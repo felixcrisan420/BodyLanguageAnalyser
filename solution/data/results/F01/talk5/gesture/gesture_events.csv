@@ -1,0 +1,12 @@
+recording_id,start_ms,end_ms,arm,duration_ms,amplitude,path_length,reach,height,peak_speed,mean_speed,beat_like,pattern_id,pattern_count,message
+F01_talk5,36067,37317,right,1250,1.1962,2.5581,1.8913,middle,4.7303,2.1246,0,,1,"00:36.1-00:37.3 right arm, 1.2 s, size 1.20 shoulder widths, middle"
+F01_talk5,39696,40348,right,652,0.2853,0.6842,1.9817,low,1.9356,1.066,1,,1,"00:39.7-00:40.3 right arm, 0.7 s, size 0.29 shoulder widths, low, beat-like"
+F01_talk5,43785,45063,both,1278,1.3261,4.736,1.9541,middle,8.0304,2.2122,0,,1,"00:43.8-00:45.1 both arms, 1.3 s, size 1.33 shoulder widths, middle"
+F01_talk5,45466,46483,both,1017,0.4165,1.6481,1.0777,middle,2.374,0.9418,0,,1,"00:45.5-00:46.5 both arms, 1.0 s, size 0.42 shoulder widths, middle"
+F01_talk5,47164,50542,both,3378,0.8062,5.4943,1.3024,middle,3.4146,1.3977,0,,1,"00:47.2-00:50.5 both arms, 3.4 s, size 0.81 shoulder widths, middle"
+F01_talk5,50245,50981,left,736,0.388,0.5093,1.0863,middle,1.5261,0.7635,1,,1,"00:50.2-00:51.0 left arm, 0.7 s, size 0.39 shoulder widths, middle, beat-like"
+F01_talk5,51372,55841,both,4469,0.8078,7.0754,1.3515,middle,4.1399,1.0061,0,,1,"00:51.4-00:55.8 both arms, 4.5 s, size 0.81 shoulder widths, middle"
+F01_talk5,54743,56351,left,1608,0.2766,1.204,1.1984,middle,1.9813,0.7731,0,,1,"00:54.7-00:56.4 left arm, 1.6 s, size 0.28 shoulder widths, middle"
+F01_talk5,56822,57784,both,962,0.5185,1.877,1.1522,middle,3.1697,1.3002,0,,1,"00:56.8-00:57.8 both arms, 1.0 s, size 0.52 shoulder widths, middle"
+F01_talk5,58437,60169,both,1732,0.3604,2.2266,1.3599,middle,2.118,1.0421,0,,1,"00:58.4-01:00.2 both arms, 1.7 s, size 0.36 shoulder widths, middle"
+F01_talk5,60748,61277,right,529,0.3558,0.7598,1.3236,middle,2.5454,1.4703,1,,1,"01:00.7-01:01.3 right arm, 0.5 s, size 0.36 shoulder widths, middle, beat-like"

@@ -1,0 +1,42 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+C01_scripted,239356,242296,long_pause,,2.94,,03:59-04:02 pause of 2.9 s
+C01_scripted,244056,253766,long_pause,,9.71,,04:04-04:13 pause of 9.7 s
+C01_scripted,279366,284466,long_pause,,5.1,,04:39-04:44 pause of 5.1 s
+C01_scripted,285516,288576,long_pause,,3.06,,04:45-04:48 pause of 3.1 s
+C01_scripted,293000,296000,quieter,,0.1606,0.2776,04:53-04:56 voice 1.7x quieter than normal
+C01_scripted,300256,302746,long_pause,,2.49,,05:00-05:02 pause of 2.5 s
+C01_scripted,308976,317876,long_pause,,8.9,,05:08-05:17 pause of 8.9 s
+C01_scripted,318566,324756,long_pause,,6.19,,05:18-05:24 pause of 6.2 s
+C01_scripted,326016,329226,long_pause,,3.21,,05:26-05:29 pause of 3.2 s
+C01_scripted,329756,331896,long_pause,,2.14,,05:29-05:31 pause of 2.1 s
+C01_scripted,335136,339576,long_pause,,4.44,,05:35-05:39 pause of 4.4 s
+C01_scripted,343000,345000,quieter,,0.1698,0.2776,05:43-05:45 voice 1.6x quieter than normal
+C01_scripted,346316,351376,long_pause,,5.06,,05:46-05:51 pause of 5.1 s
+C01_scripted,352026,355456,long_pause,,3.43,,05:52-05:55 pause of 3.4 s
+C01_scripted,360000,362000,quieter,,0.1548,0.2776,06:00-06:02 voice 1.8x quieter than normal
+C01_scripted,361816,369526,long_pause,,7.71,,06:01-06:09 pause of 7.7 s
+C01_scripted,372806,375206,long_pause,,2.4,,06:12-06:15 pause of 2.4 s
+C01_scripted,378000,380000,quieter,,0.1577,0.2776,06:18-06:20 voice 1.8x quieter than normal
+C01_scripted,397000,399000,quieter,,0.1709,0.2776,06:37-06:39 voice 1.6x quieter than normal
+C01_scripted,401396,405156,long_pause,,3.76,,06:41-06:45 pause of 3.8 s
+C01_scripted,408766,411146,long_pause,,2.38,,06:48-06:51 pause of 2.4 s
+C01_scripted,416036,419986,long_pause,,3.95,,06:56-06:59 pause of 4.0 s
+C01_scripted,445000,447000,quieter,,0.1381,0.2776,07:25-07:27 voice 2.0x quieter than normal
+C01_scripted,446386,448856,long_pause,,2.47,,07:26-07:28 pause of 2.5 s
+C01_scripted,449926,453476,long_pause,,3.55,,07:29-07:33 pause of 3.5 s
+C01_scripted,456836,458926,long_pause,,2.09,,07:36-07:38 pause of 2.1 s
+C01_scripted,463000,465000,quieter,,0.0826,0.2776,07:43-07:45 voice 3.4x quieter than normal
+C01_scripted,463696,466386,long_pause,,2.69,,07:43-07:46 pause of 2.7 s
+C01_scripted,477296,480526,long_pause,,3.23,,07:57-08:00 pause of 3.2 s
+C01_scripted,485456,487586,long_pause,,2.13,,08:05-08:07 pause of 2.1 s
+C01_scripted,489946,492946,long_pause,,3.0,,08:09-08:12 pause of 3.0 s
+C01_scripted,495656,507986,long_pause,,12.33,,08:15-08:27 pause of 12.3 s
+C01_scripted,508000,514000,higher_pitch,,28.6719,22.2312,"08:28-08:34 pitch 6.4 semitones higher than normal (144 Hz, normal 99 Hz)"
+C01_scripted,508000,510000,louder,,0.4809,0.2776,08:28-08:30 voice 1.7x louder than normal
+C01_scripted,537446,540156,long_pause,,2.71,,08:57-09:00 pause of 2.7 s
+C01_scripted,540000,542000,louder,,0.525,0.2776,09:00-09:02 voice 1.9x louder than normal
+C01_scripted,543000,545000,louder,,0.5112,0.2776,09:03-09:05 voice 1.8x louder than normal
+C01_scripted,561000,563000,quieter,,0.1749,0.2776,09:21-09:23 voice 1.6x quieter than normal
+C01_scripted,564000,566000,quieter,,0.1494,0.2776,09:24-09:26 voice 1.9x quieter than normal
+C01_scripted,568566,577476,long_pause,,8.91,,09:28-09:37 pause of 8.9 s
+C01_scripted,580236,582626,long_pause,,2.39,,09:40-09:42 pause of 2.4 s

@@ -1,0 +1,2 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+C01_talk1,30000,60000,height_change,less,0.0,0.3462,"00:30-01:00 0% gestures above the shoulders, normal is 35%"

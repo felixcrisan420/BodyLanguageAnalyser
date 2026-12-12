@@ -1,0 +1,8 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk5,37000,39000,quieter,,0.1256,0.1997,00:37-00:39 voice 1.6x quieter than normal
+F01_talk5,39211,44121,long_pause,,4.91,,00:39-00:44 pause of 4.9 s
+F01_talk5,44000,52000,higher_pitch,,32.0093,27.0007,"00:44-00:52 pitch 5.0 semitones higher than normal (175 Hz, normal 131 Hz)"
+F01_talk5,47000,51000,louder,,0.3603,0.1997,00:47-00:51 voice 1.8x louder than normal
+F01_talk5,54000,60000,higher_pitch,,33.1285,27.0007,"00:54-01:00 pitch 6.1 semitones higher than normal (186 Hz, normal 131 Hz)"
+F01_talk5,55000,58000,louder,,0.3839,0.1997,00:55-00:58 voice 1.9x louder than normal
+F01_talk5,62000,65000,higher_pitch,,32.375,27.0007,"01:02-01:05 pitch 5.4 semitones higher than normal (178 Hz, normal 131 Hz)"

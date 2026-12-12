@@ -1,0 +1,3 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+C01_talk1,33000,34000,not_tracked,left,,,"00:33-00:34 left hand not tracked, its movement is unknown"
+C01_talk1,60000,61000,fast_hand,left,18.1055,6.0191,"01:00-01:01 left hand accelerated 3.0x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"

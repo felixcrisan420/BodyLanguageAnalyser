@@ -1,0 +1,3 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+F01_talk5,44000,45000,fast_hand,left,32.8011,7.7595,"00:44-00:45 left hand accelerated 4.2x more than normal. In ARBEE, more hand acceleration went with higher perceived energy (arousal)"
+F01_talk5,61000,62000,lean_right,,-8.6064,-0.5365,01:01-01:02 leaned 8 deg to your right compared with your normal posture

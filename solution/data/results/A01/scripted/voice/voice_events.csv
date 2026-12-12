@@ -1,0 +1,29 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+A01_scripted,30375,48905,long_pause,,18.53,,00:30-00:48 pause of 18.5 s
+A01_scripted,62115,83565,long_pause,,21.45,,01:02-01:23 pause of 21.4 s
+A01_scripted,85000,87000,higher_pitch,,29.3191,25.2194,"01:25-01:27 pitch 4.1 semitones higher than normal (150 Hz, normal 118 Hz)"
+A01_scripted,87015,164955,long_pause,,77.94,,01:27-02:44 pause of 77.9 s
+A01_scripted,167155,169495,long_pause,,2.34,,02:47-02:49 pause of 2.3 s
+A01_scripted,176695,179325,long_pause,,2.63,,02:56-02:59 pause of 2.6 s
+A01_scripted,179595,215615,long_pause,,36.02,,02:59-03:35 pause of 36.0 s
+A01_scripted,215000,217000,quieter,,0.0637,0.109,03:35-03:37 voice 1.7x quieter than normal
+A01_scripted,221000,224000,quieter,,0.064,0.109,03:41-03:44 voice 1.7x quieter than normal
+A01_scripted,223405,231245,long_pause,,7.84,,03:43-03:51 pause of 7.8 s
+A01_scripted,236035,238125,long_pause,,2.09,,03:56-03:58 pause of 2.1 s
+A01_scripted,238825,241825,long_pause,,3.0,,03:58-04:01 pause of 3.0 s
+A01_scripted,242585,248235,long_pause,,5.65,,04:02-04:08 pause of 5.7 s
+A01_scripted,257000,259000,quieter,,0.0615,0.109,04:17-04:19 voice 1.8x quieter than normal
+A01_scripted,258905,263965,long_pause,,5.06,,04:18-04:23 pause of 5.1 s
+A01_scripted,267595,277795,long_pause,,10.2,,04:27-04:37 pause of 10.2 s
+A01_scripted,269000,271000,quieter,,0.0584,0.109,04:29-04:31 voice 1.9x quieter than normal
+A01_scripted,280055,304275,long_pause,,24.22,,04:40-05:04 pause of 24.2 s
+A01_scripted,305115,307525,long_pause,,2.41,,05:05-05:07 pause of 2.4 s
+A01_scripted,307000,309000,higher_pitch,,34.1842,25.2194,"05:07-05:09 pitch 9.0 semitones higher than normal (198 Hz, normal 118 Hz)"
+A01_scripted,310000,312000,higher_pitch,,32.8011,25.2194,"05:10-05:12 pitch 7.6 semitones higher than normal (183 Hz, normal 118 Hz)"
+A01_scripted,312075,324435,long_pause,,12.36,,05:12-05:24 pause of 12.4 s
+A01_scripted,325175,337265,long_pause,,12.09,,05:25-05:37 pause of 12.1 s
+A01_scripted,337000,340000,louder,,0.2896,0.109,05:37-05:40 voice 2.7x louder than normal
+A01_scripted,340775,352435,long_pause,,11.66,,05:40-05:52 pause of 11.7 s
+A01_scripted,352535,356445,long_pause,,3.91,,05:52-05:56 pause of 3.9 s
+A01_scripted,353000,355000,quieter,,0.0707,0.109,05:53-05:55 voice 1.5x quieter than normal
+A01_scripted,356465,382885,long_pause,,26.42,,05:56-06:22 pause of 26.4 s

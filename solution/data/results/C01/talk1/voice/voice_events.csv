@@ -1,0 +1,5 @@
+recording_id,start_ms,end_ms,event,side,value,usual,message
+C01_talk1,3000,5000,louder,,0.4617,0.2776,00:03-00:05 voice 1.7x louder than normal
+C01_talk1,4980,7300,long_pause,,2.32,,00:04-00:07 pause of 2.3 s
+C01_talk1,20000,22000,louder,,0.4854,0.2776,00:20-00:22 voice 1.7x louder than normal
+C01_talk1,44000,47000,quieter,,0.1279,0.2776,00:44-00:47 voice 2.2x quieter than normal

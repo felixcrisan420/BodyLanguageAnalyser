@@ -1,0 +1,6 @@
+recording_id,segment,start_ms,end_ms,tracked_s,gestures,gestures_per_min,time_gesturing,share_left,share_right,share_both,mean_duration_s,mean_amplitude,mean_peak_speed,share_high,share_repeated,share_beat_like,dominant_arm
+C01_normal,00:30-01:00,30000,60000,18.054,7,23.2635,0.7404,0.1429,0.0,0.8571,1.9097,0.8334,3.9252,0.5714,0.5714,0.0,balanced
+C01_normal,01:00-01:30,60000,90000,22.61,10,26.5369,0.7963,0.2,0.3,0.5,1.8005,0.5917,2.8176,0.2,0.8,0.4,balanced
+C01_normal,01:30-02:00,90000,120000,22.406,6,16.0671,0.5373,0.0,0.5,0.5,2.0063,0.6841,3.3771,0.3333,0.6667,0.1667,right
+C01_normal,02:00-02:30,120000,150000,11.016,3,16.3399,0.7689,0.3333,0.0,0.6667,2.8233,0.6247,3.6059,0.3333,0.6667,0.0,balanced
+C01_normal,all,34985,134981,74.086,26,21.0566,0.7003,0.1538,0.2308,0.6154,1.9954,0.6819,3.3359,0.3462,0.6923,0.1923,balanced
